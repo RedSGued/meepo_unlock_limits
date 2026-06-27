@@ -1,0 +1,215 @@
+"DOTAAbilities"
+{
+    "hobgen_flame"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hobgen/hobgen_flame"  
+        "AbilityTextureName"            "hobgen_pyrotechnics_psd" 
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+        "AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+        "MaxLevel"						"4"
+     	"Innate"						"1"
+        "IsBreakable"					"1"
+        "DependentOnAbility"			"hobgen_crazy"
+        "AbilityValues"
+        {
+            "duration"                  "3"
+            "hits_to_proc"              "2"
+            "damage_fire"               
+            {
+                "value" "1 2 3 4"
+                "special_bonus_unique_hobgen7" "+2"
+            }
+        }
+    }
+    "hobgen_friendly_fire"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hobgen/hobgen_friendly_fire"  
+        "AbilityTextureName"            "hobgen_friendly_fire_psd" 
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE "
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_BOTH"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+        "AbilityCastRange"              "700"
+		"AbilityManaCost"				"80 85 90 95"
+		"AbilityCastPoint"				"0.3"
+        "AbilityValues"
+        {
+            "damage"                    "80 160 240 320"
+            "damage_fire"               "1"
+            "bobm_count"                "2"
+            "slow"                      "35"
+            "duration"                  "5"
+            "ally_persent"              "50"
+            "radius"                    
+            {
+                "value"                 "275"
+                "affected_by_aoe_increase" "1"
+            }
+            "AbilityCharges"		
+			{
+				"value"								"1"
+				"special_bonus_unique_hobgen6"	    "+1"
+			}
+            "AbilityChargeRestoreTime"		
+			{
+				"value" 						"20 16 12 8"
+			}
+        }
+    }
+    "hobgen_burnout"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hobgen/hobgen_burnout"  
+        "AbilityTextureName"            "hobgen_shockwave_psd" 
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE "
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+        "AbilityCastRange"              "700"
+        "AbilityCooldown"               "30"
+		"AbilityManaCost"				"95"
+		"AbilityCastPoint"				"0.25"
+        "AbilityValues"
+        {
+            "damage"                    
+            {
+                "value" "50 75 100 125"
+                "special_bonus_unique_hobgen2" "+25"
+            }
+            "damage_fire"               "35 60 85 110"
+            "interval"                  "2"
+            "duration"                  "12"
+            "time_to_burn"              "0.8"
+            "AbilityCooldown"           
+            {
+                "value" "30"
+                "special_bonus_unique_hobgen5" "-15"
+            }
+            "radius"                    
+            {
+                "value"                 "200"
+                "affected_by_aoe_increase" "1"
+            }
+        }
+    }
+    "hobgen_flame_armor"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hobgen/hobgen_flame_armor"  
+        "AbilityTextureName"            "hobgen_molten_armor_talent_psd" 
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+        "AbilityValues"
+        {
+            "bonus_armor"               
+            {
+                "value" "1.1 1.4 1.7 2"
+                "special_bonus_unique_hobgen8" "+2"
+            }
+            "damage"                    "6 12 18 24"
+            "damage_fire"               "1"
+            "duration"                  "4"
+            "slow_as"                   
+            {
+                "value" "8 16 24 32"
+                "special_bonus_unique_hobgen4" "+15"
+            }
+        }
+    }
+    "hobgen_flame_explode"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hobgen/hobgen_flame_explode"  
+        "AbilityTextureName"            "hobgen_kaboom_psd" 
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+
+        "AbilityValues"
+        {
+            "radius"                    "300 325 350 375"
+            "damage"                    "300 550 800 1050"
+        }
+    }
+    "hobgen_crazy"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hobgen/hobgen_crazy"  
+        "AbilityTextureName"            "hobgen_lets_go_crazy_psd" 
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityCooldown"               "50 40 30"
+		"AbilityManaCost"				"200 250 300"
+        "AbilityValues"
+        {
+            "attack_range"              "400 450 500"
+            "attack_speed"              "140 170 200"
+            "move_speed"                "35"
+            "addition_damage"           "100"
+            "duration"                  
+            {
+                "value" "6.5 7 7.5"
+                "special_bonus_unique_hobgen3" "+0.5"
+            }
+            "transform_time"            "0.35"
+        }
+    }
+    "special_bonus_unique_hobgen2"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_hobgen3"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_hobgen4"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_hobgen5"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_hobgen6"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_hobgen7"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_hobgen8"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+}

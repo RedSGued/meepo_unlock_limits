@@ -1,0 +1,47 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+	// Medusa: Split Shot
+	//=================================================================================================================
+	"medusa_split_shot_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+        "BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/medusa/medusa_split_shot_lua/medusa_split_shot_lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_TOGGLE | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"		
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"IsBreakable"					"1"
+        "AbilityTextureName"    "medusa_split_shot"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+        "HasScepterUpgrade"				"1"
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.4 0.4 0.4 0.4"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage_modifier_tooltip"		
+			{	
+				"value"			"50 60 70 80"
+				"special_bonus_unique_medusa_2"	"+8"
+			}		
+			"arrow_count"
+			{
+				"value"						"4"
+				"special_bonus_scepter"		"+1"
+			}	
+			"process_procs"
+			{
+				"value"						"0"
+				"special_bonus_scepter"		"+1"
+			}
+			"split_shot_bonus_range"		"150"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+}

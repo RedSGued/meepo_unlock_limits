@@ -1,0 +1,4 @@
+modifier_unlock_limits_druid_special_roar_cooldown = class({})
+function modifier_unlock_limits_druid_special_roar_cooldown:IsPurgable() return false end
+function modifier_unlock_limits_druid_special_roar_cooldown:IsPurgeException() return false end
+function modifier_unlock_limits_druid_special_roar_cooldown:RemoveOnDeath() return false end

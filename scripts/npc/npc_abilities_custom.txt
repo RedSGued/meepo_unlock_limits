@@ -1,0 +1,174 @@
+"DOTAAbilities"
+{
+	"custom_twin_gate_portal_warp"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/custom_twin_gate_portal_warp"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_DONT_CANCEL_CHANNEL | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+		"IsCastableWhileHidden"			"1"
+		"AbilityTextureName"			"twin_gate_portal_warp"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_BUILDING"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_INVULNERABLE | DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"AbilityCastAnimation"			"ACT_DOTA_GENERIC_CHANNEL_1"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityChannelTime"			"4.0"
+		"AbilityManaCost"				"75"
+		"MaxLevel"						"1"
+		"AbilityCastRange"				"200"
+		"AbilityValues"
+		{
+			"animation_rate"		"0.8"
+			"stop_distance"			"500"
+		}
+	}
+
+	"tower_fury_swipes"
+	{
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"ursa_fury_swipes"
+		"ScriptFile"					"abilities/units/tower/tower_fury_swipes"
+        "MaxLevel"              "1"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"AbilityValues"
+		{
+			"damage"					"1"
+		}
+	}
+
+    "ability_no_limit_modifier_handler"
+	{
+		"BaseClass"						"ability_datadriven"
+        "MaxLevel"                      "1"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+	}
+
+	"tower_slow"
+	{
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"tower_slow"
+		"ScriptFile"					"abilities/units/tower/tower_slow"
+        "MaxLevel"              "1"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"AbilityValues"
+		{
+			"radius"					"500"
+			"slow_pct"					"50"
+			"damage_resistance"			"20"						
+		}
+	}
+
+	"fountain_imba"
+	{
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"drow_ranger_marksmanship"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"ScriptFile"					"abilities/units/fountain/fountain_imba"
+        "MaxLevel"              "1"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"AbilityValues"
+		{
+			"damage"					"1"
+		}
+	}
+
+	"fountain_regeneration"
+	{
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"rune_regen"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"ScriptFile"					"abilities/units/fountain/fountain_regeneration"
+        "MaxLevel"                      "1"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"AbilityValues"
+		{
+			"incoming_reduction_pct"	"60"
+			"mana_regen_pct"	"6"
+			"health_regen_pct"	"6"
+		}
+	}
+
+    "high_five_custom"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/high_five_custom"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "MaxLevel"                      "1"
+        "AbilityTextureName"            "consumables/high_five"
+        "AbilityCooldown"               "60"
+        "AbilityValues"
+        {
+            "think_interval"        "0.2"
+            "acknowledge_range"     "700"
+            "request_duration"      "10.0"
+            "high_five_speed"       "700"
+            "acknowledged_cooldown" "1.0"
+        }
+    }
+}
+
+#base "npc_abilities_custom_main.txt"
+#base "../vscripts/heroes/abaddon/abaddon.txt"
+#base "../vscripts/heroes/alchemist/alchemist.txt"
+#base "../vscripts/heroes/antimage/antimage.txt"
+#base "../vscripts/heroes/arc_warden/arc_warden.txt"
+#base "../vscripts/heroes/axe/axe.txt"
+#base "../vscripts/heroes/bane/bane.txt"
+#base "../vscripts/heroes/bounty_hunter/bounty_hunter.txt"
+#base "../vscripts/heroes/bristleback/bristleback.txt"
+#base "../vscripts/heroes/centaur/centaur.txt"
+#base "../vscripts/heroes/death_prophet/death_prophet.txt"
+#base "../vscripts/heroes/earthshaker/earthshaker.txt"
+#base "../vscripts/heroes/ember_spirit/ember_spirit.txt"
+#base "../vscripts/heroes/enigma/enigma.txt"
+#base "../vscripts/heroes/faceless_void/faceless_void.txt"
+#base "../vscripts/heroes/furion/furion.txt"
+#base "../vscripts/heroes/huskar/huskar.txt"
+#base "../vscripts/heroes/invoker/invoker.txt"
+#base "../vscripts/heroes/jakiro/jakiro.txt"
+#base "../vscripts/heroes/kunkka/kunkka.txt"
+#base "../vscripts/heroes/leshrac/leshrac.txt"
+#base "../vscripts/heroes/life_stealer/life_stealer.txt"
+#base "../vscripts/heroes/lina/lina.txt"
+#base "../vscripts/heroes/lone_druid/lone_druid.txt"
+#base "../vscripts/heroes/magnataur/magnataur.txt"
+#base "../vscripts/heroes/medusa/medusa.txt"
+#base "../vscripts/heroes/meepo/meepo.txt"
+#base "../vscripts/heroes/monkey_king/monkey_king.txt"
+#base "../vscripts/heroes/necrolyte/necrolyte.txt"
+#base "../vscripts/heroes/nevermore/nevermore.txt"
+#base "../vscripts/heroes/night_stalker/night_stalker.txt"
+#base "../vscripts/heroes/ogre_magi/ogre_magi.txt"
+#base "../vscripts/heroes/pangolier/pangolier.txt"
+#base "../vscripts/heroes/primal_beast/primal_beast.txt"
+#base "../vscripts/heroes/puck/puck.txt"
+#base "../vscripts/heroes/pudge/pudge.txt"
+#base "../vscripts/heroes/rattletrap/rattletrap.txt"
+#base "../vscripts/heroes/shadow_shaman/shadow_shaman.txt"
+#base "../vscripts/heroes/silencer/silencer.txt"
+#base "../vscripts/heroes/skeleton_king/skeleton_king.txt"
+#base "../vscripts/heroes/spirit_breaker/spirit_breaker.txt"
+#base "../vscripts/heroes/storm_spirit/storm_spirit.txt"
+#base "../vscripts/heroes/sven/sven.txt"
+#base "../vscripts/heroes/techies/techies.txt"
+#base "../vscripts/heroes/tinker/tinker.txt"
+#base "../vscripts/heroes/tiny/tiny.txt"
+#base "../vscripts/heroes/treant/treant.txt"
+#base "../vscripts/heroes/undying/undying.txt"
+#base "../vscripts/heroes/ursa/ursa.txt"
+#base "../vscripts/heroes/void_spirit/void_spirit.txt"
+#base "../vscripts/heroes/witch_doctor/witch_doctor.txt"
+#base "../vscripts/heroes/zuus/zuus.txt"
+#base "../vscripts/heroes/fymryn/fymryn.txt"
+#base "../vscripts/heroes/shopkeeper/shopkeeper.txt"
+#base "../vscripts/heroes/enno/enno.txt"
+#base "../vscripts/heroes/jull/jull.txt"
+#base "../vscripts/heroes/anessix/anessix.txt"
+#base "../vscripts/heroes/hobgen/hobgen.txt"
+#base "../vscripts/heroes/aghanim/aghanim.txt"
+#base "../vscripts/abilities/units/map_edge_boss/map_edge_boss.txt"
+#base "../vscripts/abilities/units/hg_locker/hg_locker.txt"

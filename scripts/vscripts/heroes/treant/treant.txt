@@ -1,0 +1,316 @@
+"DOTAAbilities"
+{
+
+	"treant_leech_seed_30lvl"
+	{
+		"BaseClass"		"treant_leech_seed"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"	
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityTextureName"			"treant_leech_seed_30lvl"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"AbilitySound"					"Hero_Treant.LeechSeed.Cast"
+        "RequiredLevel"                 "1"
+        "LevelsBetweenUpgrades"		    "1"
+		"AbilityCastPoint"				"0.3"
+		"AbilityCastRange"				"400 450 500 550"
+		"FightRecapLevel"				"1"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"24 20 16 12"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"80 90 100 110"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+				"damage_interval"				"1"
+				"leech_damage"					
+				{
+					"value"				"15 30 45 60"
+					"special_bonus_unique_treant_2"			"+45"
+				}		
+				"movement_slow"					
+				{
+					"value"				"-8 -14 -20 -26"
+					"special_bonus_unique_treant_3"			"-18"
+
+				}	
+				"radius"
+				{
+					"value"				"650"
+					"affected_by_aoe_increase"	"1"
+				}
+				"duration"						"5.0"
+				"projectile_speed"				"450"
+				"can_target_ground"				
+				{
+					"value"				"0"
+					"special_bonus_facet_treant_sapling"	"=1"
+				}
+				"creep_damage_reduction_pct"			
+				{
+					"value"				"0"
+					"special_bonus_facet_treant_sapling"	"=50"
+				}
+				"creep_heal_reduction_pct"				"50"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+
+    "treant_boss_burrow"
+    {
+        "BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/treant/treant_boss_burrow"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+		"AbilityUnitTargetTeam"	 	"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"  	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityTextureName"	 	"treant_boss_burrow"
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_3"
+		"AbilityCooldown"			"30"
+		"AbilityManaCost"			"150"
+        "MaxLevel"                  "1"
+        "AbilityCastPoint"          "0.2"
+        "MaxLevel"                  "1"
+        "AbilityValues"
+		{
+            "speed"                 "600"
+            "duration"              "6"
+		}
+    }
+    "treant_boss_unburrow"
+    {
+        "BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/treant/treant_boss_burrow"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"	 	"treant_boss_unburrow"
+        "MaxLevel"                  "1"
+    }
+    "treant_long_root"
+	{
+        "BaseClass"					    "ability_lua"
+		"ScriptFile"				    "heroes/treant/treant_long_root"
+        "AbilityTextureName"            "treant_overgrowth"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_ALT_CASTABLE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"					
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		"AbilityCastPoint"				"0.35"
+		"AbilityCooldown"				"30 15"
+		"AbilityManaCost"				"85"
+        "AbilityCastAnimation"		    "ACT_DOTA_CAST_ABILITY_2"
+        "AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+        "AbilityUnitTargetFlags"	"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"SpellImmunityType"			"SPELL_IMMUNITY_ENEMIES_YES"
+
+		"AbilityValues"
+		{
+			"duration_overgrowth"						"3 4 5"
+			"radius_overgrowth"						
+			{
+				"value"		"800"
+				"affected_by_aoe_increase"	"1"
+			}	
+			"damage_overgrowth"
+			{
+				"value"					"85"
+				"CalculateSpellDamageTooltip"	"1"
+			}
+			"duration"			        "3"
+            "percent_damage"            "15"
+            "damage"                    "300"
+		}
+	}
+	"treant_filler_ability_activate"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/treant/treant_filler_ability_activate"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityUnitTargetTeam"	 	"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"  	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityTextureName"	 	"treant_filler_ability_activate"
+        "MaxLevel"                  "1"
+        "AbilityValues"
+		{
+            "health_regen"          "2"
+            "incoming_damage"       "-60"
+		}
+	}
+
+    "treant_filler_ability_burrow"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/treant/treant_filler_ability_burrow"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityUnitTargetTeam"	 	"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"  	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityTextureName"	 	"meepo_petrify"
+        "MaxLevel"                  "1"
+	}
+
+    "treant_filler_ability_passive_poison"
+	{
+		"BaseClass"					    "ability_lua"
+		"ScriptFile"				    "heroes/treant/treant_filler_ability_passive_poison"
+		"AbilityBehavior"			    "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitTargetTeam"	 	    "DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"  	    "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityTextureName"	 	    "treant_filler_ability_passive_poison"
+        "MaxLevel"                      "1"
+        "AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+        "AbilityUnitTargetFlags"	"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"SpellImmunityType"			"SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityValues"
+		{
+			"duration"                  "3"
+            "pure_damage"               "1"
+            "magical_damage"            "40"
+            "slow"                      "-10"
+		}
+	}
+	    // Towers
+    "treant_tower_living_armor"
+	{
+		"BaseClass"					    "ability_lua"
+		"ScriptFile"				    "heroes/treant/treant_tower_living_armor"
+        "AbilityTextureName"            "treant_tower_living_armor"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"					
+		"SpellImmunityType"				"SPELL_IMMUNITY_ALLIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"AbilitySound"					"Hero_Treant.LivingArmor.Cast"
+		"AbilityCastPoint"				"0.3"
+        "AbilityCastAnimation"		    "ACT_DOTA_CAST_ABILITY_3"
+        "AbilityCooldown"               "15"
+		"AbilityValues"
+		{
+			"bonus_armor"               "5"
+            "bonus_evasion"             "15"
+			"duration"			        "15"
+		}
+	}
+
+    "treant_tower_sentry_ability"
+	{
+		"BaseClass"					    "ability_lua"
+		"ScriptFile"				    "heroes/treant/treant_tower_sentry_ability"
+        "AbilityTextureName"            "sentry_ability"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityValues"
+		{
+			"radius"                    "900"
+		}
+	}
+
+    "treant_tower_stomp"
+	{
+		"BaseClass"					    "ability_lua"
+		"ScriptFile"				    "heroes/treant/treant_tower_stomp"
+        "AbilityTextureName"            "treant_tower_stomp"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"					
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"AbilityCastPoint"				"0.8"
+        "AbilityCastAnimation"		    "ACT_DOTA_CAST_ABILITY_5"
+        "AbilityUnitTargetFlags"	"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"SpellImmunityType"			"SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityCooldown"               "25"
+
+		"AbilityValues"
+		{
+			"root_duration"             "3"
+            "damage"                    "100"
+            "radius"                    "200"
+		}
+	}
+
+    "treant_tower_stone_form"
+	{
+		"BaseClass"					    "ability_lua"
+		"ScriptFile"				    "heroes/treant/treant_tower_stone_form"
+        "AbilityTextureName"            "treant_filler_ability_activate"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityCooldown"               "50"
+		"AbilityValues"
+		{
+			"duration"                  "5"
+            "hp_regen"                  "150"
+		}
+	}
+
+    "treant_tower_free_movement"
+	{
+		"BaseClass"					    "ability_lua"
+		"ScriptFile"				    "heroes/treant/treant_tower_free_movement"
+        "AbilityTextureName"            "treant_tower_free_movement"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityCooldown"               "80"
+		"AbilityValues"
+		{
+			"duration"                  "15"
+		}
+	}
+
+	"treant_living_armor_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"		"ability_lua"
+		"ScriptFile"	"heroes/treant/treant_living_armor_lua/treant_living_armor_lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC | DOTA_UNIT_TARGET_BUILDING"					
+		"SpellImmunityType"				"SPELL_IMMUNITY_ALLIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"AbilitySound"					"Hero_Treant.LivingArmor.Cast"
+		"AbilityTextureName"			"treant_living_armor"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		//"AbilityCastRange"				"700"
+		"AbilityCastPoint"				"0.3"
+		"FightRecapLevel"				"1"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"24 21 18 15"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"65 70 75 80"
+
+		"AbilityValues"
+		{
+			"heal_per_second"
+			{
+				"value"		"4 7 10 13"
+				"special_bonus_unique_treant_8"			"+4"
+			}
+			"duration"			"12"
+			"aoe_radius"
+			{
+				"special_bonus_unique_treant_7"		"450"
+				"affected_by_aoe_increase"			"1"
+			}
+
+			"damage_block_base"
+			{
+				"value"								"60 80 100 120"
+				"special_bonus_unique_treant_13"	"+20"				
+			}
+
+			"damage_block_loss"						"20"
+			"damage_block_threshold"				"20"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+}

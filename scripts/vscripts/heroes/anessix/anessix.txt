@@ -1,0 +1,243 @@
+"DOTAAbilities"
+{
+    "anessix_regreat"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/anessix/anessix_regreat"  
+        "AbilityTextureName"            "anessix_instant_regret_psd" 
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityManaCost"               "100"
+        "AbilityCastPoint"              "0.4"
+        "AbilityCastRange"				"550"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_1"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+        "AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+
+        "AbilityValues"
+        {
+            "base_damage"					
+            {
+                "value" "125 175 225 275"
+                "special_bonus_unique_anessix3" "+150"
+            }
+            "persent_damage"				"12"
+            "duration"      				"4"
+            "AbilityCooldown"               
+            {
+                "value" "10 8 6 4"
+            }
+        }
+    }
+    "anessix_phantom_pain"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/anessix/anessix_phantom_pain"  
+        "AbilityTextureName"            "anessix_phantom_pain_psd" 
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_TOGGLE"
+        
+        "AbilityValues"
+        {
+            "damage_reduction"			    
+            {
+                "value" "-5 -10 -15 -20"
+                "special_bonus_unique_anessix4" "+10"
+            }
+            "radius" "450 800 1150 1500"
+            "move_speed"                "450"
+            "health"                    "20 25 30 35"
+            "damage"                    "30 45 60 75"
+            "attack_speed"              "120"
+            "life_time"                 "10 12 14 16"
+        }
+    }
+    "anessix_gift"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/anessix/anessix_gift"  
+        "AbilityTextureName"            "anessix_gift1"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+        "AbilityCooldown"               "12 10 8 6"
+		"AbilityCastRange"				"700"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_1"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+
+        "AbilityValues"
+        {
+            "damage_self"			    "6"
+            "instant_regen"			    "85 105 125 145"
+            "regen_on_time"			    "8 12 16 20"
+            "duration_regen"			"4"
+            "dispell"                   
+            {
+                "value" "0"
+                "special_bonus_unique_anessix6" "=1"
+            }
+            "AbilityCooldown"               
+            {
+                "value" "12 10 8 6"
+                "special_bonus_unique_anessix1" "-2"
+            }
+            "range"
+            {
+                "value" "375"
+                "affected_by_aoe_increase"	"1"
+            }
+        }
+    }
+    "anessix_gift_swap"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/anessix/anessix_gift"  
+        "AbilityTextureName"            "anessix_small_wound_psd" 
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+        "AbilityCooldown"               "0.2"
+        "AbilityCastAnimation"          ""
+        "MaxLevel"                      "1"
+    }
+    "anessix_demon_revenge"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/anessix/anessix_demon_revenge"  
+        "AbilityTextureName"            "anessix_passive_png" 
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityManaCost"               "200 400 600"
+        "AbilityCooldown"               "160 100 40"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_6"
+
+        "AbilityValues"
+        {
+            "AbilityCooldown"           
+            {
+                "value" "160"
+                "special_bonus_unique_anessix5" "-40"
+            }
+            "move_speed"                "400 500 600"
+            "health"                    "200 250 300"
+            "status_resistance"         "40"
+            "damage"                    "10 14 18"
+            "attack_speed"              "120"
+            "regen"                     "25 50 75"
+            "armor"                     "4 6 8"
+            "life_time"                 "60"
+            "bkb"
+            {
+                "value" "0"
+                "special_bonus_unique_anessix8" "=1"    
+            }
+        }
+    }
+    "anessix_demon_main_spell"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/anessix/anessix_demon_main_spell"  
+        "AbilityTextureName"            "anessix_despite_all_my_rage_psd" 
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        
+        "AbilityValues"
+        {
+            "maximum_attack_speed"      "200 250 300"
+            "hp_threshold_max"          "10"
+        }
+    }
+    "anessix_demon_spell1"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/anessix/anessix_demon_spell1"  
+        "AbilityTextureName"            "anessix_absolute_unit_psd" 
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+        "AbilityCooldown"               "60"
+		"AbilityCastAnimation" 			"ACT_DOTA_CAST_ABILITY_1"
+        "AbilityCastPoint"              "0.4"
+        
+        "AbilityValues"
+        {
+            "damage"                    "10 17 24"
+            "slow"                      "10 15 20"
+        }
+    }
+    "anessix_demon_spell2"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/anessix/anessix_demon_spell2"  
+        "AbilityTextureName"            "anessix_summon_golem_psd" 
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityCooldown"               "60"
+		"AbilityCastAnimation" 			"ACT_DOTA_CAST_ABILITY_1"
+        "AbilityCastPoint"              "0.4"
+        
+        "AbilityValues"
+        {
+            "armor"                     "5 10 15"
+            "damage"                    "10 15 20"
+        }
+    }
+    "anessix_demon_spell3"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/anessix/anessix_demon_spell3"  
+        "AbilityTextureName"            "anessix_crash_psd" 
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityCooldown"               "60"
+		"AbilityCastAnimation" 			"ACT_DOTA_CAST_ABILITY_1"
+        "AbilityCastPoint"              "0.4"
+        
+        "AbilityValues"
+        {
+            "radius"                    "300"
+            "duration"                  "1.5 1.7 1.9"
+            "damage"                    "160 230 300"
+        }
+    }
+    "special_bonus_unique_anessix1"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_anessix3"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_anessix4"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_anessix5"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_anessix6"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_anessix7"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_anessix8"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+}

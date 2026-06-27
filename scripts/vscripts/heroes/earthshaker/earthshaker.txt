@@ -1,0 +1,384 @@
+"DOTAAbilities"
+{
+	"earthshaker_aftershock_lvl30"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					    "earthshaker_aftershock"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+        "AbilityTextureName"            "earthshaker_stone_shield"
+		"IsBreakable"					"1"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDuration"				"1.0 1.1 1.2 1.3"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportBonus"	"100"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+            "aftershock_range"			
+            {
+                "value"		"300"						// if changing this, update aftershock_range_tooltip
+                "affected_by_aoe_increase"	"1"
+            }
+            "aftershock_damage"			
+            {
+                "value"		"70 100 130 160"
+                "special_bonus_unique_earthshaker_6"		"+50"
+            }
+            "aftershock_range_increase_per_level_interval"
+            {
+                "value"													"0"
+                "special_bonus_facet_earthshaker_tectonic_buildup"		"+40"
+            }
+            "aftershock_range_tooltip"
+            {
+                "value"													"300"	// if changing this, update aftershock_range
+                "affected_by_aoe_increase"								"1"
+                "dynamic_value"											"true"
+                "special_bonus_facet_earthshaker_tectonic_buildup"		"+0"
+            }
+            "max_barrier"   "100"
+            "health_regen"  "10"
+            "health_pct"    "15"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+
+    "change_ground"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/earthshaker/change_ground/change_ground"
+        "AbilityTextureName"            "earthshaker_change_ground"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilitySound"                  "Hero_LifeStealer.Rage"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        
+
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastAnimation"          "ACT_DOTA_INVALID"
+        "AbilityCastPoint"              "1.2"
+        "AbilityCastRange"              "1250"
+        
+        // Time     
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "70"
+        
+        // Cost
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"               "80"
+            
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "find_radius"   "800"
+            "damage"    "135 165 195"
+            "base_damage"   "100 140 180"
+        }
+    }
+
+    "earthshaker_fist"
+    {
+        "BaseClass"                         "ability_lua"
+        "ScriptFile"                        "heroes/earthshaker/earthshaker_fist/earthshaker_fist"
+        "AbilityTextureName"                "earthshaker_fist"
+        "AbilityBehavior"                   "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_VECTOR_TARGETING | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "SpellImmunityType"                 "SPELL_IMMUNITY_ENEMIES_YES"
+        "FightRecapLevel"                   "1"
+        "AbilityCastRange"                  "600 650 700 750"
+        "AbilityCastPoint"                  "0.3"
+        "AbilityCastAnimation"              "ACT_DOTA_CAST_ABILITY_2"
+        "AbilityCooldown"                   "15"
+        "AbilityManaCost"                   "0"
+        "MaxLevel"                          "1"
+        "AbilityUnitTargetTeam"             "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"             "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"            "DOTA_UNIT_TARGET_FLAG_NONE"
+        "AbilityUnitDamageType"             "DAMAGE_TYPE_MAGICAL "
+        "AbilityDamage"                     "65 100 135"
+
+        "AbilityValues"
+        {
+            "knock_distance"    "650"
+            "find_range_2"  "250"
+            "radius_2"  "150"
+            "find_range_1"  "150"
+            "radius_1"  "350"
+            "debuff_duration"   "1"
+            "additive_damage"   "0 10 20"
+            "additive_knock_range"  "30"
+            "proj_speed"    "2200"
+        }
+    }
+
+    "earthshaker_stone_shield"
+    {
+        "BaseClass"     "ability_lua"
+        "ScriptFile"    "heroes/earthshaker/earthshaker_stone_shield/earthshaker_stone_shield"
+        "AbilityTextureName"    "earthshaker_stone_shield"
+        "AbilityBehavior"       "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "MaxLevel"  "1"
+        "AbilityCooldown"       "85"
+        "IsCastableWhileHidden" "1"
+        // "IsBreakable"                    "0"
+
+        "AbilityValues"
+        {
+            "max_barrier"   "100"
+            "health_regen"  "10"
+            "health_pct"    "15"
+            "movespeed"     "100"
+            "cast_time_slow"    "100"
+            "attack_speed_slow" "75"
+            "turn_rate_slow"    "95"
+        }
+    }
+
+    "earthshaker_fissure_movement"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "AbilityTextureName"            "earthshaker_fissure_movement"
+        "ScriptFile"                    "heroes/earthshaker/earthshaker_fissure_movement/earthshaker_fissure_movement"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"   
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES_STRONG"
+
+        "FightRecapLevel"               "1"
+        "AbilitySound"                  "Hero_EarthShaker.Fissure"
+        "HasShardUpgrade"               "1"
+
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              ""
+
+        // Time     
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Damage.
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Cost
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"               "120 125 130 135"       
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "AbilityCastRange"
+            {
+                "value"             "1600"
+                "special_bonus_unique_earthshaker_3"        "+200"
+            }
+            "fissure_duration"          "6.5 7 7.5 8.0"
+            "fissure_radius"                "225"
+            "stun_duration"             "0.8 1.0 1.2 1.4"
+            "fissure_damage"
+            {
+                "value"             "110 170 230 290"
+                "special_bonus_unique_earthshaker_4"        "+90"
+            }
+            "AbilityCooldown"
+            {
+                "value"         "18 17 16 15"
+                "special_bonus_shard"       "-2"
+            }
+            "shard_aftershock_stun_duration_pct"
+            {
+                "special_bonus_shard"               "=50"
+            }
+            "free_pathing_linger_duration"
+            {
+                "special_bonus_shard"                               "=1.0"
+            }
+            "free_pathing_application_radius"           "150"
+            "fissure_movement_speed"
+            {
+                "special_bonus_facet_earthshaker_fissuresplit"  "+100"
+            }
+            "fissure_max_distance_moved"                "300"
+            "movespeed" "700"
+            "movement_duration" "6"
+        }
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_1"
+    }
+
+    "earthshaker_fissure_custom"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/earthshaker/earthshaker_fissure_custom/earthshaker_fissure_custom"
+        "AbilityTextureName"            "earthshaker_fissure"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"   
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES_STRONG"
+
+        "FightRecapLevel"               "1"
+        "AbilitySound"                  "Hero_EarthShaker.Fissure"
+        "HasShardUpgrade"               "1"
+
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "0.69 0.69 0.69 0.69"
+
+        // Time     
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Damage.
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Cost
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"               "120 125 130 135"       
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "AbilityCastRange"
+            {
+                "value"             "1600"
+                "special_bonus_unique_earthshaker_3"        "+200"
+            }
+            "fissure_duration"          "6.5 7 7.5 8.0"
+            "fissure_radius"                "225"
+            "stun_duration"             "0.8 1.0 1.2 1.4"
+            "fissure_damage"
+            {
+                "value"             "110 170 230 290"
+                "special_bonus_unique_earthshaker_4"        "+90"
+            }
+            "AbilityCooldown"
+            {
+                "value"         "18 17 16 15"
+                "special_bonus_shard"       "-2"
+            }
+            "shard_aftershock_stun_duration_pct"
+            {
+                "special_bonus_shard"               "=50"
+            }
+            "free_pathing_linger_duration"
+            {
+                "special_bonus_shard"                               "=1.0"
+            }
+            "free_pathing_application_radius"           "150"
+            "fissure_movement_speed"
+            {
+                "special_bonus_facet_earthshaker_fissuresplit"  "+100"
+            }
+            "fissure_max_distance_moved"                "300"
+        }
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_1"
+    }
+
+
+    "earthshaker_burrow"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/earthshaker/earthshaker_burrow/earthshaker_burrow"
+        "AbilityTextureName"            "earthshaker_burrow"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "MaxLevel"                      "1"
+        "FightRecapLevel"               "1"
+
+        "AbilityCooldown"   "25"
+
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "1.2"
+        "AbilityCastAnimation"          "ACT_DOTA_INVALID"
+        
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "lava_radius"       "450"
+            "movespeed_min"     "250"
+            "movespeed_max"     "750"
+            "lava_damage"       "50"
+            "movement_slow"     "50"
+            "duration"      "13"
+        }
+    }
+
+    //=================================================================================================================
+    // Nyx Assassin: Unburrow
+    //=================================================================================================================
+    "earthshaker_unburrow"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/earthshaker/earthshaker_burrow/earthshaker_unburrow"
+        "AbilityTextureName"            "earthshaker_unburrow"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_CHANNELLED"
+        "AbilityChannelTime"            "3"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "MaxLevel"                      "1"
+        "FightRecapLevel"               "1"
+        "LinkedAbility"                 "earthshaker_unburrow"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_5"
+        
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "0.0"
+
+        // Time     
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "0"
+    
+        // Cost
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"               "0"
+
+        "AbilityValues" 
+        {
+            "cooldown"      "8"
+            "radius"
+            {
+                "value"     "800"
+                "affected_by_aoe_increase"  "1"
+            }
+            "damage_min"    "45"
+            "damage_max"    "1000"
+            "knock_distance_min"    "200"
+            "knock_distance_max"    "1000"
+            "stun_duration" "0.75"
+        }
+    }
+}

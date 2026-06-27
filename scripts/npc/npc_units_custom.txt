@@ -1,0 +1,2322 @@
+"DOTAUnits"
+{
+	"npc_minimap_item_time_rune_icon"
+	{
+		"Model"						"models/development/invisiblebox.vmdl"
+		"BaseClass"					"npc_dota_creature"
+        "MinimapIcon"               "minimap_time_rune"
+        "MinimapIconSize"           "300"
+		"SoundSet"					"0"			// Name of sound set.
+		"Level"						"1"
+		"ModelScale"				"1"
+        "CanBeDominated"			"0"
+		"ArmorPhysical"				"0"			// Physical protection.
+		"AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"AttackDamageMin"			"0"			// Damage range min.
+		"AttackDamageMax"			"0"			// Damage range max.	
+		"AttackRate"				"1.0"		// Speed of attack.
+		"AttackAnimationPoint"		"0.0"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"0"			// Range within a target can be acquired.
+		"AttackRange"				"0"			// Range within a target can be attacked.
+		"ProjectileModel"			""			// Particle system model for projectile.
+		"ProjectileSpeed"			"0"			// Speed of projectile.		   
+		"HealthBarOffset"			"400"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_NONE"
+		"StatusHealth"				"1000"		// Base health.
+		"StatusHealthRegen"			"0.0"		// Health regeneration rate.
+		"VisionDaytimeRange"		"0"		// Range of vision during day light.
+		"VisionNighttimeRange"		"0"		// Range of vision at night time.
+		"TeamName"					"DOTA_TEAM_NEUTRALS"							// Team name.
+	}
+	"npc_minimap_item_spell_rune_icon"
+	{
+		"Model"						"models/development/invisiblebox.vmdl"
+		"BaseClass"					"npc_dota_creature"
+        "MinimapIcon"               "minimap_rune_xp"
+        "MinimapIconSize"           "300"
+		"SoundSet"					"0"			// Name of sound set.
+		"Level"						"1"
+		"ModelScale"				"1"
+        "CanBeDominated"			"0"
+		"ArmorPhysical"				"0"			// Physical protection.
+		"AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"AttackDamageMin"			"0"			// Damage range min.
+		"AttackDamageMax"			"0"			// Damage range max.	
+		"AttackRate"				"1.0"		// Speed of attack.
+		"AttackAnimationPoint"		"0.0"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"0"			// Range within a target can be acquired.
+		"AttackRange"				"0"			// Range within a target can be attacked.
+		"ProjectileModel"			""			// Particle system model for projectile.
+		"ProjectileSpeed"			"0"			// Speed of projectile.		   
+		"HealthBarOffset"			"400"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_NONE"
+		"StatusHealth"				"1000"		// Base health.
+		"StatusHealthRegen"			"0.0"		// Health regeneration rate.
+		"VisionDaytimeRange"		"0"		// Range of vision during day light.
+		"VisionNighttimeRange"		"0"		// Range of vision at night time.
+		"TeamName"					"DOTA_TEAM_NEUTRALS"							// Team name.
+	}
+	"npc_dota_custom_twin_gate"
+	{
+		// General
+		//
+		"BaseClass"					"npc_dota_unit_underlord_portal"	// Class of entity of link to.
+		// General
+		//
+		"Model"						"models/props_gameplay/team_portal/team_portal.vmdl"	// Model.
+		"ModelScale"				"1"
+		"MinimapIcon"				"minimap_underlord_portal"
+		"MinimapIconSize"			"20"
+		"SoundSet"					"Creep_Good_Melee"					// Name of sound set.
+		"IsAncient"					"1"
+		"IsSummoned"				"1"
+		"UntargetableByExorcismSpirits"		"1"
+
+		// Abilities
+		//----------------------------------------------------------------
+		
+		"Ability1"					""			// Ability 1.
+		"Ability2"					""			// Ability 2.
+		"Ability3"					""			// Ability 3.
+		"Ability4"					""			// Ability 4.
+		"Ability5"					""			// Ability 5.
+		"Ability6"					""			// Ability 6 - Extra.
+		"Ability7"					""			// Ability 7 - Extra.
+		"Ability8"					""			// Ability 8 - Extra.
+
+	// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"32"		// Physical protection.
+		"MagicalResistance"				"95"			// Magical protection.
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"AttackDamageMin"			"0"			// Damage range min.
+		"AttackDamageMax"			"0"			// Damage range max.
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"AttackRate"				"0"			// Speed of attack.
+		"AttackAnimationPoint"		"0"			// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"0"			// Range within a target can be acquired.
+		"AttackRange"				"0"			// Range within a target can be attacked.
+		"ProjectileModel"			""			// Particle system model for projectile.
+		"ProjectileSpeed"			"0"			// Speed of projectile.
+
+		// Attributes
+		//----------------------------------------------------------------
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"			// Base strength
+		"AttributeStrengthGain"		"0"			// Strength bonus per level.
+		"AttributeBaseIntelligence"	"0"			// Base intelligence
+		"AttributeIntelligenceGain"	"0"			// Intelligence bonus per level.
+		"AttributeBaseAgility"		"0"			// Base agility
+		"AttributeAgilityGain"		"0"			// Agility bonus per level.
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyGoldMin"				"0"		// Gold earned min.
+		"BountyGoldMax"				"0"		// Gold earned max.
+
+		// Bounds
+		//----------------------------------------------------------------
+		"BoundsHullName"			"DOTA_HULL_SIZE_FILLER"			// Hull type used for navigation/locomotion.
+		"RingRadius"				"100"
+		"HealthBarOffset"			"475"
+		"MinimapIconSize"			"500"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_NONE"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"0"			// Turning rate.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"450"		// Base health.
+		"StatusHealthRegen"			"0"			// Health regeneration rate.
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_BADGUYS"			// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_WARD"
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"0"		// Range of vision during day light.
+		"VisionNighttimeRange"		"0"		// Range of vision at night time.
+	}
+    "dota_fountain"
+	{
+        "AttackDamageMin"			"2900"		// Damage range min.
+		"AttackDamageMax"			"3100"		// Damage range max.
+    }
+
+    "npc_dota_pudge_target_hook"
+    {
+        // General
+        //----------------------------------------------------------------
+        "BaseClass"                 "npc_dota_creature"
+        "Model"                     "models/development/invisiblebox.vmdl"
+        "SoundSet"                  "Creep_Good_Melee_Mega"
+        "ModelScale"                "0.9"
+        "Level"                     "1"
+        "ImmuneToOmnislash"         "1"
+
+        // Abilities
+        //----------------------------------------------------------------
+        "Ability1"                  "target_hook"
+
+        // Armor
+        //----------------------------------------------------------------
+        "ArmorPhysical"             "100"
+        "MagicalResistance"         "100"
+
+        // Attack
+        //----------------------------------------------------------------
+        "AttackCapabilities"        "DOTA_UNIT_CAP_NO_ATTACK"
+        "AttackDamageMin"           "5"
+        "AttackDamageMax"           "5"
+        "AttackDamageType"          "DAMAGE_TYPE_ArmorPhysical"
+        "AttackRate"                "1"
+        "AttackAnimationPoint"      "0.467"
+        "AttackAcquisitionRange"    "500"
+        "AttackRange"               "130"
+        "ProjectileModel"           ""
+        "ProjectileSpeed"           ""
+
+        // Attributes
+        //----------------------------------------------------------------
+        "AttributePrimary"          "DOTA_ATTRIBUTE_STRENGTH"
+        "AttributeBaseStrength"     "0"
+        "AttributeStrengthGain"     "0"
+        "AttributeBaseIntelligence" "0"
+        "AttributeIntelligenceGain" "0"
+        "AttributeBaseAgility"      "0"
+        "AttributeAgilityGain"      "0"
+
+        // Bounty
+        //----------------------------------------------------------------
+        "BountyXP"                  "25"
+        "BountyGoldMin"             "16"
+        "BountyGoldMax"             "24"
+
+        // Bounds
+        //----------------------------------------------------------------
+        "BoundsHullName"            "DOTA_HULL_SIZE_REGULAR"
+        "RingRadius"                "45"
+        "HealthBarOffset"           "160"
+
+        // Movement
+        //----------------------------------------------------------------
+        "MovementCapabilities"      "DOTA_UNIT_CAP_MOVE_GROUND"
+        "MovementSpeed"             "325"
+        "MovementTurnRate"          "0.5"
+
+        // Status
+        //----------------------------------------------------------------
+        "StatusHealth"              "100"
+        "StatusHealthRegen"         "0"
+        "StatusMana"                "0"
+        "StatusManaRegen"           "10"
+
+        // Team
+        //----------------------------------------------------------------
+        "TeamName"                  "DOTA_TEAM_NEUTRALS"
+        "CombatClassAttack"         "DOTA_COMBAT_CLASS_ATTACK_BASIC"
+        "CombatClassDefend"         "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+        "UnitRelationshipClass"     "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+        
+        // Vision
+        //----------------------------------------------------------------
+        "VisionDaytimeRange"        "1000"
+        "VisionNighttimeRange"      "800"
+
+        //Inventory
+        "HasInventory"              "0"
+        "Creature"
+        {
+        }
+    }
+    "npc_dota_techies_atomic_bomb"
+	{
+		// General
+		//----------------------------------------------------------------
+		"Model"						"models/bomb/bomb_geometry.vmdl"	// Model.
+		"BaseClass"					"npc_dota_creature"
+		"SoundSet"					"0"			// Name of sound set.
+		"Level"						"1"
+		"ModelScale"				"0.95"
+        "CanBeDominated"			"0"
+        "IsAncient"					"1"
+        
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"0"			// Physical protection.
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"AttackDamageMin"			"0"			// Damage range min.
+		"AttackDamageMax"			"0"			// Damage range max.	
+		"AttackRate"				"1.0"		// Speed of attack.
+		"AttackAnimationPoint"		"0.0"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"0"			// Range within a target can be acquired.
+		"AttackRange"				"0"			// Range within a target can be attacked.
+		"ProjectileModel"			""			// Particle system model for projectile.
+		"ProjectileSpeed"			"0"			// Speed of projectile.		   
+
+		// Bounds
+		//----------------------------------------------------------------
+		"HealthBarOffset"			"140"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_NONE"
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1000"		// Base health.
+		"StatusHealthRegen"			"0.0"		// Health regeneration rate.
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"700"		// Range of vision during day light.
+		"VisionNighttimeRange"		"700"		// Range of vision at night time.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_NEUTRALS"							// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_WARD"
+	}
+
+    "npc_dummy_unit"
+	{
+		"BaseClass" "npc_dota_base_additive"
+		"Model" "models/development/invisiblebox.vmdl"
+		"AttackCapabilities" "DOTA_UNIT_CAP_NO_ATTACK"
+		"BoundsHullName" "DOTA_HULL_SIZE_SMALL"
+		"MovementCapabilities" "DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed" "450"
+		"MovementTurnRate" "10"
+		"FollowRange" "250" 
+		"StatusHealth" "1" 
+		"TeamName" "DOTA_TEAM_GOODGUYS" 
+		"CombatClassAttack" "DOTA_COMBAT_CLASS_ATTACK_PIERCE"
+		"CombatClassDefend" "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+		"UnitRelationshipClass" "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_WARD"
+		"VisionDaytimeRange" "0" 
+		"VisionNighttimeRange" "0" 
+		"AttackDesire" "1.5" 
+	}
+    
+    "npc_no_limit_pet"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/courier/baby_rosh/babyroshan.vmdl"
+		"ModelScale"				"1.0"
+		"Level"						"1"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"AttackAcquisitionRange"	"0"	
+		"AttackRange"				"0"
+		"BountyXP"					"0"	
+		"BountyGoldMin"				"0"	
+		"BountyGoldMax"				"0"	
+		"RingRadius"				"50"
+		"HealthBarOffset"			"250"
+		"BoundsHullName"			"DOTA_HULL_SIZE_HERO"	
+		"CanBeDominated"            "0"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"420"
+		"MovementTurnRate"			"400"
+		"StatusHealth"				"1"
+		"VisionDaytimeRange"		"0"	
+		"VisionNighttimeRange"		"0"
+		"vscripts"                  "web/store/pet_logic.lua"
+	}
+    "npc_nature_wall_dummy"
+	{
+		"BaseClass" "npc_dota_base_additive"
+		"Model" "models/development/invisiblebox.vmdl"
+		"AttackCapabilities" "DOTA_UNIT_CAP_NO_ATTACK"
+		"BoundsHullName" "DOTA_HULL_SIZE_SMALL"
+		"MovementCapabilities" "DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed" "450"
+		"MovementTurnRate" "10"
+		"FollowRange" "250" 
+		"StatusHealth" "1" 
+		"TeamName" "DOTA_TEAM_GOODGUYS" 
+		"CombatClassAttack" "DOTA_COMBAT_CLASS_ATTACK_PIERCE"
+		"CombatClassDefend" "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+		"UnitRelationshipClass" "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_WARD"
+		"VisionDaytimeRange" "0" 
+		"VisionNighttimeRange" "0" 
+		"AttackDesire" "1.5" 
+	}
+    "npc_invoker_remenant_caster"
+	{
+		"BaseClass" "npc_dota_creature"
+		"Model" "models/heroes/invoker/invoker.vmdl"
+		"AttackCapabilities" "DOTA_UNIT_CAP_NO_ATTACK"
+		"BoundsHullName" "DOTA_HULL_SIZE_SMALL"
+		"MovementCapabilities" "DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed" "450"
+		"MovementTurnRate" "10"
+		"FollowRange" "250" 
+		"StatusHealth" "1" 
+		"TeamName" "DOTA_TEAM_GOODGUYS" 
+		"CombatClassAttack" "DOTA_COMBAT_CLASS_ATTACK_PIERCE"
+		"CombatClassDefend" "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+		"UnitRelationshipClass" "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_WARD"
+		"VisionDaytimeRange" "0" 
+		"VisionNighttimeRange" "0" 
+		"AttackDesire" "1.5" 
+		"Creature"
+		{
+			"AttachWearables"
+			{
+				// "Wearable1" { "ItemDef" "100" }
+				// "Wearable2" { "ItemDef" "99" }
+				// "Wearable3" { "ItemDef" "98" }
+				// "Wearable4" { "ItemDef" "48" }
+				// // "Wearable5" { "ItemDef" "305" }
+				// "Wearable6" { "ItemDef" "89" }
+
+				"Wearable1" { "ItemDef" "7979" }
+				"Wearable2" { "ItemDef" "7821" }
+				"Wearable3" { "ItemDef" "7849" }
+				"Wearable4" { "ItemDef" "5156" }
+				"Wearable5" { "ItemDef" "9420" }
+			}
+		}
+	}
+	"shopkeeper_loadout"
+	{
+		"BaseClass" "npc_dota_base_additive"
+		"Model" "models/shopkeeper/shop_keeper_geometry.vmdl"
+		"AttackCapabilities" "DOTA_UNIT_CAP_NO_ATTACK"
+		"BoundsHullName" "DOTA_HULL_SIZE_SMALL"
+		"MovementCapabilities" "DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed" "450"
+		"MovementTurnRate" "10"
+		"FollowRange" "250" 
+		"StatusHealth" "1" 
+		"TeamName" "DOTA_TEAM_GOODGUYS" 
+		"CombatClassAttack" "DOTA_COMBAT_CLASS_ATTACK_PIERCE"
+		"CombatClassDefend" "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+		"UnitRelationshipClass" "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_WARD"
+		"VisionDaytimeRange" "0" 
+		"VisionNighttimeRange" "0" 
+		"AttackDesire" "1.5" 
+	}
+    "fymryn_loadout"
+	{
+		"BaseClass" "npc_dota_base_additive"
+		"Model" "models/fymryn2/fymryn2_model.vmdl"
+		"AttackCapabilities" "DOTA_UNIT_CAP_NO_ATTACK"
+		"BoundsHullName" "DOTA_HULL_SIZE_SMALL"
+		"MovementCapabilities" "DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed" "450"
+		"MovementTurnRate" "10"
+		"FollowRange" "250" 
+		"StatusHealth" "1" 
+		"TeamName" "DOTA_TEAM_GOODGUYS" 
+		"CombatClassAttack" "DOTA_COMBAT_CLASS_ATTACK_PIERCE"
+		"CombatClassDefend" "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+		"UnitRelationshipClass" "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_WARD"
+		"VisionDaytimeRange" "0" 
+		"VisionNighttimeRange" "0" 
+		"AttackDesire" "1.5" 
+	}
+    "enno_loadout"
+	{
+		"BaseClass" "npc_dota_base_additive"
+		"Model" "models/enno/enno.vmdl"
+		"AttackCapabilities" "DOTA_UNIT_CAP_NO_ATTACK"
+		"BoundsHullName" "DOTA_HULL_SIZE_SMALL"
+		"MovementCapabilities" "DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed" "450"
+		"MovementTurnRate" "10"
+		"FollowRange" "250" 
+		"StatusHealth" "1" 
+		"TeamName" "DOTA_TEAM_GOODGUYS" 
+		"CombatClassAttack" "DOTA_COMBAT_CLASS_ATTACK_PIERCE"
+		"CombatClassDefend" "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+		"UnitRelationshipClass" "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_WARD"
+		"VisionDaytimeRange" "0" 
+		"VisionNighttimeRange" "0" 
+		"AttackDesire" "1.5" 
+	}
+    "jull_loadout"
+	{
+		"BaseClass" "npc_dota_base_additive"
+		"Model" "models/jull/jull.vmdl"
+		"AttackCapabilities" "DOTA_UNIT_CAP_NO_ATTACK"
+		"BoundsHullName" "DOTA_HULL_SIZE_SMALL"
+		"MovementCapabilities" "DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed" "450"
+		"MovementTurnRate" "10"
+		"FollowRange" "250" 
+		"StatusHealth" "1" 
+		"TeamName" "DOTA_TEAM_GOODGUYS" 
+		"CombatClassAttack" "DOTA_COMBAT_CLASS_ATTACK_PIERCE"
+		"CombatClassDefend" "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+		"UnitRelationshipClass" "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_WARD"
+		"VisionDaytimeRange" "0" 
+		"VisionNighttimeRange" "0" 
+		"AttackDesire" "1.5" 
+	}
+    "anessix_loadout"
+	{
+		"BaseClass" "npc_dota_base_additive"
+		"Model" "models/anessix/anessix_geometry.vmdl"
+		"AttackCapabilities" "DOTA_UNIT_CAP_NO_ATTACK"
+		"BoundsHullName" "DOTA_HULL_SIZE_SMALL"
+		"MovementCapabilities" "DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed" "450"
+		"MovementTurnRate" "10"
+		"FollowRange" "250" 
+		"StatusHealth" "1" 
+		"TeamName" "DOTA_TEAM_GOODGUYS" 
+		"CombatClassAttack" "DOTA_COMBAT_CLASS_ATTACK_PIERCE"
+		"CombatClassDefend" "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+		"UnitRelationshipClass" "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_WARD"
+		"VisionDaytimeRange" "0" 
+		"VisionNighttimeRange" "0" 
+		"AttackDesire" "1.5" 
+	}
+    "hobgen_loadout"
+	{
+		"BaseClass" "npc_dota_base_additive"
+		"Model" "models/hobgen/hobhen.vmdl"
+		"AttackCapabilities" "DOTA_UNIT_CAP_NO_ATTACK"
+		"BoundsHullName" "DOTA_HULL_SIZE_SMALL"
+		"MovementCapabilities" "DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed" "450"
+		"MovementTurnRate" "10"
+		"FollowRange" "250" 
+		"StatusHealth" "1" 
+		"TeamName" "DOTA_TEAM_GOODGUYS" 
+		"CombatClassAttack" "DOTA_COMBAT_CLASS_ATTACK_PIERCE"
+		"CombatClassDefend" "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+		"UnitRelationshipClass" "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_WARD"
+		"VisionDaytimeRange" "0" 
+		"VisionNighttimeRange" "0" 
+		"AttackDesire" "1.5" 
+	}
+    "aghanim_loadout"
+	{
+		"BaseClass" "npc_dota_base_additive"
+		"Model" "models/aghanim/aghanim.vmdl"
+		"AttackCapabilities" "DOTA_UNIT_CAP_NO_ATTACK"
+		"BoundsHullName" "DOTA_HULL_SIZE_SMALL"
+		"MovementCapabilities" "DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed" "450"
+		"ModelScale" "0.6"
+		"LoadoutScale" "0.6"
+		"MovementTurnRate" "10"
+		"FollowRange" "250" 
+		"StatusHealth" "1" 
+		"TeamName" "DOTA_TEAM_GOODGUYS" 
+		"CombatClassAttack" "DOTA_COMBAT_CLASS_ATTACK_PIERCE"
+		"CombatClassDefend" "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+		"UnitRelationshipClass" "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_WARD"
+		"VisionDaytimeRange" "0" 
+		"VisionNighttimeRange" "0" 
+		"AttackDesire" "1.5" 
+	}
+"npc_dota_anessix_golem"
+	{										
+		// General
+		//----------------------------------------------------------------
+		"Model"						"models/anessix/golem/anessix_golem.vmdl"	// Model.
+		"BaseClass"					"npc_dota_creature"
+		"SoundSet"					"Hero_WarlockGolem"			// Name of sound set.
+		"IdleSoundLoop"				"Hero_WarlockGolem.Spawn_Loop"
+		"IsSummoned"				"1"
+		"IsAncient"					"1"
+		"ModelScale"				"1"
+		"LoadoutScale"				"1.19"
+		"ConsideredHero"			"1"
+		"UnitLabel"					"golem"
+		"MinimapIcon"				"minimap_starter"
+		"MinimapIconSize"			"500"
+		// "wearable"					"8362"
+		"precache"
+		{
+			"particle"			"particles/econ/events/anniversary_10th/anniversary_10th_hat_ambient_npc_dota_hero_warlock_golem.vpcf"
+		}
+		"party_hat_effect"			"particles/econ/events/anniversary_10th/anniversary_10th_hat_ambient_npc_dota_hero_warlock_golem.vpcf"
+	
+		// Abilities
+		//----------------------------------------------------------------
+		"Ability1"					"anessix_demon_spell1"	        // Ability 2
+		"Ability2"					"anessix_demon_spell2"			// Ability 3
+		"Ability3"					"anessix_demon_spell3"			// Ability 4
+		"Ability4"					"anessix_demon_main_spell"			// Ability 1
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"0"			// Physical protection.
+		"MagicalResistance"				"33"		// Magical protection.  // this should be 33, switch it back once we implement Resistant Skin
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"90"		// Damage range min.
+		"AttackDamageMax"			"110"		// Damage range max.	
+		"AttackRate"				"1.2"		// Speed of attack.
+		"AttackAnimationPoint"		"0.26"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"500"		// Range within a target can be acquired.
+		"AttackRange"				"225"		// Range within a target can be attacked.
+		"ProjectileModel"			""			// Particle system model for projectile.
+		"ProjectileSpeed"			"0"			// Speed of projectile.		   
+		"BaseAttackSpeed"			"120"
+		// Bounds
+		//----------------------------------------------------------------
+		"HealthBarOffset"			"240"
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"98"		// Experience earn.
+		"BountyGoldMin"				"100"		// Gold earned min.
+		"BountyGoldMax"				"100"		// Gold earned max.
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"320"		// Speed.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1400"		// Base health.
+		"StatusHealthRegen"			"25"		// Health regeneration rate.
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.		 
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"1800"		// Range of vision during day light.
+		"VisionNighttimeRange"		"1800"		// Range of vision at night time.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_NEUTRALS"							// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+
+		"VoiceFile" 				"soundevents/voscripts/game_sounds_vo_warlock_golem.vsndevts"
+		//Inventory
+		"HasInventory"				"0"
+		"Creature"
+		{
+			"DisableResistance"			"40.0"	
+		}
+	}
+	"npc_dota_anessix_golem_small"
+	{										
+		// General
+		//----------------------------------------------------------------
+		"Model"						"models/items/warlock/archivist_golem/archivist_golem.vmdl"	// Model.
+		"BaseClass"					"npc_dota_creature"
+		"SoundSet"					"Hero_WarlockGolem"			// Name of sound set.
+		"IdleSoundLoop"				"Hero_WarlockGolem.Spawn_Loop"
+		"IsSummoned"				"1"
+		"IsAncient"					"1"
+		"ModelScale"				"0.7"
+		"LoadoutScale"				"1.19"
+		"UnitLabel"					"golem"
+		// "wearable"					"8362"
+		"precache"
+		{
+			"particle"			"particles/econ/events/anniversary_10th/anniversary_10th_hat_ambient_npc_dota_hero_warlock_golem.vpcf"
+		}
+		"party_hat_effect"			"particles/econ/events/anniversary_10th/anniversary_10th_hat_ambient_npc_dota_hero_warlock_golem.vpcf"
+	
+		// Abilities
+		//----------------------------------------------------------------
+		"Ability1"					""	        // Ability 2
+		"Ability2"					""			// Ability 3
+		"Ability3"					""			// Ability 4
+		"Ability4"					""			// Ability 1
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"0"			// Physical protection.
+		"MagicalResistance"				"33"		// Magical protection.  // this should be 33, switch it back once we implement Resistant Skin
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"90"		// Damage range min.
+		"AttackDamageMax"			"110"		// Damage range max.	
+		"AttackRate"				"1.2"		// Speed of attack.
+		"AttackAnimationPoint"		"0.26"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"500"		// Range within a target can be acquired.
+		"AttackRange"				"150"		// Range within a target can be attacked.
+		"ProjectileModel"			""			// Particle system model for projectile.
+		"ProjectileSpeed"			"0"			// Speed of projectile.		   
+
+		// Bounds
+		//----------------------------------------------------------------
+		"HealthBarOffset"			"240"
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"0"		// Experience earn.
+		"BountyGoldMin"				"5"		// Gold earned min.
+		"BountyGoldMax"				"5"		// Gold earned max.
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"320"		// Speed.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1400"		// Base health.
+		"StatusHealthRegen"			"0"		// Health regeneration rate.
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.		 
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"1800"		// Range of vision during day light.
+		"VisionNighttimeRange"		"1800"		// Range of vision at night time.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_NEUTRALS"							// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+
+		"VoiceFile" 				"soundevents/voscripts/game_sounds_vo_warlock_golem.vsndevts"
+		//Inventory
+		"HasInventory"				"0"
+	}
+	"npc_dota_aghanim_icon"
+	{
+		"MinimapIcon"					"minimap_aghanim"
+		"MinimapIconSize"				"600"
+		"MinimapDisableTint"			"1"
+    	"BaseClass"                    	"npc_dota_creature"
+    	"Model"                        	"models/development/invisiblebox.vmdl"
+    	"AttackCapabilities"        	"DOTA_UNIT_CAP_NO_ATTACK"
+    	"VisionDaytimeRange"        	"0"
+    	"VisionNighttimeRange"        	"0"
+    	"UnitRelationshipClass"       	"DOTA_TEAM_NEUTRALS"
+    	"MovementCapabilities"        	"DOTA_UNIT_CAP_MOVE_NONE"
+	}
+    "npc_dota_unit_statue_aghs21_device"
+    {
+        "MinimapIcon"                   ""
+        "MinimapIconSize"               "0"
+        "MinimapDisableTint"            "1"
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/props_gameplay/aghs21_device/aghs21_device.vmdl"
+        "AttackCapabilities"            "DOTA_UNIT_CAP_NO_ATTACK"
+        "VisionDaytimeRange"            "0"
+        "VisionNighttimeRange"          "0"
+        "MovementCapabilities"          "DOTA_UNIT_CAP_MOVE_GROUND"
+        "ModelScale"                    "3.5"
+    }
+    "npc_dota_unit_statue_aghanim_mad"
+    {
+        "MinimapIcon"                   ""
+        "MinimapIconSize"               "0"
+        "MinimapDisableTint"            "1"
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/aghanim/aghanim_mad.vmdl"
+        "AttackCapabilities"            "DOTA_UNIT_CAP_NO_ATTACK"
+        "VisionDaytimeRange"            "0"
+        "VisionNighttimeRange"          "0"
+        "MovementCapabilities"          "DOTA_UNIT_CAP_MOVE_GROUND"
+        "ModelScale"                    "0.75"
+    }
+    "npc_dota_unit_statue_aghanim_bath"
+    {
+        "MinimapIcon"                   ""
+        "MinimapIconSize"               "0"
+        "MinimapDisableTint"            "1"
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/aghanim/aghanim_bath.vmdl"
+        "AttackCapabilities"            "DOTA_UNIT_CAP_NO_ATTACK"
+        "VisionDaytimeRange"            "0"
+        "VisionNighttimeRange"          "0"
+        "MovementCapabilities"          "DOTA_UNIT_CAP_MOVE_GROUND"
+        "ModelScale"                    "0.75"
+    }
+    "npc_dota_unit_statue_aghanim_mech"
+    {
+        "MinimapIcon"                   ""
+        "MinimapIconSize"               "0"
+        "MinimapDisableTint"            "1"
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/aghanim/aghanim_mech.vmdl"
+        "AttackCapabilities"            "DOTA_UNIT_CAP_NO_ATTACK"
+        "VisionDaytimeRange"            "0"
+        "VisionNighttimeRange"          "0"
+        "MovementCapabilities"          "DOTA_UNIT_CAP_MOVE_GROUND"
+        "ModelScale"                    "0.75"
+    }
+    "npc_dota_unit_statue_aghanim_smith"
+    {
+        "MinimapIcon"                   ""
+        "MinimapIconSize"               "0"
+        "MinimapDisableTint"            "1"
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/aghanim/aghanim_smith.vmdl"
+        "AttackCapabilities"            "DOTA_UNIT_CAP_NO_ATTACK"
+        "VisionDaytimeRange"            "0"
+        "VisionNighttimeRange"          "0"
+        "MovementCapabilities"          "DOTA_UNIT_CAP_MOVE_GROUND"
+        "ModelScale"                    "0.75"
+    }
+
+	"npc_dota_goodguys_tower1_top_treant"
+	{
+		// General
+		//
+		"BaseClass"					"npc_dota_rotatable_building"	// Class of entity of link to.
+		"Model"						"models/trent_tower/t1.vmdl"// Model.
+		"SoundSet"					"Hero_Tiny"					// Name of sound set.
+		"MinimapIcon"				"minimap_tower90"
+		"MinimapIconSize"			"320"
+		"Level"						"1"
+		"wearable"					""
+        "ModelScale"                "1.4"
+		"CanBeDominated"		    "0"
+        "IsAncient"				    "1"
+
+        "Ability1"					"treant_tower_living_armor"
+		"Ability2"					"generic_hidden"
+		"Ability3"					"generic_hidden"
+		"Ability4"					"creep_siege"
+		"Ability5"					"treant_tower_sentry_ability"
+		"Ability6"					""
+		"Ability7"					""
+		"Ability8"					""
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"24"		// Physical protection.
+		"MagicalResistance"				"95"			// Magical protection.
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"88"
+		"AttackDamageMax"			"92"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"BaseAttackSpeed"			"110"
+		"AttackRate"				"1.9"		// Speed of attack.
+		"AttackAnimationPoint"		"0.6"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"700"		// Range within a target can be acquired.
+		"AttackRange"				"200"
+		"ProjectileModel"			"particles/base_attacks/ranged_tower_good.vpcf"		// Particle system model for projectile.
+		"ProjectileSpeed"			"750"		// Speed of projectile.
+        "AutoAttacksByDefault"      "0"
+
+		// Attributes
+		//----------------------------------------------------------------
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"			// Base strength
+		"AttributeStrengthGain"		"0"			// Strength bonus per level.
+		"AttributeBaseIntelligence"	"0"			// Base intelligence
+		"AttributeIntelligenceGain"	"0"			// Intelligence bonus per level.
+		"AttributeBaseAgility"		"0"			// Base agility
+		"AttributeAgilityGain"		"0"			// Agility bonus per level.
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyGoldMin"				"0"		// Gold earned min.
+		"BountyGoldMax"				"0"		// Gold earned max.
+
+		// Bounds
+		//----------------------------------------------------------------
+		"BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"			// Hull type used for navigation/locomotion.
+		"ProjectileCollisionSize"	"50"
+		"RingRadius"				"120"
+		"HealthBarOffset"			"350"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"1.0"			// Turning rate.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1800"
+		"StatusHealthRegen"			"0"	
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_GOODGUYS"			// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"1900"		// Range of vision during day light.
+		"VisionNighttimeRange"		"800"		// Range of vision at night time.
+
+		"AttackRangeActivityModifiers"
+		{
+			"attack_normal_range"	"0"
+			"attack_long_range"		"500"
+		}
+	}	
+
+//=================================================================================
+// Creeps: Good Tower 1 MID
+//=================================================================================
+	"npc_dota_goodguys_tower1_mid_treant"
+	{
+		// General
+		//
+		"BaseClass"					"npc_dota_rotatable_building"	// Class of entity of link to.
+		"Model"						"models/trent_tower/t1.vmdl"// Model.
+		"SoundSet"					"Hero_Tiny"					// Name of sound set.
+		"MinimapIcon"				"minimap_tower45"
+		"MinimapIconSize"			"320"
+		"Level"						"1"
+		"ModelScale"                "1.4"
+        "CanBeDominated"				"0"
+        "IsAncient"				        "1"
+		// Abilities
+		//----------------------------------------------------------------
+		
+        "Ability1"					"treant_tower_living_armor"
+		"Ability2"					"generic_hidden"
+		"Ability3"					"generic_hidden"
+		"Ability4"					"creep_siege"
+		"Ability5"					"treant_tower_sentry_ability"
+		"Ability6"					""
+		"Ability7"					""
+		"Ability8"					""
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"24"		// Physical protection.
+		"MagicalResistance"				"95"			// Magical protection.
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"88"
+		"AttackDamageMax"			"92"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"BaseAttackSpeed"			"110"
+		"AttackRate"				"1.9"		// Speed of attack.
+		"AttackAnimationPoint"		"0.6"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"700"		// Range within a target can be acquired.
+		"AttackRange"				"200"
+		"ProjectileModel"			"particles/base_attacks/ranged_tower_good.vpcf"		// Particle system model for projectile.
+		"ProjectileSpeed"			"750"		// Speed of projectile.
+        "AutoAttacksByDefault"      "0"
+
+		// Attributes
+		//----------------------------------------------------------------
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"			// Base strength
+		"AttributeStrengthGain"		"0"			// Strength bonus per level.
+		"AttributeBaseIntelligence"	"0"			// Base intelligence
+		"AttributeIntelligenceGain"	"0"			// Intelligence bonus per level.
+		"AttributeBaseAgility"		"0"			// Base agility
+		"AttributeAgilityGain"		"0"			// Agility bonus per level.
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyGoldMin"				"0"		// Gold earned min.
+		"BountyGoldMax"				"0"		// Gold earned max.
+
+		// Bounds
+		//----------------------------------------------------------------
+		"BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"			// Hull type used for navigation/locomotion.
+		"ProjectileCollisionSize"	"50"
+		"RingRadius"				"120"
+		"HealthBarOffset"			"350"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"1.0"			// Turning rate.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1800"
+		"StatusHealthRegen"			"0"	
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_GOODGUYS"			// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"1900"		// Range of vision during day light.
+		"VisionNighttimeRange"		"800"		// Range of vision at night time.
+
+		"AttackRangeActivityModifiers"
+		{
+			"attack_normal_range"	"0"
+			"attack_long_range"		"500"
+		}
+	}	
+
+//=================================================================================
+// Creeps: Good Tower 1 BOT
+//=================================================================================
+	"npc_dota_goodguys_tower1_bot_treant"
+	{
+		// General
+		//
+		"BaseClass"					"npc_dota_rotatable_building"	// Class of entity of link to.
+		"Model"						"models/trent_tower/t1.vmdl"// Model.
+		"SoundSet"					"Hero_Tiny"					// Name of sound set.
+		"MinimapIcon"				"minimap_tower90"
+		"MinimapIconSize"			"320"
+		"Level"						"1"
+		"ModelScale"                "1.4"
+        "CanBeDominated"				"0"
+        "IsAncient"				        "1"
+		// Abilities
+		//----------------------------------------------------------------
+		
+        "Ability1"					"treant_tower_living_armor"
+		"Ability2"					"generic_hidden"
+		"Ability3"					"generic_hidden"
+		"Ability4"					"creep_siege"
+		"Ability5"					"treant_tower_sentry_ability"
+		"Ability6"					""
+		"Ability7"					""
+		"Ability8"					""
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"24"		// Physical protection.
+		"MagicalResistance"				"95"			// Magical protection.
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"88"
+		"AttackDamageMax"			"92"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"BaseAttackSpeed"			"110"
+		"AttackRate"				"1.9"		// Speed of attack.
+		"AttackAnimationPoint"		"0.6"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"700"		// Range within a target can be acquired.
+		"AttackRange"				"200"
+		"ProjectileModel"			"particles/base_attacks/ranged_tower_good.vpcf"		// Particle system model for projectile.
+		"ProjectileSpeed"			"750"		// Speed of projectile.
+        "AutoAttacksByDefault"      "0"
+
+		// Attributes
+		//----------------------------------------------------------------
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"			// Base strength
+		"AttributeStrengthGain"		"0"			// Strength bonus per level.
+		"AttributeBaseIntelligence"	"0"			// Base intelligence
+		"AttributeIntelligenceGain"	"0"			// Intelligence bonus per level.
+		"AttributeBaseAgility"		"0"			// Base agility
+		"AttributeAgilityGain"		"0"			// Agility bonus per level.
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyGoldMin"				"0"		// Gold earned min.
+		"BountyGoldMax"				"0"		// Gold earned max.
+
+		// Bounds
+		//----------------------------------------------------------------
+		"BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"			// Hull type used for navigation/locomotion.
+		"ProjectileCollisionSize"	"50"
+		"RingRadius"				"120"
+		"HealthBarOffset"			"350"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"1.0"			// Turning rate.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1800"
+		"StatusHealthRegen"			"0"	
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_GOODGUYS"			// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"1900"		// Range of vision during day light.
+		"VisionNighttimeRange"		"800"		// Range of vision at night time.
+
+		"AttackRangeActivityModifiers"
+		{
+			"attack_normal_range"	"0"
+			"attack_long_range"		"500"
+		}
+	}	
+
+//=================================================================================
+// Creeps: Good Tower 2 TOP
+//=================================================================================
+	"npc_dota_goodguys_tower2_top_treant"
+	{
+		// General
+		//
+		"BaseClass"					"npc_dota_rotatable_building"	// Class of entity of link to.
+		"Model"						"models/trent_tower/t1.vmdl"// Model.
+		"SoundSet"					"Hero_Tiny"					// Name of sound set.
+		"MinimapIcon"				"minimap_tower90"
+		"MinimapIconSize"			"320"
+		"Level"						"2"
+        "ModelScale"                "1.4"
+        "CanBeDominated"				"0"
+        "IsAncient"				        "1"
+		// Abilities
+		//----------------------------------------------------------------
+		
+        "Ability1"					"treant_tower_living_armor"
+		"Ability2"					"generic_hidden"
+		"Ability3"					"treant_tower_stone_form"
+		"Ability4"					"creep_siege"
+		"Ability5"					"treant_tower_sentry_ability"
+		"Ability6"					""
+		"Ability7"					"generic_hidden"
+		"Ability8"					""
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"32"		// Physical protection.
+		"MagicalResistance"				"95"			// Magical protection.
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"170"
+		"AttackDamageMax"			"174"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"BaseAttackSpeed"			"110"
+		"AttackRate"				"1.9"		// Speed of attack.
+		"AttackAnimationPoint"		"0.6"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"700"		// Range within a target can be acquired.
+		"AttackRange"				"200"
+		"ProjectileModel"			"particles/base_attacks/ranged_tower_good.vpcf"		// Particle system model for projectile.
+		"ProjectileSpeed"			"750"		// Speed of projectile.
+        "AutoAttacksByDefault"      "0"
+
+		// Attributes
+		//----------------------------------------------------------------
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"			// Base strength
+		"AttributeStrengthGain"		"0"			// Strength bonus per level.
+		"AttributeBaseIntelligence"	"0"			// Base intelligence
+		"AttributeIntelligenceGain"	"0"			// Intelligence bonus per level.
+		"AttributeBaseAgility"		"0"			// Base agility
+		"AttributeAgilityGain"		"0"			// Agility bonus per level.
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyGoldMin"				"0"		// Gold earned min.
+		"BountyGoldMax"				"0"		// Gold earned max.
+
+		// Bounds
+		//----------------------------------------------------------------
+		"BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"			// Hull type used for navigation/locomotion.
+		"ProjectileCollisionSize"	"50"
+		"RingRadius"				"120"
+		"HealthBarOffset"			"350"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"1.0"			// Turning rate.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"2500"
+		"StatusHealthRegen"			"0"	
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_GOODGUYS"			// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"1900"		// Range of vision during day light.
+		"VisionNighttimeRange"		"1100"		// Range of vision at night time.
+
+		"AttackRangeActivityModifiers"
+		{
+			"attack_normal_range"	"0"
+			"attack_long_range"		"500"
+		}
+	}	
+
+//=================================================================================
+// Creeps: Good Tower 2 MID
+//=================================================================================
+	"npc_dota_goodguys_tower2_mid_treant"
+	{
+		// General
+		//
+		"BaseClass"					"npc_dota_rotatable_building"	// Class of entity of link to.
+		"Model"						"models/trent_tower/t1.vmdl"// Model.
+		"SoundSet"					"Hero_Tiny"					// Name of sound set.
+		"MinimapIcon"				"minimap_tower45"
+		"MinimapIconSize"			"320"
+		"Level"						"2"
+		"ModelScale"                "1.4"
+        "CanBeDominated"				"0"
+        "IsAncient"				        "1"
+		// Abilities
+		//----------------------------------------------------------------
+		
+        "Ability1"					"treant_tower_living_armor"
+		"Ability2"					"generic_hidden"
+		"Ability3"					"treant_tower_stone_form"
+		"Ability4"					"creep_siege"
+		"Ability5"					"treant_tower_sentry_ability"
+		"Ability6"					""
+		"Ability7"					"generic_hidden"
+		"Ability8"					""
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"32"		// Physical protection.
+		"MagicalResistance"				"95"			// Magical protection.
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"170"
+		"AttackDamageMax"			"174"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"BaseAttackSpeed"			"110"
+		"AttackRate"				"1.9"		// Speed of attack.
+		"AttackAnimationPoint"		"0.6"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"700"		// Range within a target can be acquired.
+		"AttackRange"				"200"
+		"ProjectileModel"			"particles/base_attacks/ranged_tower_good.vpcf"		// Particle system model for projectile.
+		"ProjectileSpeed"			"750"		// Speed of projectile.
+        "AutoAttacksByDefault"      "0"
+
+		// Attributes
+		//----------------------------------------------------------------
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"			// Base strength
+		"AttributeStrengthGain"		"0"			// Strength bonus per level.
+		"AttributeBaseIntelligence"	"0"			// Base intelligence
+		"AttributeIntelligenceGain"	"0"			// Intelligence bonus per level.
+		"AttributeBaseAgility"		"0"			// Base agility
+		"AttributeAgilityGain"		"0"			// Agility bonus per level.
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyGoldMin"				"0"		// Gold earned min.
+		"BountyGoldMax"				"0"		// Gold earned max.
+
+		// Bounds
+		//----------------------------------------------------------------
+		"BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"			// Hull type used for navigation/locomotion.
+		"ProjectileCollisionSize"	"50"
+		"RingRadius"				"120"
+		"HealthBarOffset"			"350"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"1.0"			// Turning rate.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"2500"
+		"StatusHealthRegen"			"0"	
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_GOODGUYS"			// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"1900"		// Range of vision during day light.
+		"VisionNighttimeRange"		"1100"		// Range of vision at night time.
+
+		"AttackRangeActivityModifiers"
+		{
+			"attack_normal_range"	"0"
+			"attack_long_range"		"500"
+		}
+	}	
+
+
+//=================================================================================
+// Creeps: Good Tower 2 BOT
+//=================================================================================
+	"npc_dota_goodguys_tower2_bot_treant"
+	{
+		// General
+		//
+		"BaseClass"					"npc_dota_rotatable_building"	// Class of entity of link to.
+		"Model"						"models/trent_tower/t1.vmdl"// Model.
+		"SoundSet"					"Hero_Tiny"					// Name of sound set.
+		"MinimapIcon"				"minimap_tower90"
+		"MinimapIconSize"			"320"
+		"Level"						"2"
+		"ModelScale"                "1.4"
+        "CanBeDominated"				"0"
+        "IsAncient"				        "1"
+		// Abilities
+		//----------------------------------------------------------------
+		
+        "Ability1"					"treant_tower_living_armor"
+		"Ability2"					"generic_hidden"
+		"Ability3"					"treant_tower_stone_form"
+		"Ability4"					"creep_siege"
+		"Ability5"					"treant_tower_sentry_ability"
+		"Ability6"					""
+		"Ability7"					"generic_hidden"
+		"Ability8"					""
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"32"		// Physical protection.
+		"MagicalResistance"				"95"			// Magical protection.
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"170"
+		"AttackDamageMax"			"174"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"BaseAttackSpeed"			"110"
+		"AttackRate"				"1.9"		// Speed of attack.
+		"AttackAnimationPoint"		"0.6"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"700"		// Range within a target can be acquired.
+		"AttackRange"				"200"
+		"ProjectileModel"			"particles/base_attacks/ranged_tower_good.vpcf"		// Particle system model for projectile.
+		"ProjectileSpeed"			"750"		// Speed of projectile.
+        "AutoAttacksByDefault"      "0"
+
+		// Attributes
+		//----------------------------------------------------------------
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"			// Base strength
+		"AttributeStrengthGain"		"0"			// Strength bonus per level.
+		"AttributeBaseIntelligence"	"0"			// Base intelligence
+		"AttributeIntelligenceGain"	"0"			// Intelligence bonus per level.
+		"AttributeBaseAgility"		"0"			// Base agility
+		"AttributeAgilityGain"		"0"			// Agility bonus per level.
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyGoldMin"				"0"		// Gold earned min.
+		"BountyGoldMax"				"0"		// Gold earned max.
+
+		// Bounds
+		//----------------------------------------------------------------
+		"BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"			// Hull type used for navigation/locomotion.
+		"ProjectileCollisionSize"	"50"
+		"RingRadius"				"120"
+		"HealthBarOffset"			"350"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"1.0"			// Turning rate.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"2500"
+		"StatusHealthRegen"			"0"	
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_GOODGUYS"			// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"1900"		// Range of vision during day light.
+		"VisionNighttimeRange"		"1100"		// Range of vision at night time.
+
+		"AttackRangeActivityModifiers"
+		{
+			"attack_normal_range"	"0"
+			"attack_long_range"		"500"
+		}
+	}	
+
+
+//=================================================================================
+// Creeps: Good Tower 3 TOP
+//=================================================================================
+	"npc_dota_goodguys_tower3_top_treant"
+	{
+		// General
+		//
+		"BaseClass"					"npc_dota_rotatable_building"	// Class of entity of link to.
+		"Model"						"models/trent_tower/t1.vmdl"// Model.
+		"SoundSet"					"Hero_Tiny"					// Name of sound set.
+		"MinimapIcon"				"minimap_tower90"
+		"MinimapIconSize"			"320"
+		"Level"						"3"
+		"ModelScale"                "1.4"
+        "CanBeDominated"				"0"
+        "IsAncient"				        "1"
+		// Abilities
+		//----------------------------------------------------------------
+		
+        "Ability1"					"treant_tower_living_armor"
+		"Ability2"					"treant_tower_stomp"
+		"Ability3"					"treant_tower_stone_form"
+		"Ability4"					"creep_siege"
+		"Ability5"					"treant_tower_sentry_ability"
+		"Ability6"					""
+		"Ability7"					"generic_hidden"
+		"Ability8"					""
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"16"		// Physical protection.
+		"MagicalResistance"				"80"			// Magical protection.
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"170"
+		"AttackDamageMax"			"174"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"BaseAttackSpeed"			"110"
+		"AttackRate"				"1.9"		// Speed of attack.
+		"AttackAnimationPoint"		"0.6"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"700"		// Range within a target can be acquired.
+		"AttackRange"				"200"
+		"ProjectileModel"			"particles/base_attacks/ranged_tower_good.vpcf"		// Particle system model for projectile.
+		"ProjectileSpeed"			"750"		// Speed of projectile.
+        "AutoAttacksByDefault"      "0"
+
+		// Attributes
+		//----------------------------------------------------------------
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"			// Base strength
+		"AttributeStrengthGain"		"0"			// Strength bonus per level.
+		"AttributeBaseIntelligence"	"0"			// Base intelligence
+		"AttributeIntelligenceGain"	"0"			// Intelligence bonus per level.
+		"AttributeBaseAgility"		"0"			// Base agility
+		"AttributeAgilityGain"		"0"			// Agility bonus per level.
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyGoldMin"				"0"		// Gold earned min.
+		"BountyGoldMax"				"0"		// Gold earned max.
+
+		// Bounds
+		//----------------------------------------------------------------
+		"BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"			// Hull type used for navigation/locomotion.
+		"ProjectileCollisionSize"	"50"
+		"RingRadius"				"120"
+		"HealthBarOffset"			"350"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"1.0"			// Turning rate.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"2500"
+		"StatusHealthRegen"			"0"	
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_GOODGUYS"			// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"1900"		// Range of vision during day light.
+		"VisionNighttimeRange"		"1100"		// Range of vision at night time.
+
+		"AttackRangeActivityModifiers"
+		{
+			"attack_normal_range"	"0"
+			"attack_long_range"		"500"
+		}
+	}	
+//=================================================================================
+// Creeps: Good Tower 3 MID
+//=================================================================================
+	"npc_dota_goodguys_tower3_mid_treant"
+	{
+		// General
+		//
+		"BaseClass"					"npc_dota_rotatable_building"	// Class of entity of link to.
+		"Model"						"models/trent_tower/t1.vmdl"// Model.
+		"SoundSet"					"Hero_Tiny"					// Name of sound set.
+		"MinimapIcon"				"minimap_tower45"
+		"MinimapIconSize"			"320"
+		"Level"						"3"
+		"ModelScale"                "1.4"
+        "CanBeDominated"				"0"
+        "IsAncient"				        "1"
+		// Abilities
+		//----------------------------------------------------------------
+		
+        "Ability1"					"treant_tower_living_armor"
+		"Ability2"					"treant_tower_stomp"
+		"Ability3"					"treant_tower_stone_form"
+		"Ability4"					"creep_siege"
+		"Ability5"					"treant_tower_sentry_ability"
+		"Ability6"					""
+		"Ability7"					"generic_hidden"
+		"Ability8"					""
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"16"		// Physical protection.
+		"MagicalResistance"				"80"			// Magical protection.
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"170"
+		"AttackDamageMax"			"174"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"BaseAttackSpeed"			"110"
+		"AttackRate"				"1.9"		// Speed of attack.
+		"AttackAnimationPoint"		"0.6"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"700"		// Range within a target can be acquired.
+		"AttackRange"				"200"
+		"ProjectileModel"			"particles/base_attacks/ranged_tower_good.vpcf"		// Particle system model for projectile.
+		"ProjectileSpeed"			"750"		// Speed of projectile.
+        "AutoAttacksByDefault"      "0"
+
+		// Attributes
+		//----------------------------------------------------------------
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"			// Base strength
+		"AttributeStrengthGain"		"0"			// Strength bonus per level.
+		"AttributeBaseIntelligence"	"0"			// Base intelligence
+		"AttributeIntelligenceGain"	"0"			// Intelligence bonus per level.
+		"AttributeBaseAgility"		"0"			// Base agility
+		"AttributeAgilityGain"		"0"			// Agility bonus per level.
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyGoldMin"				"0"		// Gold earned min.
+		"BountyGoldMax"				"0"		// Gold earned max.
+
+		// Bounds
+		//----------------------------------------------------------------
+		"BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"			// Hull type used for navigation/locomotion.
+		"ProjectileCollisionSize"	"50"
+		"RingRadius"				"120"
+		"HealthBarOffset"			"350"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"1.0"			// Turning rate.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"2500"
+		"StatusHealthRegen"			"0"	
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_GOODGUYS"			// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"1900"		// Range of vision during day light.
+		"VisionNighttimeRange"		"1100"		// Range of vision at night time.
+
+		"AttackRangeActivityModifiers"
+		{
+			"attack_normal_range"	"0"
+			"attack_long_range"		"500"
+		}
+	}	
+
+//=================================================================================
+// Creeps: Good Tower 3 BOT
+//=================================================================================
+	"npc_dota_goodguys_tower3_bot_treant"
+	{
+		// General
+		//
+		"BaseClass"					"npc_dota_rotatable_building"	// Class of entity of link to.
+		"Model"						"models/trent_tower/t1.vmdl"// Model.
+		"SoundSet"					"Hero_Tiny"					// Name of sound set.
+		"MinimapIcon"				"minimap_tower90"
+		"MinimapIconSize"			"320"
+		"Level"						"3"
+		"ModelScale"                "1.4"
+        "CanBeDominated"				"0"
+        "IsAncient"				        "1"
+		// Abilities
+		//----------------------------------------------------------------
+		
+        "Ability1"					"treant_tower_living_armor"
+		"Ability2"					"treant_tower_stomp"
+		"Ability3"					"treant_tower_stone_form"
+		"Ability4"					"creep_siege"
+		"Ability5"					"treant_tower_sentry_ability"
+		"Ability6"					""
+		"Ability7"					"generic_hidden"
+		"Ability8"					""
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"16"		// Physical protection.
+		"MagicalResistance"				"80"			// Magical protection.
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"170"
+		"AttackDamageMax"			"174"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"BaseAttackSpeed"			"110"
+		"AttackRate"				"1.9"		// Speed of attack.
+		"AttackAnimationPoint"		"0.6"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"700"		// Range within a target can be acquired.
+		"AttackRange"				"200"
+		"ProjectileModel"			"particles/base_attacks/ranged_tower_good.vpcf"		// Particle system model for projectile.
+		"ProjectileSpeed"			"750"		// Speed of projectile.
+        "AutoAttacksByDefault"      "0"
+
+		// Attributes
+		//----------------------------------------------------------------
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"			// Base strength
+		"AttributeStrengthGain"		"0"			// Strength bonus per level.
+		"AttributeBaseIntelligence"	"0"			// Base intelligence
+		"AttributeIntelligenceGain"	"0"			// Intelligence bonus per level.
+		"AttributeBaseAgility"		"0"			// Base agility
+		"AttributeAgilityGain"		"0"			// Agility bonus per level.
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyGoldMin"				"0"		// Gold earned min.
+		"BountyGoldMax"				"0"		// Gold earned max.
+
+		// Bounds
+		//----------------------------------------------------------------
+		"BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"			// Hull type used for navigation/locomotion.
+		"ProjectileCollisionSize"	"50"
+		"RingRadius"				"120"
+		"HealthBarOffset"			"350"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"1.0"			// Turning rate.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"2500"
+		"StatusHealthRegen"			"0"	
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_GOODGUYS"			// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"1900"		// Range of vision during day light.
+		"VisionNighttimeRange"		"1100"		// Range of vision at night time.
+
+		"AttackRangeActivityModifiers"
+		{
+			"attack_normal_range"	"0"
+			"attack_long_range"		"500"
+		}
+	}	
+
+
+//=================================================================================
+// Creeps: Good Tower 4
+//=================================================================================
+	"npc_dota_goodguys_tower4_treant"
+	{
+		// General
+		//
+		"BaseClass"					"npc_dota_rotatable_building"	// Class of entity of link to.
+		"Model"						"models/trent_tower/t1.vmdl"// Model.
+		"SoundSet"					"Hero_Tiny"					// Name of sound set.
+		"MinimapIcon"				"minimap_tower45"
+		"MinimapIconSize"			"320"
+		"Level"						"4"
+		"ModelScale"                "1.4"
+        "CanBeDominated"				"0"
+        "IsAncient"				        "1"
+		// Abilities
+		//----------------------------------------------------------------
+		
+        "Ability1"					"treant_tower_living_armor"
+		"Ability2"					"treant_tower_stomp"
+		"Ability3"					"treant_tower_stone_form"
+		"Ability4"					"creep_siege"
+		"Ability5"					"treant_tower_sentry_ability"
+		"Ability6"					""
+		"Ability7"					"generic_hidden"
+		"Ability8"					""
+
+		// Armor
+	//----------------------------------------------------------------
+		"ArmorPhysical"				"32"		// Physical protection.
+		"MagicalResistance"				"95"			// Magical protection.
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"170"
+		"AttackDamageMax"			"174"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"BaseAttackSpeed"			"110"
+		"AttackRate"				"1.9"		// Speed of attack.
+		"AttackAnimationPoint"		"0.6"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"700"		// Range within a target can be acquired.
+		"AttackRange"				"200"
+		"ProjectileModel"			"particles/base_attacks/ranged_tower_good.vpcf"		// Particle system model for projectile.
+		"ProjectileSpeed"			"750"		// Speed of projectile.
+        "AutoAttacksByDefault"      "0"
+
+		// Attributes
+		//----------------------------------------------------------------
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"			// Base strength
+		"AttributeStrengthGain"		"0"			// Strength bonus per level.
+		"AttributeBaseIntelligence"	"0"			// Base intelligence
+		"AttributeIntelligenceGain"	"0"			// Intelligence bonus per level.
+		"AttributeBaseAgility"		"0"			// Base agility
+		"AttributeAgilityGain"		"0"			// Agility bonus per level.
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyGoldMin"				"0"		// Gold earned min.
+		"BountyGoldMax"				"0"		// Gold earned max.
+
+		// Bounds
+		//----------------------------------------------------------------
+		"BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"			// Hull type used for navigation/locomotion.
+		"ProjectileCollisionSize"	"50"
+		"RingRadius"				"120"
+		"HealthBarOffset"			"350"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"1.0"			// Turning rate.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"2600"
+		"StatusHealthRegen"			"0"	
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_GOODGUYS"			// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"1900"		// Range of vision during day light.
+		"VisionNighttimeRange"		"1100"		// Range of vision at night time.
+
+		"AttackRangeActivityModifiers"
+		{
+			"attack_normal_range"	"0"
+			"attack_long_range"		"500"
+		}
+	}
+
+    "npc_dota_goodguys_fillers_treant"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/trent_statue/statue_geometry.vmdl"
+		"SoundSet"					"Hero_Broodmother"
+		"MinimapIcon"				"minimap_miscbuilding"
+        "ModelScale"                "0.8"
+        "CanBeDominated"			"0"
+        "IsAncient"				    "1"
+
+		"Ability1"					"treant_filler_ability_activate"			// Ability 1.
+		"Ability2"					"treant_filler_ability_burrow"			// Ability 2.
+		"Ability3"					"treant_filler_ability_passive_poison"			// Ability 3.
+		"Ability4"					""			// Ability 4.
+		"Ability5"					""			// Ability 5.
+		"Ability6"					""			// Ability 6 - Extra.
+		"Ability7"					""			// Ability 7 - Extra.
+		"Ability8"					""			// Ability 8 - Extra.
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"10"			// Physical protection.
+		"MagicalResistance"			"80"			    // Magical protection.
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"170"
+		"AttackDamageMax"			"174"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"BaseAttackSpeed"			"110"
+		"AttackRate"				"0.9"		// Speed of attack.
+		"AttackAnimationPoint"		"0.6"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"700"		// Range within a target can be acquired.
+		"AttackRange"				"150"
+		"ProjectileModel"			"particles/base_attacks/ranged_tower_good.vpcf"		// Particle system model for projectile.
+		"ProjectileSpeed"			"750"		// Speed of projectile.
+        "AutoAttacksByDefault"      "0"
+
+		// Attributes
+		//----------------------------------------------------------------
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"			// Base strength
+		"AttributeStrengthGain"		"0"			// Strength bonus per level.
+		"AttributeBaseIntelligence"	"0"			// Base intelligence
+		"AttributeIntelligenceGain"	"0"			// Intelligence bonus per level.
+		"AttributeBaseAgility"		"0"			// Base agility
+		"AttributeAgilityGain"		"0"			// Agility bonus per level.
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyGoldMin"				"0"		// Gold earned min.
+		"BountyGoldMax"				"0"		// Gold earned max.
+
+		// Bounds
+		//----------------------------------------------------------------
+		"BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"			// Hull type used for navigation/locomotion.
+		"RingRadius"				"100"
+		"HealthBarOffset"			"260"
+		"MinimapIconSize"			"200"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"1"			// Turning rate.
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1000"
+		"StatusHealthRegen"			"0"	
+		"StatusMana"				"0"			// Base mana.
+		"StatusManaRegen"			"0"			// Mana regeneration rate.
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"					"DOTA_TEAM_GOODGUYS"			// Team name.
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"		"900"		// Range of vision during day light.
+		"VisionNighttimeRange"		"600"		// Range of vision at night time.
+	}
+
+    "npc_map_edge_boss_hand_r"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/treant_hand/models/hand_geometry.vmdl"
+		"SoundSet"					"Creep_Good_Melee"
+		"MinimapIcon"				"minimap_miscbuilding"
+        "ModelScale"                "4"
+		"CanBeDominated"			"0"
+        "IsAncient"				    "1"
+		"Ability1"					"ability_map_edge_boss_hand_grab_enemy"
+		"Ability2"					""
+		"Ability3"					"ability_map_edge_boss_hand_smash"
+		"Ability4"					""
+		"Ability5"					""
+		"Ability6"					""
+		"Ability7"					""
+		"Ability8"					""
+		"ArmorPhysical"				"10"
+		"MagicalResistance"			"80"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"AttackDamageMin"			"170"
+		"AttackDamageMax"			"174"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"BaseAttackSpeed"			"110"
+		"AttackRate"				"0.9"
+		"AttackAnimationPoint"		"0.6"
+		"AttackAcquisitionRange"	"700"
+		"AttackRange"				"400"
+		"ProjectileModel"			"particles/base_attacks/ranged_tower_good.vpcf"
+		"ProjectileSpeed"			"750"
+        "AutoAttacksByDefault"      "0"
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseIntelligence"	"0"
+		"AttributeIntelligenceGain"	"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"BountyGoldMin"				"0"
+		"BountyGoldMax"				"0"
+		"BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"
+		"RingRadius"				"100"
+		"HealthBarOffset"			"260"
+		"MinimapIconSize"			"200"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_NONE"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"0.25"			// Turning rate.
+		"StatusHealth"				"5000"
+		"StatusHealthRegen"			"0"
+		"StatusMana"				"0"
+		"StatusManaRegen"			"0"
+		"TeamName"					"DOTA_TEAM_GOODGUYS"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		"VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"600"
+	}
+    "npc_map_edge_boss_hand_l"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/treant_hand/models/hand_geometry_mirror.vmdl"
+		"SoundSet"					"Creep_Good_Melee"
+		"MinimapIcon"				"minimap_miscbuilding"
+        "ModelScale"                "4"
+		"CanBeDominated"			"0"
+        "IsAncient"				    "1"
+		"Ability1"					"ability_map_edge_boss_hand_grab_enemy"
+		"Ability2"					""
+		"Ability3"					"ability_map_edge_boss_hand_smash"
+		"Ability4"					""
+		"Ability5"					""
+		"Ability6"					""
+		"Ability7"					""
+		"Ability8"					""
+		"ArmorPhysical"				"10"
+		"MagicalResistance"			"80"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"AttackDamageMin"			"170"
+		"AttackDamageMax"			"174"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"BaseAttackSpeed"			"110"
+		"AttackRate"				"0.9"
+		"AttackAnimationPoint"		"0.6"
+		"AttackAcquisitionRange"	"700"
+		"AttackRange"				"400"
+		"ProjectileModel"			"particles/base_attacks/ranged_tower_good.vpcf"
+		"ProjectileSpeed"			"750"
+        "AutoAttacksByDefault"      "0"
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseIntelligence"	"0"
+		"AttributeIntelligenceGain"	"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"BountyGoldMin"				"0"
+		"BountyGoldMax"				"0"
+		"BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"
+		"RingRadius"				"100"
+		"HealthBarOffset"			"260"
+		"MinimapIconSize"			"200"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_NONE"			// Type of locomotion - ground, air
+		"MovementSpeed"				"0"			// Speed
+		"MovementTurnRate"			"0.25"			// Turning rate.
+		"StatusHealth"				"5000"
+		"StatusHealthRegen"			"0"
+		"StatusMana"				"0"
+		"StatusManaRegen"			"0"
+		"TeamName"					"DOTA_TEAM_GOODGUYS"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		"VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"600"
+	}
+
+    "npc_map_edge_boss"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/treant_head/main.vmdl"
+        "ModelScale"                "1"
+		"Level"						"999"
+		"SoundSet"					"Creep_Good_Melee"					// Name of sound set.
+		"MinimapIcon"				""
+		"MinimapIconSize"			"400"
+		"HealthBarOffset"			"400"
+        "CanBeDominated"			"0"
+        "IsAncient"				    "1"
+		"Ability1"					"ability_map_edge_boss_hit"
+		"Ability2"					"ability_map_edge_boss_roar"
+		"Ability3"					"ability_map_edge_boss_change_stage"
+		"Ability4"					""
+		"Ability5"					""
+        "CustomHealthbarStyle"		"2"
+
+		"ArmorPhysical"				"60"
+		"MagicalResistance"			"60"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"AttackDamageMin"			"0"	
+		"AttackDamageMax"			"0"	
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"AttackRate"				"0"
+		"AttackAnimationPoint"		"0"
+		"AttackAcquisitionRange"	"0"
+		"AttackRange"				"0"
+		"ProjectileModel"			""
+		"ProjectileSpeed"			"0"
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseIntelligence"	"0"
+		"AttributeIntelligenceGain"	"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"BountyGoldMin"				"0"	
+		"BountyGoldMax"				"0"	
+		"BoundsHullName"			"DOTA_HULL_SIZE_BUILDING"
+		"RingRadius"				"350"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"1"
+		"MovementTurnRate"			"1"
+		"StatusHealth"				"1000000"
+		"StatusHealthRegen"			"4"
+		"StatusMana"				"0"
+		"StatusManaRegen"			"0"
+		"TeamName"					"DOTA_TEAM_GOODGUYS"
+		"VisionDaytimeRange"		"2600"
+		"VisionNighttimeRange"		"2600"
+	}
+	"npc_soul_unit"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/heroes/wisp/wisp.vmdl"
+        "ModelScale"                "1"
+        "CanBeDominated"			"0"
+        "IsAncient"				    "1"
+		"Ability1"					""
+		"Ability2"					""
+		"Ability3"					""
+		"Ability4"					""
+		"Ability5"					""
+
+		"ArmorPhysical"				"0"
+		"MagicalResistance"			"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"AttackDamageMin"			"0"	
+		"AttackDamageMax"			"0"	
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"AttackRate"				"0"
+		"AttackAnimationPoint"		"0"
+		"AttackAcquisitionRange"	"0"
+		"AttackRange"				"0"
+		"ProjectileModel"			""
+		"ProjectileSpeed"			"0"
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseIntelligence"	"0"
+		"AttributeIntelligenceGain"	"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"BountyGoldMin"				"0"	
+		"BountyGoldMax"				"0"	
+		"BoundsHullName"			"DOTA_HULL_SIZE_SMALL"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_FLY"
+		"MovementSpeed"				"100"
+		"MovementTurnRate"			"1"
+		"StatusHealth"				"1"
+		"StatusHealthRegen"			"0"
+		"StatusMana"				"0"
+		"StatusManaRegen"			"0"
+		"TeamName"					"DOTA_TEAM_GOODGUYS"
+	}
+	"npc_hg_locker"
+	{
+		"BaseClass"					"npc_dota_building"
+		"Model"						"models/trone/fbx/arc_trone.vmdl"
+        "ModelScale"                "1"
+		"SoundSet"					""					// Name of sound set.
+		"MinimapIcon"				"minimap_ancient"
+		"MinimapIconSize"			"400"
+		"HealthBarOffset"			"400"
+        "CanBeDominated"			"0"
+        "IsAncient"				    "1"
+		"Ability1"					"ability_npc_hg_locker_laser"
+		// "Ability2"					"ability_npc_hg_locker_pulse"
+		"Ability3"					"ability_npc_hg_locker_pulse_triple"
+		"Ability4"					""
+		"Ability5"					""
+
+		"ArmorPhysical"				"20"
+		"MagicalResistance"			"90"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"AttackDamageMin"			"0"	
+		"AttackDamageMax"			"0"	
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"AttackRate"				"0"
+		"AttackAnimationPoint"		"0"
+		"AttackAcquisitionRange"	"0"
+		"AttackRange"				"0"
+		"ProjectileModel"			""
+		"ProjectileSpeed"			"0"
+		"AttributePrimary"			"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseIntelligence"	"0"
+		"AttributeIntelligenceGain"	"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"BountyGoldMin"				"0"	
+		"BountyGoldMax"				"0"	
+		"BoundsHullName"			"DOTA_HULL_SIZE_BUILDING"
+		"RingRadius"				"350"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_NONE"
+		"MovementSpeed"				"1"
+		"MovementTurnRate"			"1"
+		"StatusHealth"				"25000"
+		"StatusHealthRegen"			"25"
+		"StatusMana"				"0"
+		"StatusManaRegen"			"0"
+		"TeamName"					"DOTA_TEAM_GOODGUYS"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_BUILDING"
+		"VisionDaytimeRange"		"2000"
+		"VisionNighttimeRange"		"2000"
+	}
+
+    "npc_dota_goodguys_melee_rax_top_treant"
+	{
+        "BaseClass"					"npc_dota_creature"
+        "ModelScale"                "1"
+        "Model"	                    "models/treant_melee/treant_melee.vmdl"
+        "StatusHealth"				"2200"
+		"StatusHealthRegen"			"5"
+
+        "Ability1"					"generic_hidden"
+		"Ability2"					"creep_siege"
+        "MagicalResistance"			"80"
+        "AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"0"
+		"MovementTurnRate"			"0"
+        "BoundsHullName"			"DOTA_HULL_SIZE_BARRACKS"
+		"RingRadius"				"220"
+        "VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"600"
+        "ArmorPhysical"				"15"
+        "MinimapIcon"				"minimap_racks90"
+		"HealthBarOffset"			"250"
+        "CanBeDominated"		    "0"
+        "IsAncient"				    "1"
+    }
+    "npc_dota_goodguys_melee_rax_mid_treant"
+	{
+        "BaseClass"					"npc_dota_creature"
+        "ModelScale"                "1"
+        "Model"						"models/treant_melee/treant_melee.vmdl"
+        "StatusHealth"				"2200"
+		"StatusHealthRegen"			"5"
+
+        "Ability1"					"generic_hidden"
+		"Ability2"					"creep_siege"
+        "MagicalResistance"			"80"
+        "AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"0"
+		"MovementTurnRate"			"0"
+        "BoundsHullName"			"DOTA_HULL_SIZE_BARRACKS"
+		"RingRadius"				"220"
+        "VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"600"
+        "ArmorPhysical"				"15"
+        "MinimapIcon"				"minimap_racks90"
+		"HealthBarOffset"			"250"
+        "CanBeDominated"			"0"
+        "IsAncient"				    "1"
+    }
+    "npc_dota_goodguys_melee_rax_bot_treant"
+	{
+        "BaseClass"					"npc_dota_creature"
+        "ModelScale"                "1"
+        "Model"						"models/treant_melee/treant_melee.vmdl"
+        "StatusHealth"				"2200"
+		"StatusHealthRegen"			"5"
+
+        "Ability1"					"generic_hidden"
+		"Ability2"					"creep_siege"
+        "MagicalResistance"			"80"
+        "AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"0"
+		"MovementTurnRate"			"0"
+        "BoundsHullName"			"DOTA_HULL_SIZE_BARRACKS"
+		"RingRadius"				"220"
+        "VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"600"
+        "ArmorPhysical"				"15"
+        "MinimapIcon"				"minimap_racks90"
+		"HealthBarOffset"			"250"
+        "CanBeDominated"			"0"
+        "IsAncient"				    "1"
+    }
+
+    "npc_dota_goodguys_range_rax_top_treant"
+	{
+        "BaseClass"					"npc_dota_creature"
+        "ModelScale"                "1"
+        "Model"	                    "models/treant_range/treant_melee.vmdl"
+        "StatusHealth"				"1300"
+		"StatusHealthRegen"			"0"
+
+        "Ability1"					"generic_hidden"
+		"Ability2"					"creep_siege"
+        "MagicalResistance"			"80"
+        "AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"0"
+		"MovementTurnRate"			"0"
+        "BoundsHullName"			"DOTA_HULL_SIZE_BARRACKS"
+		"RingRadius"				"220"
+        "VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"600"
+        "ArmorPhysical"				"15"
+        "MinimapIcon"				"minimap_racks90"
+		"HealthBarOffset"			"250"
+        "CanBeDominated"		    "0"
+        "IsAncient"				    "1"
+    }
+    "npc_dota_goodguys_range_rax_mid_treant"
+	{
+        "BaseClass"					"npc_dota_creature"
+        "ModelScale"                "1"
+        "Model"						"models/treant_range/treant_melee.vmdl"
+        "StatusHealth"				"1300"
+		"StatusHealthRegen"			"0"
+
+        "Ability1"					"generic_hidden"
+		"Ability2"					"creep_siege"
+        "MagicalResistance"			"80"
+        "AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"0"
+		"MovementTurnRate"			"0"
+        "BoundsHullName"			"DOTA_HULL_SIZE_BARRACKS"
+		"RingRadius"				"220"
+        "VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"600"
+        "ArmorPhysical"				"15"
+        "MinimapIcon"				"minimap_racks90"
+		"HealthBarOffset"			"250"
+        "CanBeDominated"			"0"
+        "IsAncient"				    "1"
+    }
+    "npc_dota_goodguys_range_rax_bot_treant"
+	{
+        "BaseClass"					"npc_dota_creature"
+        "ModelScale"                "1"
+        "Model"						"models/treant_range/treant_melee.vmdl"
+        "StatusHealth"				"1300"
+		"StatusHealthRegen"			"0"
+
+        "Ability1"					"generic_hidden"
+		"Ability2"					"creep_siege"
+        "MagicalResistance"			"80"
+        "AttackCapabilities"		"DOTA_UNIT_CAP_NO_ATTACK"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"0"
+		"MovementTurnRate"			"0"
+        "BoundsHullName"			"DOTA_HULL_SIZE_BARRACKS"
+		"RingRadius"				"220"
+        "VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"600"
+        "ArmorPhysical"				"15"
+        "MinimapIcon"				"minimap_racks90"
+		"HealthBarOffset"			"250"
+        "CanBeDominated"			"0"
+        "IsAncient"				    "1"
+    }
+
+    "npc_dota_barrack_unit_melee"
+    {
+        "BaseClass"                 "npc_dota_creature"
+        "Model"                     "models/items/furion/treant/np_verdant_swarm_ability/np_verdant_swarm_ability.vmdl"
+        "ModelScale"                "1.3"
+        "StatusHealth"				"3000"
+		"StatusHealthRegen"			"2.5"
+        "CanBeDominated"		    "0"
+
+        "AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"			"102"		// Damage range min.
+		"AttackDamageMax"			"114"		// Damage range max.
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"AttackRate"				"1.7"		// Speed of attack.
+		"AttackAnimationPoint"		"0.467"		// Normalized time in animation cycle to attack.
+		"AttackAcquisitionRange"	"500"		// Range within a target can be acquired.
+		"AttackRange"				"100"		// Range within a target can be attacked.
+		"ProjectileModel"			""			// Particle system model for projectile.
+		"ProjectileSpeed"			""			// Speed of projectile.
+        "MagicalResistance"			"100"
+        "BoundsHullName"			"DOTA_HULL_SIZE_REGULAR"
+		"HealthBarOffset"			"170"
+
+        "MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"250"
+		"MovementTurnRate"			"2.5"
+
+        "BountyGoldMin"				"100"
+		"BountyGoldMax"				"100"
+
+        "VisionDaytimeRange"		"900"
+		"VisionNighttimeRange"		"900"
+        "TeamName"					"DOTA_TEAM_GOODGUYS"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+    }
+
+    "npc_dota_building_tower_teleport"
+	{
+        "BaseClass"					"npc_dota_filler"
+		"Model"						"models/development/invisiblebox.vmdl"
+        "BoundsHullName"			"DOTA_HULL_SIZE_FILLER"			// Hull type used for navigation/locomotion.
+		"RingRadius"				"100"
+		"HealthBarOffset"			"0"
+		"MinimapIconSize"			"0"
+        "VisionDaytimeRange"		"0"
+		"VisionNighttimeRange"		"0"
+    }
+}
+
+#base "npc_units_custom_main.txt"

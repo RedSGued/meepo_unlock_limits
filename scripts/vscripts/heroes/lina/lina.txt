@@ -1,0 +1,515 @@
+"DOTAAbilities"
+{
+    "lina_dragon_slave"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Lina.DragonSlave"
+	
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1075"
+		"AbilityCastPoint"				"0.35"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		
+		"AbilityDuration"				"0.6875 0.6875 0.6875 0.6875"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 110 120 130"
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+
+			"dragon_slave_damage"
+			{
+				"value"							"85 165 245 325"
+				"LinkedSpecialBonus"			"lina_slow_burn"
+				"LinkedSpecialBonusField"		"impact_damage_pct"
+				"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_MULTIPLY"
+			}
+			"dragon_slave_burn_damage_tooltip"
+			{
+				"value"							"0"
+				"special_bonus_facet_lina_dot"	"=85 =165 =245 =325"
+				"LinkedSpecialBonus"			"lina_slow_burn"
+				"LinkedSpecialBonusField"		"burn_percent_tooltip"
+				"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_MULTIPLY"
+			}
+			"dragon_slave_burn_duration_tooltip"
+			{
+				"value"							"0"
+				"LinkedSpecialBonus"			"lina_slow_burn"
+				"LinkedSpecialBonusField"		"burn_duration"
+				"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_ADD"
+			}
+			"dragon_slave_speed"		"1200"
+			"dragon_slave_width_initial"	
+			{
+				"value"		"275"
+				"affected_by_aoe_increase"	"1"
+			}
+			"dragon_slave_width_end"		
+			{
+				"value"			"200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"dragon_slave_distance"			"1075"
+
+			"AbilityCooldown"				
+			{ 
+				"value"						"11 10 9 8"
+				"special_bonus_unique_lina_1"		"-3"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+    "lina_dragon_slave_30lvl"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"lina_dragon_slave"
+		"AbilityTextureName"	 	"lina_dragon_slave_30lvl"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Lina.DragonSlave"
+	
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1075"
+		"AbilityCastPoint"				"0.35"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		
+		"AbilityDuration"				"0.6875 0.6875 0.6875 0.6875"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 110 120 130"
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+
+			"dragon_slave_damage"
+			{
+				"value"							"85 165 245 325"
+				"LinkedSpecialBonus"			"lina_slow_burn"
+				"LinkedSpecialBonusField"		"impact_damage_pct"
+				"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_MULTIPLY"
+			}
+			"dragon_slave_burn_damage_tooltip"
+			{
+				"value"							"0"
+				"special_bonus_facet_lina_dot"	"=85 =165 =245 =325"
+				"LinkedSpecialBonus"			"lina_slow_burn"
+				"LinkedSpecialBonusField"		"burn_percent_tooltip"
+				"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_MULTIPLY"
+			}
+			"dragon_slave_burn_duration_tooltip"
+			{
+				"value"							"0"
+				"LinkedSpecialBonus"			"lina_slow_burn"
+				"LinkedSpecialBonusField"		"burn_duration"
+				"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_ADD"
+			}
+			"dragon_slave_speed"		"1200"
+			"dragon_slave_width_initial"	
+			{
+				"value"		"275"
+				"affected_by_aoe_increase"	"1"
+			}
+			"dragon_slave_width_end"		
+			{
+				"value"			"200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"dragon_slave_distance"			"1075"
+
+			"AbilityCooldown"				
+			{ 
+				"value"						"0.4"
+				// "special_bonus_unique_lina_1"		"=0.4"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+    "lina_light_strike_array_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/lina/lina_light_strike_array_lua"
+		"AbilityTextureName"	 	"lina_light_strike_array"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Ability.LightStrikeArray"
+
+		"AbilityCastRange"				"700"
+		"AbilityCastPoint"				"0.45 0.45 0.45 0.45"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"13 11 9 7"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 110 120 130"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+				"light_strike_array_aoe"	
+				{
+					"value" "250"
+					"affected_by_aoe_increase"	"1"
+				}
+				"light_strike_array_delay_time"	"0.5"
+				"light_strike_array_stun_duration"	"1.0 1.4 1.8 2.2"
+				"light_strike_array_damage"	
+				{
+					"value"							"110 160 210 260"
+					"special_bonus_unique_lina_3"	"+150"
+					"LinkedSpecialBonus"			"lina_slow_burn"
+					"LinkedSpecialBonusField"		"impact_damage_pct"
+					"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_MULTIPLY"
+				}
+				"light_strike_array_burn_damage_tooltip"
+				{
+					"value"							"0"
+					"special_bonus_unique_lina_3"	"+150"
+					"special_bonus_facet_lina_dot"	"=110 =160 =210 =260"
+					"LinkedSpecialBonus"			"lina_slow_burn"
+					"LinkedSpecialBonusField"		"burn_percent_tooltip"
+					"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_MULTIPLY"
+				}
+				"light_strike_array_burn_duration_tooltip"
+				{
+					"value"							"0"
+					"LinkedSpecialBonus"			"lina_slow_burn"
+					"LinkedSpecialBonusField"		"burn_duration"
+					"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_ADD"
+				}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+    "lina_fiery_soul"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"IsBreakable"					"1"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"fiery_soul_attack_speed_bonus"	
+			{
+				"value"								"8 16 24 32"
+				"special_bonus_unique_lina_2"		"+10"
+			}
+			"fiery_soul_move_speed_bonus"	
+			{
+				"value"								"1.0 1.5 2 2.5"
+				"special_bonus_unique_lina_2"		"+1"
+			}
+			"fiery_soul_magic_resist"
+			{
+				"special_bonus_unique_lina_4"		"+5"
+			}
+			"fiery_soul_max_stacks"				"7"
+			"fiery_soul_stack_duration"			"18"		
+			"bonus_spell_damage"
+			{
+				"value"								"0"
+			}
+			"target_crit_multiplier"
+			{
+				"value"												"0"
+				"special_bonus_unique_lina_crit_debuff"				"+150"
+			}
+			"target_crit_debuff_duration"
+			{
+				"value"												"0"
+				"special_bonus_unique_lina_crit_debuff"				"3.0"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+    "lina_fiery_soul_30lvl"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"lina_fiery_soul"
+		"AbilityTextureName"	 	"lina_fiery_soul_30lvl"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+        
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"IsBreakable"					"1"
+		"AbilityCooldown"				"60"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"fiery_soul_attack_speed_bonus"	
+			{
+				"value"								"8 16 24 32"
+				"special_bonus_unique_lina_2"		"+10"
+			}
+			"fiery_soul_move_speed_bonus"	
+			{
+				"value"								"1.0 1.5 2 2.5"
+				"special_bonus_unique_lina_2"		"+1"
+			}
+			"fiery_soul_magic_resist"
+			{
+				"special_bonus_unique_lina_4"		"+5"
+			}
+			"fiery_soul_max_stacks"				"7"
+			"fiery_soul_stack_duration"			"18"		
+			"bonus_spell_damage"
+			{
+				"value"								"0"
+			}
+			"target_crit_multiplier"
+			{
+				"value"												"0"
+				"special_bonus_unique_lina_crit_debuff"				"+150"
+			}
+			"target_crit_debuff_duration"
+			{
+				"value"												"0"
+				"special_bonus_unique_lina_crit_debuff"				"3.0"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+    "lina_laguna_blade"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"							// Changes dynamically with scepter	
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"FightRecapLevel"				"2"
+		"HasShardUpgrade"				"1"
+		"AbilitySound"					"Ability.LagunaBladeImpact"
+		 
+		"AbilityDraftUltScepterAbility" "lina_flame_cloak"
+
+		
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"600"
+		"AbilityCastPoint"				"0.3"
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_4"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"150 300 450"
+			
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportValue"	"0.0"	// Modifier just delays damage
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"
+			{
+				"value"							"500 750 1000"
+				"LinkedSpecialBonus"			"lina_slow_burn"
+				"LinkedSpecialBonusField"		"impact_damage_pct"
+				"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_MULTIPLY"
+			}
+			"burn_damage_tooltip"
+			{
+				"value"							"0"
+				"special_bonus_facet_lina_dot"	"=500 =700 =900"
+				"LinkedSpecialBonus"			"lina_slow_burn"
+				"LinkedSpecialBonusField"		"burn_percent_tooltip"
+				"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_MULTIPLY"
+			}
+			"burn_duration_tooltip"
+			{
+				"value"							"0"
+				"LinkedSpecialBonus"			"lina_slow_burn"
+				"LinkedSpecialBonusField"		"burn_duration"
+				"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_ADD"
+			}
+			"damage_delay"				"0.25"
+			"AbilityCooldown"
+			{
+				"value"								"70 60 50"
+				"special_bonus_unique_lina_6"		"-20"
+			}
+			"pierce_immunity"
+			{
+				"value"								"0"
+			}
+			"supercharge_duration"
+			{
+				"value"								"0"
+				"special_bonus_facet_lina_supercharge"			"+5"
+				"RequiresFacet"					"lina_supercharge"
+			}
+			"supercharge_stacks"	
+			{
+				"value"						"0 0 0"
+				"special_bonus_facet_lina_supercharge"	"=10 =11 =12"
+			}
+			"barrier_pct"
+			{
+				"value"						"0"
+				"special_bonus_shard"		"100"
+			}
+			"barrier_duration"
+			{
+				"value"						"0"
+				"special_bonus_shard"		"10"
+			}
+		}
+	}
+    "lina_laguna_blade_30lvl"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"lina_laguna_blade"
+		"AbilityTextureName"	 	"lina_laguna_blade_30lvl"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		"HasShardUpgrade"				"1"
+
+        "AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"							// Changes dynamically with scepter	
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"FightRecapLevel"				"2"
+		"AbilitySound"					"Ability.LagunaBladeImpact"
+		 
+		"AbilityDraftUltScepterAbility" "lina_flame_cloak"
+
+		
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"600"
+		"AbilityCastPoint"				"0.3"
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_4"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"
+			
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportValue"	"0.0"	// Modifier just delays damage
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+						"damage"
+			{
+				"value"							"500 750 1000"
+				"LinkedSpecialBonus"			"lina_slow_burn"
+				"LinkedSpecialBonusField"		"impact_damage_pct"
+				"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_MULTIPLY"
+			}
+			"burn_damage_tooltip"
+			{
+				"value"							"0"
+				"special_bonus_facet_lina_dot"	"=500 =700 =900"
+				"LinkedSpecialBonus"			"lina_slow_burn"
+				"LinkedSpecialBonusField"		"burn_percent_tooltip"
+				"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_MULTIPLY"
+			}
+			"burn_duration_tooltip"
+			{
+				"value"							"0"
+				"LinkedSpecialBonus"			"lina_slow_burn"
+				"LinkedSpecialBonusField"		"burn_duration"
+				"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_ADD"
+			}
+			"damage_delay"				"0.25"
+			"AbilityCooldown"
+			{
+				"value"								"70 60 50"
+				"special_bonus_unique_lina_6"		"-20"
+			}
+			"pierce_immunity"
+			{
+				"value"								"0"
+			}
+			"supercharge_duration"
+			{
+				"value"								"0"
+				"special_bonus_facet_lina_supercharge"			"+5"
+				"RequiresFacet"					"lina_supercharge"
+			}
+			"supercharge_stacks"	
+			{
+				"value"						"0 0 0"
+				"special_bonus_facet_lina_supercharge"	"=10 =11 =12"
+			}
+			"barrier_pct"
+			{
+				"value"						"0"
+				"special_bonus_shard"		"100"
+			}
+			"barrier_duration"
+			{
+				"value"						"0"
+				"special_bonus_shard"		"10"
+			}
+		}
+	}
+}

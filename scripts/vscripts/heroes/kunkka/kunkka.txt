@@ -1,0 +1,299 @@
+"DOTAAbilities"
+{ 
+    "kunkka_torrent_30lvl"
+	{
+		"BaseClass"					    "kunkka_torrent"
+		"AbilityTextureName"	 	    "kunkka_torrent_30lvl"
+        "RequiredLevel"                 "1"
+        "LevelsBetweenUpgrades"		    "1"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Ability.Torrent"
+		"AbilityCastRange"				"99999"
+		"AbilityCastPoint"				"0.4"
+		"AbilityManaCost"				"90"
+		"AbilityModifierSupportValue"	"0.5"
+		"AbilityCastAnimation"		    "ACT_DOTA_CAST_ABILITY_1"
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"					"250"
+				"affected_by_aoe_increase"	"1"
+			}
+			"movespeed_bonus"			"-40"
+			"slow_duration"				"1 2 3 4"
+			"stun_duration"
+			{
+				"value"								"1.4"
+				"special_bonus_unique_kunkka_7"		"+25%"
+			}
+			"delay"						"1.6 1.6 1.6 1.6"
+			"torrent_damage"
+			{
+				"value"			"80 160 240 320"
+				"special_bonus_unique_kunkka_7"		"+25%"
+			}
+			"percent_instant"			"0"
+			"damage_tick_interval"				"0.2"
+			"AbilityCooldown"			
+			{
+				"value"						"16 14 12 10"
+				"special_bonus_unique_kunkka_torrent_cooldown"			"-4"
+			}
+		}		
+	}
+
+    "kunkka_tidebringer_30lvl"
+	{
+		"BaseClass"					    "kunkka_tidebringer"
+		"AbilityTextureName"	 	    "kunkka_tidebringer_30lvl"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"	
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilitySound"					"Hero_Kunkka.Tidebringer.Attack"
+		"IsBreakable"					"1"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+
+		"AbilityCastRange"				"150"
+		"AbilityCastPoint"				"0.0 0.0 0.0 0.0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{		
+			"cleave_starting_width"			
+			{
+				"value"			"150"
+				"affected_by_aoe_increase"	"1"
+			}
+			"cleave_ending_width"			
+			{	
+				"value"		"500 550 600 650"
+				"affected_by_aoe_increase"	"1"
+			}
+			"cleave_distance"			
+			{
+				"value"			"650 700 800 850"
+				"affected_by_aoe_increase"	"1"
+			}
+			"damage_bonus"				
+			{
+				"value"			"30 60 90 120"
+				"special_bonus_unique_kunkka_2"		"+70"
+			}
+			"cleave_damage"				
+			{
+				"value"								"150"
+				"special_bonus_unique_kunkka_4"		"+120"
+			}
+			"movespeed_slow"
+			{
+				"value"					"0"
+				"special_bonus_unique_kunkka_tidebringer_slow"		"-60"	
+			}
+			"movespeed_slow_duration"
+			{
+				"value"					"0"
+				"special_bonus_unique_kunkka_tidebringer_slow"		"+1"	
+			}
+			"AbilityCooldown"				
+			{
+				"value"					"13.0 10.0 7.0 4.0"
+			}
+			"cooldown_reduction_per_hero_hit"
+			{
+				"value"												"0.0"
+				"special_bonus_facet_kunkka_high_tide"		"+0.8"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+    "kunkka_ghostship_30lvl"
+	{
+		"BaseClass"					    "kunkka_ghostship"
+		"AbilityTextureName"	 	    "kunkka_ghostship_30lvl"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"2"
+		"AbilitySound"					"Ability.Ghostship"
+		"AbilityDraftUltShardAbility"		"kunkka_tidal_wave"
+		"HasScepterUpgrade"				"1"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_GHOST_SHIP"
+		"AbilityCastGestureSlot"		"DEFAULT"
+		"AbilityCastRange"				"1000"
+		"AbilityCastPoint"				"0.3"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"350 475 600"
+	
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"125 175 225"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"tooltip_delay"				"3.1"
+			"ghostship_distance"		"2000"
+			"ghostship_width"			
+			{
+				"value"				"450"
+				"affected_by_aoe_increase"	"1"
+			}
+			"movespeed_bonus"			"15"	// If changing this, update value in x marks for variant 1
+			"buff_duration"				"10"
+			"stun_duration"				"1.2"
+			"ghostship_speed"			"650"
+			"ghostship_absorb"
+			{
+				"value"								"35"	// If changing this, update value in x marks for variant 1
+				"special_bonus_unique_kunkka_rum"	"+15"
+			}
+			"AbilityCooldown"				
+			{
+				"value"					"90 80 70"
+			}
+
+			"fleet_interval"
+			{
+				"special_bonus_scepter"		"2.5"
+			}
+
+			"fleet_count"
+			{
+				"special_bonus_scepter"		"2"
+			}
+
+			"fire_cannons"
+			{
+				"special_bonus_scepter"	"1"
+			}
+
+			"cannon_ball_damage_pct"		
+			{
+				"special_bonus_scepter"	"40"
+			}
+
+			"cannon_ball_distance"			
+			{
+				"special_bonus_scepter"	"1200"
+			}
+
+			"cannon_ball_speed"				
+			{
+				"special_bonus_scepter"	"1400"
+			}
+
+			"cannon_count"					
+			{
+				"special_bonus_scepter"	"4"
+			}
+
+			"cannon_ball_radius"			
+			{
+				"special_bonus_scepter"	"100"
+			}
+
+			"num_cannon_volleys"		"3"
+			"cannon_fire_interval"			
+			{
+				"special_bonus_scepter"	"0.78"
+			}
+
+			"base_cannon_rotation"		"20"
+			"rotation_per_cannon"		"12"
+			"initial_cannon_offset"		"-150"
+			"distance_between_cannons"	"75"
+		}
+	}
+
+    "kunkka_x_marks_the_spot_custom"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/kunkka/kunkka_x_marks_the_spot_custom"
+		"AbilityTextureName"			"kunkka_x_marks_the_spot"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_BOTH"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_3"
+		"AbilityCastRange"				"550 700 850 1000"
+		"AbilityCastPoint"				"0.4"
+		"AbilityCooldown"				"30 24 18 12"
+		"AbilityManaCost"				"50"
+		"LinkedAbility"					"kunkka_return_custom"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		"AbilityValues"
+		{
+            "duration"					"3.0"
+            "allied_duration"	"6.0"
+            "fow_range"				"400"
+            "fow_duration"				"5.94"
+            "ally_ms"	
+            {
+                "value"		"0"
+                "special_bonus_unique_kunkka_6"	"+25"
+            }
+            "ally_armor"			"0"
+            "rum_allies_radius"
+            {
+                "value"						"0"
+                "special_bonus_facet_kunkka_grog"	"+400"
+                "affected_by_aoe_increase"	"1"
+            }
+            "buff_duration"
+            {
+                "value"						"0"
+                "special_bonus_facet_kunkka_grog"	"+3"
+            }
+            "movespeed_bonus"				"15"
+            "ghostship_absorb"
+            {
+                "value"						"35"
+                "special_bonus_unique_kunkka_rum"	"+15"
+            }
+			"additive_movespeed_30lvl"	"40"
+			"damage_resist_30lvl"	"80"
+			"heal_pct_30lvl"	"10"
+		}
+	}
+
+	"kunkka_return_custom"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/kunkka/kunkka_x_marks_the_spot_custom"
+		"AbilityTextureName"			"kunkka_return"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityCastAnimation"			"ACT_DOTA_OVERRIDE_ABILITY_3"
+		"AbilityCastPoint"				"0.2"
+		"AbilityCooldown"				"1.0"
+		"AbilityManaCost"				"0"
+		"LinkedAbility"					"kunkka_x_marks_the_spot_custom"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+	}
+}

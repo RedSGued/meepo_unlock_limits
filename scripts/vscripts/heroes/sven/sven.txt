@@ -1,0 +1,70 @@
+"DOTAAbilities"
+{
+    "sven_storm_bolt_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+		"ScriptFile"				    "heroes/sven/sven_storm_bolt_lua/sven_storm_bolt_lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Sven.StormBoltImpact"
+        "AbilityTextureName"            "sven_storm_bolt"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		"HasScepterUpgrade"				"1"
+
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"600"
+		"AbilityCastPoint"				"0.2 0.2 0.2 0.2"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"21 18 15 12"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"80 160 240 320"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"110 115 120 125"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{       
+            "damage"    "80 160 240 320"
+            "bolt_speed"			"1000"
+            "bolt_stun_duration"	
+            {
+                "value"		"1.0 1.2 1.4 1.6"
+                "special_bonus_unique_sven_4" "+1"
+            }
+            "bolt_aoe"			
+            {
+                "value"			"270"
+                "affected_by_aoe_increase"	"1"
+            }
+            "vision_radius"		
+            {
+                "value"		"225"
+                "affected_by_aoe_increase"	"1"
+            }
+            "cast_range_bonus_scepter"		
+            {
+                "value"		"350"		
+                "RequiresScepter"			"1"
+            }
+            "scepter_bonus_damage"			"180"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+}

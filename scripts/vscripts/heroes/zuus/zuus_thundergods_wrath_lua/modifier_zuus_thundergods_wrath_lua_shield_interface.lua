@@ -1,0 +1,6 @@
+modifier_zuus_thundergods_wrath_lua_shield_interface = modifier_zuus_thundergods_wrath_lua_shield_interface or class({})
+
+function modifier_zuus_thundergods_wrath_lua_shield_interface:IsPurgable() return true end
+function modifier_zuus_thundergods_wrath_lua_shield_interface:IsPurgeException() return true end
+function modifier_zuus_thundergods_wrath_lua_shield_interface:RemoveOnDeath() return true end
+function modifier_zuus_thundergods_wrath_lua_shield_interface:IsHidden() return false end

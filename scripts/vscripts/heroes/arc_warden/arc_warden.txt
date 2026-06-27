@@ -1,0 +1,368 @@
+"DOTAAbilities"
+{
+    "arc_warden_change_team"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/arc_warden/arc_warden_change_team"
+		"AbilityTextureName"	 	"arc_warden_change_team"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"MaxLevel"					"1"
+		"AbilityCooldown"		    "20"
+        "AbilityValues"
+		{
+
+		}
+	}
+
+    "arc_warden_tempest_disabsorb"
+	{
+		"BaseClass"		"ability_lua"
+		"ScriptFile"	"heroes/arc_warden/arc_warden_tempest_disabsorb"
+		"AbilityTextureName"	"arc_warden_tempest_disabsorb"
+		"AbilityBehavior"		"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"MaxLevel"				"1"
+		"AbilityCooldown"		"0"
+	}
+
+	"arc_warden_tempest_absorb"
+	{
+		"BaseClass"		"ability_lua"
+		"ScriptFile"	"heroes/arc_warden/arc_warden_tempest_absorb"
+		"AbilityTextureName"	"arc_warden_tempest_absorb"
+		"AbilityBehavior"		"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"MaxLevel"				"1"
+		"AbilityCooldown"		"15"
+
+		"AbilityValues"
+		{
+			"speed"		"500"
+			"max_duration"	"3"
+			"max_absorb_range"	"1200"
+		}
+	}
+
+    "arc_warden_flux_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/arc_warden/arc_warden_flux_lua"
+		"AbilityTextureName"	 	"arc_warden_flux"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_ArcWarden.Flux.Target"
+		"HasScepterUpgrade"				"1"
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"16.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"75"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+            	"duration"						
+				{
+					"value"			"6.0"
+					"special_bonus_scepter"			"+2.0"
+				}
+				"search_radius"					"225"
+				"think_interval"				"0.5"
+				"damage_per_second"				
+				{
+					"value"							"15 30 45 60"
+					"special_bonus_scepter"			"+50%"
+				}
+				"move_speed_slow_pct"				
+				{
+					"value" 							"14 21 28 35"
+					"special_bonus_unique_arc_warden_4"	"+20"
+				}
+				"AbilityCastRange"			
+				{
+					"value"				"500 600 700 800"
+					"special_bonus_unique_arc_warden_5"	"+200"
+				}
+				"applies_silence"
+				{
+					"value"							"0"
+					"special_bonus_scepter"			"1"
+				}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+    "arc_warden_magnetic_field_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/arc_warden/arc_warden_magnetic_field_lua"
+		"AbilityTextureName"	 	"arc_warden_magnetic_field"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_CAN_SELF_CAST"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ALLIES_YES"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_ArcWarden.MagneticField.Cast"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastAnimation"			"ACT_DOTA_AW_MAGNETIC_FIELD"
+		"AbilityCastGestureSlot"		"DEFAULT"
+		"AbilityCastPoint"				"0.3"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"50 70 90 110"
+		
+		// Cast Range
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"900"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"					
+			{
+				"value"		"300"
+				"affected_by_aoe_increase"	"1"	
+			}
+			"knockback_enemies"
+			{
+				"value"					"0"
+			}		
+			"duration"					
+			{
+				"value"						"4 5 6 7"
+			}
+			"attack_speed_bonus"		
+			{
+				"value" 				"30 60 90 120"
+				"special_bonus_unique_arc_warden_3" 		"+25"
+			}
+			"evasion_chance"			
+			{
+				"value"					"100"
+			}		
+			"AbilityCooldown"
+			{
+				"value"						"20 19 18 17"
+				"special_bonus_unique_arc_warden_9"		"-5"
+			}
+			"affects_buildings"
+			{
+				"value"			"0"
+			}
+
+			"rune_pull_strength"
+			{
+				"value"											"0"
+				"special_bonus_facet_arc_warden_power_capture"	"+150"	// If changing this, also update rune_pull_radius
+			}
+			"rune_pull_max_speed_as_multiplier_of_pull_strength"
+			{
+				"value"											"0"
+				"special_bonus_facet_arc_warden_power_capture"	"+4.0"	// 0 is uncapped. If changing this, also update rune_pull_radius
+			}
+			"rune_pull_falloff_multiplier"
+			{
+				"value"											"0.0"
+				"special_bonus_facet_arc_warden_power_capture"	"+3.0"
+			}
+			"rune_pull_radius"
+			{
+				"value"											"0"
+				"special_bonus_facet_arc_warden_power_capture"	"=1200 =1800 =2400 =3000"	// 0 is global. If changing this, calc the max distance that runes can get pulled
+			}
+			"rune_activate_radius_buffer"
+			{
+				"value"											"0"
+				"special_bonus_facet_arc_warden_power_capture"	"+30"
+			}
+		}
+	}
+    "arc_warden_spark_wraith_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/arc_warden/arc_warden_spark_wraith_lua"
+		"AbilityTextureName"	 	"arc_warden_spark_wraith"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_ArcWarden.SparkWraith.Activate"
+
+		"AbilityCastRange"				"2000"
+		"AbilityCastPoint"				"0.3"
+
+		"HasShardUpgrade"               "1"
+
+		
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"4.0 4.0 4.0 4.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"80"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"									
+			{
+				"value"			"375"
+				"special_bonus_shard"	"+100"
+				"affected_by_aoe_increase"	"1"	
+			}
+			"duration"									"16"
+			"move_speed_slow_pct"						"100"
+
+			"base_activation_delay"							
+			{
+				"value"									"1.5"
+				"special_bonus_unique_arc_warden_7"		"-1.1"
+			}
+
+			"spark_damage_base"
+			{
+			
+				"value"									"100 170 240 310"
+				"special_bonus_unique_arc_warden"		"+50%"
+			}
+
+			"wraith_speed_base"
+			{			
+				"value"									"550"
+			}
+
+			"ministun_duration"							
+			{
+				"value"									"0.5 0.6 0.7 0.8"
+			}
+					
+			"think_interval"							"0.2"
+			"wraith_vision_radius"						
+			{
+				"value"			"300"
+				"affected_by_aoe_increase"	"1"	
+			}
+			"wraith_vision_duration"					"3.34"
+
+			"maximum_targets"
+			{
+				"value"					"1"
+				"special_bonus_shard"	"+1"
+			}
+			"second_wraith_damage_pct"
+			{
+				"value"					"0"
+				"special_bonus_shard"	"=80.0"
+			}
+			"second_wraith_speed_pct"
+			{
+				"value"					"0"
+				"special_bonus_shard"	"=100.0"
+			}
+
+			"creep_damage_bonus_pct"					"0"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+    "arc_warden_tempest_double_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/arc_warden/arc_warden_tempest_double_lua"
+		"AbilityTextureName"	 	"arc_warden_tempest_double"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"FightRecapLevel"				"2"
+		"AbilitySound"					"Hero_ArcWarden.TempestDouble"
+        "DisplayAdditionalHeroes"	    "1"
+        
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.15"
+		"AbilityCastAnimation"			"ACT_DOTA_OVERRIDE_ABILITY_4"
+		"AbilityCastGestureSlot"		"DEFAULT"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"700"
+
+
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{	
+				"value"			"60 55 50"
+			}
+			"bounty"				"180 240 300"
+			"duration"				"18 21 24"
+			"max_blind_chance"		"35.0"
+			"max_slow"				"35.0"
+			"has_debuff"
+			{
+				"value"								"1"
+				"special_bonus_unique_arc_warden_8"	"=0"
+			}
+
+			"rune_duration"
+			{
+				"value"											"0"
+				"special_bonus_facet_arc_warden_runed_replica"	"=12"
+			}
+
+			"invis_rune"
+			{
+				"value"											"0 0 0"
+				"special_bonus_facet_arc_warden_runed_replica"	"=0 =1 =1"
+			}
+
+			"arcane_rune"
+			{
+				"value"											"0 0 0"
+				"special_bonus_facet_arc_warden_runed_replica"	"=1 =1 =1"
+			}
+
+			"haste_rune"
+			{
+				"value"											"0 0 0"
+				"special_bonus_facet_arc_warden_runed_replica"	"=0 =0 =1"
+			}		
+		}
+	}
+}

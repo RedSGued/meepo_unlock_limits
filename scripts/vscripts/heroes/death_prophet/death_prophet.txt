@@ -1,0 +1,33 @@
+"DOTAAbilities"
+{
+    "death_prophet_witchcraft_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/death_prophet/death_prophet_witchcraft_lua"  
+        "AbilityTextureName"            "death_prophet_witchcraft"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+		"MaxLevel"						"1"
+		"Innate"						"1"
+		"IsBreakable"					"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"movement_speed_pct_base"			"0.5"
+			"movement_speed_pct_per_level"		"0.75"
+			"cooldown_reduction_pct_per_level"	"0.75"
+			"movement_speed_tooltip"
+			{
+				"dynamic_value"					"true"
+			}
+			"cooldown_reduction_tooltip"
+			{
+				"dynamic_value"					"true"
+			}
+		}
+	}
+}

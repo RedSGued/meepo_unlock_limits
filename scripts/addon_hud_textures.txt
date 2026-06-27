@@ -1,0 +1,22 @@
+"sprites/640_hud"
+{
+    "TextureData"
+    {
+        "minimap_fymryn"
+		{
+			"file"		"materials/vgui/hud/minimap_fymryn.vmat"
+			"x"		"0"
+			"y"		"0"
+			"width"		"32"
+			"height"		"32"
+		}
+		"minimap_time_rune"
+		{
+			"file"		"materials/vgui/hud/minimap_time_rune.vmat"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"		"64"
+		}
+    }
+}

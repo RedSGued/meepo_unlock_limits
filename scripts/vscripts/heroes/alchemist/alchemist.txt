@@ -1,0 +1,347 @@
+"DOTAAbilities"
+{
+    "alchemist_acid_spray"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.1"
+		"AbilityCastRange"				"900"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"22.0 21 20 19"
+		
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"105 110 115 120"
+		
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"				
+			{
+				"value"		"350 375 400 425"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"				"15"
+			"damage"
+			{
+				"value"			"25 30 35 40"
+				"CalculateSpellDamageTooltip" "1"
+			}
+			"armor_reduction"		
+			{
+				"value"						"3 4 5 6"
+				"special_bonus_unique_alchemist_5"		"+1"
+			}
+			"armor_allies"	
+			{
+				"value"					"0"
+				"special_bonus_unique_alchemist_3"	"+1"
+			}
+			"tick_rate"				"1.0"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+    "alchemist_acid_spray_30lvl"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					    "alchemist_acid_spray"
+		"AbilityTextureName"	 	    "alchemist_acid_spray_30lvl"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.1"
+		"AbilityCastRange"				"900"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityChargeRestoreTime"		"22.0 21 20 19"
+		"AbilityCharges"                "3"
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"105 110 115 120"
+		
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"				
+			{
+				"value"		"350 375 400 425"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"				"15"
+			"damage"
+			{
+				"value"			"25 30 35 40"
+				"CalculateSpellDamageTooltip" "1"
+			}
+			"armor_reduction"		
+			{
+				"value"						"3 4 5 6"
+				"special_bonus_unique_alchemist_5"		"+1"
+			}
+			"armor_allies"	
+			{
+				"value"					"0"
+				"special_bonus_unique_alchemist_3"	"+1"
+			}
+			"tick_rate"				"1.0"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+    "alchemist_unstable_concoction_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/alchemist/alchemist_unstable_concoction_lua"
+		"AbilityTextureName"	 	"alchemist_unstable_concoction"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Alchemist.UnstableConcoction.Fuse"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"775" // for visualization on hover
+		"AbilityCastPoint"				"0.0"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"17"
+		
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"brew_time"					"5.0"
+			"brew_explosion"			"5.5"
+			"min_stun"					"0.25"
+			"max_stun"					"1.7 2.2 2.7 3.2"
+			"min_damage"				"0"
+			"max_damage"				
+			{ 
+				"value"					"150 220 290 360"
+				"special_bonus_unique_alchemist_2"		"+400"
+			}
+
+			"radius"
+			{
+				"value"					"250"
+				"special_bonus_unique_alchemist"	"+125"
+				"affected_by_aoe_increase"	"1"
+			}
+			"move_speed"				"4 8 12 16"
+			"chemical_rage_cooldown_reduction_pct"
+			{
+				"value"					"0"
+				"special_bonus_facet_alchemist_mixologist"				"=35"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+    "alchemist_unstable_concoction_throw_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/alchemist/alchemist_unstable_concoction_lua"
+		"AbilityTextureName"	 	"alchemist_unstable_concoction_throw"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_NOT_CREEP_HERO"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"775"
+		"AbilityCastPoint"				"0.2"
+  		"AbilityCastAnimation"			"ACT_INVALID"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportBonus"	"120"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"brew_time"					"5.0"
+			"min_stun"					"0.25"
+			"max_stun"					"1.75 2.25 2.75 3.25"
+			"min_damage"				"0"
+			"max_damage"				
+			{ 
+				"value"					"150 220 290 360"
+				"special_bonus_unique_alchemist_2"		"+400"
+			}
+			"projectile_speed"			"900"
+			"midair_explosion_radius"
+			{
+				"value"					"250"
+				"special_bonus_unique_alchemist"	"+125"
+				"affected_by_aoe_increase"	"1"
+			}			
+			"brew_explosion"			"7.0"
+		}
+	}
+    "alchemist_chemical_rage_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/alchemist/alchemist_chemical_rage_lua"
+		"AbilityTextureName"	 	"alchemist_chemical_rage"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"2"
+		"AbilitySound"					"Hero_Alchemist.ChemicalRage.Cast"
+
+		"AbilityDraftUltShardAbility"  "alchemist_berserk_potion"
+		"AbilityDraftPreAbility"		"alchemist_goblins_greed"
+
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.0"
+		"AbilityCastAnimation"			"ACT_INVALID"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"60.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"50 75 100"
+
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"				"30"
+			"transformation_time"	"0.35"
+			"base_attack_time"		
+			{
+				"value"		"1.2 1.1 1.0"
+				"special_bonus_unique_alchemist_8"		"-0.1"
+
+			}
+			"bonus_health"			"0"
+			"bonus_health_regen"
+			{
+				"value"	"60 90 120"
+				"special_bonus_unique_alchemist_4"		"+50"
+			}
+			"bonus_mana_regen"		"0"
+			"bonus_movespeed"
+			{
+				
+				"value"		"20 30 40"
+				"special_bonus_unique_alchemist_6"			"+50"
+			}
+			"scepter_gold_damage"
+			{
+				"value"						"2"
+				"RequiresScepter"			"1"
+			}
+			"scepter_bonus_damage"
+			{
+				"value"						"25"
+				"RequiresScepter"			"1"
+			}
+			"scepter_spell_amp"
+			{
+				"value"						"5"
+				"RequiresScepter"			"1"
+			}
+		}
+	}
+    "alchemist_corrosive_weaponry"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilitySound"					"Hero_Meepo.Geostrike"
+		"IsBreakable"					"1"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{		
+			"max_stacks"				"7 10 13 16"
+			"debuff_duration"			"4.0"
+			"slow_per_stack"			"2 2.5 3 3.5"
+			"attack_damage_per_stack"	"1.5 2 2.5 3"
+			"stacks_per_attack"			"2"
+			"one_tooltip"				"1"
+			"attack_dmg_per_stack"		"2 2.5 3 3.5"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+    "alchemist_corrosive_weaponry_30lvl"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					    "alchemist_corrosive_weaponry"
+		"AbilityTextureName"	 	    "alchemist_corrosive_weaponry_30lvl"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilitySound"					"Hero_Meepo.Geostrike"
+		"IsBreakable"					"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{		
+			"max_stacks"				"7 10 13 16"
+			"debuff_duration"			"4.0"
+			"slow_per_stack"			"2 2.5 3 3.5"
+			"attack_damage_per_stack"	"1.5 2 2.5 3"
+			"stacks_per_attack"			"2"
+			"one_tooltip"				"1"
+			"attack_dmg_per_stack"		"2 2.5 3 3.5"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+}

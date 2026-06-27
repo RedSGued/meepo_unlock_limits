@@ -1,0 +1,312 @@
+"DOTAAbilities"
+{
+    "meepo_earthbind"
+    {
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+    }
+    "meepo_poof"
+    {
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+    }
+    "meepo_geostrike"
+    {
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+    }
+    "meepo_ransack"
+    {
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+    }
+	"meepo_30_level_tracker"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/meepo/meepo_30_level_tracker"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"	 	"meepo_divided_we_stand"
+
+        "MaxLevel"                  "10"
+        "RequiredLevel"             "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityValues"
+		{
+			"tooltip_clones"	
+			{
+				"value"				"1 2 3"
+				"special_bonus_facet_meepo_more_meepo" "=0"
+			}
+			"tooltip_clones_multiplicity"
+			{
+				"value"				"1 2 3 4"
+				"RequiresFacet"	"meepo_more_meepo"
+			}
+			"tooltip_share_percentage"		"20"
+			"tooltip_share_percentage_scepter"		"100"
+			"respawn"		"0.0"
+			"tooltip_respawn"		"20"
+			"magic_resist"	
+			{
+				"value"				"10 15 20"				
+			}
+
+			// Flipping which facet is affect these for tooltips so they don't show as modified by facet
+			"tooltip_magic_resist"
+			{
+				"value"				"10 15 20"
+				"special_bonus_facet_meepo_more_meepo" "=0"
+			}
+			"tooltip_magic_resist_multiplicity"
+			{
+				"value"				"10 15 20 20"
+				"special_bonus_facet_meepo_pack_rat" "=0"
+			}
+			"required_level"
+			{
+				"value"				"1"
+				"special_bonus_facet_meepo_more_meepo"		"=1"
+			}
+			"levels_between_upgrades"
+			{
+				"value"				"1"
+				"special_bonus_facet_meepo_more_meepo"		"=1"
+
+			}
+			"max_level"
+			{
+				"value"					"10"
+				"special_bonus_facet_meepo_more_meepo"		"=10"
+			}
+			"main_meepo_stats_pct"
+			{
+				"value"				"100"
+				"special_bonus_facet_meepo_more_meepo"		"=85"
+			}
+		}
+	}
+    "meepo_earthbind_30lvl"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					    "meepo_earthbind"
+		"AbilityTextureName"	 	    "meepo_earthbind_30lvl"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Meepo.Earthbind.Cast"
+        "RequiredLevel"                 "1"
+        "LevelsBetweenUpgrades"		    "1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"750 900 1050 1200"
+		"AbilityCastPoint"				"0.3"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"70 80 90 100"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+				"duration"				"2.0"
+				"radius"				
+				{
+					"value"				"220"
+					"affected_by_aoe_increase"	"1"
+				}
+				"speed"					"1200"
+				"megameepo_net_offset"		
+				{
+					"value"			"160"
+					"affected_by_aoe_increase"	"1"
+				}
+				"true_strike"
+				{
+					"special_bonus_unique_meepo_4"	"1"
+				}
+				"AbilityCooldown"
+				{
+					"value"							"16 14 12 10"
+					"special_bonus_unique_meepo_3"	"-2.5"
+				}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+    "meepo_poof_30lvl"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					    "meepo_poof"
+		"AbilityTextureName"	 	    "meepo_poof_30lvl"
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_NORMAL_WHEN_STOLEN | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_ALT_CASTABLE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Meepo.Poof"
+        "RequiredLevel"                 "1"
+        "LevelsBetweenUpgrades"		    "1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityChannelTime"			"0.0"
+		"AbilityCastPoint"				"1.5"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"12 10 8 6"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"80"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+
+			"cast_duration"
+			{
+				"value"						"1.5"
+				"special_bonus_unique_meepo_poof_cast_point"			"-1"
+			}
+
+			"radius"				
+			{
+				"value"				"400"
+				"affected_by_aoe_increase"	"1"
+
+			}
+			"poof_damage"			
+			{
+				"value"			"50 80 110 140"
+				"special_bonus_unique_meepo_2"	"+50"
+			}
+
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+    "meepo_ransack_30lvl"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					    "meepo_ransack"
+		"AbilityTextureName"	 	    "meepo_ransack_30lvl"
+        "RequiredLevel"                 "1"
+        "LevelsBetweenUpgrades"		    "1"
+		
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilitySound"					"Hero_Meepo.Geostrike"
+		"IsBreakable"					"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{		
+				"health_steal_heroes"	
+				{
+					"value"			"9 12 15 18"
+					"DamageTypeTooltip"			"DAMAGE_TYPE_PURE"
+				"special_bonus_unique_meepo_6" "+8"
+				}
+				"health_steal_creeps"	
+				{
+					"value"				"3 5 7 9"
+					"DamageTypeTooltip"			"DAMAGE_TYPE_PURE"
+				"special_bonus_unique_meepo_6" "+8"
+				}			
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+    "meepo_divided_we_stand"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"DisplayAdditionalHeroes"	"1"
+		"LevelsBetweenUpgrades"		"7"
+		"RequiredLevel"			"4"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		
+			
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"tooltip_clones"	
+			{
+				"value"				"1 2 3"
+				"special_bonus_facet_meepo_more_meepo" "=0"
+			}
+			"tooltip_clones_multiplicity"
+			{
+				"value"				"1 2 3 4"
+				"RequiresFacet"	"meepo_more_meepo"
+			}
+			"tooltip_share_percentage"		"20"
+			"tooltip_share_percentage_scepter"		"100"
+			"respawn"		"0.0"
+			"tooltip_respawn"		"20"
+			"magic_resist"	
+			{
+				"value"				"10 15 20"				
+			}
+
+			// Flipping which facet is affect these for tooltips so they don't show as modified by facet
+			"tooltip_magic_resist"
+			{
+				"value"				"10 15 20"
+				"special_bonus_facet_meepo_more_meepo" "=0"
+			}
+			"tooltip_magic_resist_multiplicity"
+			{
+				"value"				"10 15 20 20"
+				"special_bonus_facet_meepo_pack_rat" "=0"
+			}
+
+			"required_level"
+			{
+				"value"				"1"
+				"special_bonus_facet_meepo_more_meepo"		"=1"
+			}
+			"levels_between_upgrades"
+			{
+				"value"				"1"
+				"special_bonus_facet_meepo_more_meepo"		"=1"
+
+			}
+			"max_level"
+			{
+				"value"					"100"
+				"special_bonus_facet_meepo_more_meepo"		"=100"
+			}
+			"main_meepo_stats_pct"
+			{
+				"value"				"100"
+				"special_bonus_facet_meepo_more_meepo"		"=85"
+			}
+		}
+	}  
+}

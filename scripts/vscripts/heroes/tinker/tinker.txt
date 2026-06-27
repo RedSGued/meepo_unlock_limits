@@ -1,0 +1,643 @@
+"DOTAAbilities"
+{
+    "tinker_laser"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+		"HasScepterUpgrade"			"1"
+		"AbilitySound"					"Hero_Tinker.Laser"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"600"
+		"AbilityCastPoint"				"0.4"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"19 18 17 16"
+
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"95 105 115 125"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportValue"	"0.3"	// Primarily about the damageo
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+"miss_rate"				"100"
+			"duration"			
+			{	
+				"value"			"2.0 2.25 2.5 2.75"
+			}
+			"laser_damage"
+				{
+					"value" "75 125 175 225"
+					"special_bonus_unique_tinker" "+50"
+				}	
+				"radius_explosion"
+				{
+					"value"			"0"
+					"special_bonus_unique_tinker_4"	"+200"
+					"affected_by_aoe_increase"	"1"
+				}
+				"splash_pct"		"100"
+				"scepter_bonus_cast_range"		
+				{
+					"value"		"0"
+					"RequiresScepter"				"1"
+				}
+				"scepter_reduction_pct"		
+				{
+					"value"		"13"
+					"RequiresScepter"				"1"
+				}						
+				"scepter_bounce_radius"		
+				{
+					"value"			"700"
+					"affected_by_aoe_increase"	"1"
+					"RequiresScepter"				"1"
+				}			
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+    "tinker_laser_30lvl"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"tinker_laser"
+		"AbilityTextureName"	 	"tinker_laser_30lvl"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+		"HasScepterUpgrade"			"1"
+		"AbilitySound"					"Hero_Tinker.Laser"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"600"
+		"AbilityCastPoint"				"0.4"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"19 18 17 16"
+
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"95 105 115 125"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportValue"	"0.3"	// Primarily about the damageo
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+				"miss_rate"				"100"
+				"duration"			
+				{	
+					"value"			"2.0 2.25 2.5 2.75"
+				}
+				"laser_damage"			
+				{
+					"value" "75 125 175 225"
+					"special_bonus_unique_tinker" "+50"
+				}	
+				"radius_explosion"
+				{
+					"value"			"0"
+					"special_bonus_unique_tinker_4"	"+200"
+					"affected_by_aoe_increase"	"1"
+				}
+				"splash_pct"		"100"
+				"scepter_bonus_cast_range"		
+				{
+					"value"		"0"
+					"RequiresScepter"				"1"
+				}
+				"scepter_reduction_pct"		
+				{
+					"value"		"13"
+					"RequiresScepter"				"1"
+				}						
+				"scepter_bounce_radius"		
+				{
+					"value"			"700"
+					"affected_by_aoe_increase"	"1"
+					"RequiresScepter"				"1"
+				}		
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+    "tinker_march_of_the_machines_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/tinker/tinker_march_of_the_machines_lua"
+		"AbilityTextureName"	 	"tinker_march_of_the_machines"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilitySound"					"Hero_Tinker.March_of_the_Machines"
+		"HasScepterUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"300"
+		"AbilityCastPoint"				"0.53"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"35.0 33.0 31.0 29.0"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 120 140 160"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"				
+			{
+				"value"		"900"
+				"affected_by_aoe_increase"	"1"
+			}
+			"collision_radius"		"50"
+			"splash_radius"			"150"
+			"duration"
+			{
+				"value"											"6.0"
+				"special_bonus_unique_tinker_march_duration"	"+1.0"
+			}
+			"speed"					"400"
+			"machines_per_sec"		"24"
+			"distance"				"1800"
+			"damage"				"13 22 31 40"
+			
+			"heal_per_second"
+			{
+				"value"									"0"
+				"special_bonus_facet_tinker_repair_bots"	"+14 +21 +28 +35"
+			}
+
+			"heal_duration"
+			{
+				"value"									"0"
+				"special_bonus_facet_tinker_repair_bots"	"+4"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+    "tinker_deploy_turrets"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"AbilitySound"					"Hero_Tinker.Turret"
+		"HasScepterUpgrade"				"1"
+		
+		"FightRecapLevel"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"600"
+		"AbilityCastPoint"				"0.1"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"24 22 20 18"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 120 140 160"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"drop_aoe_radius"
+			{
+				"value"		"250"
+				"affected_by_aoe_increase"	"1"
+			}
+			"drop_delay"					"0.5"
+			"drop_knockback_distance"	"100"
+			"drop_knockback_distance_tinker"
+			{
+				"value"		"350"
+				"special_bonus_unique_tinker_deploy_turrets_knockback"	"+100"
+			}
+			"drop_count"					"1"
+			"drop_interval"				"0.22"
+			"turrets_per_drop"			"3"
+
+			"drop_damage"
+			{
+				"value"			"40 80 120 160"
+			}
+			"missile_damage"
+			{
+				"value"			"20 40 60 80"
+				"special_bonus_unique_tinker_deploy_turrets_missile_damage"	"+60"
+			}
+			"missile_speed"				"1200"
+			
+			"turret_hp"
+			{
+				"value"			"40 80 120 160"
+			}
+
+			"missile_target_range"
+			{
+				"value"		"650 700 750 800"
+			}
+			"missile_range"
+			{
+				"value"		"750 800 850 900"
+			}
+			"missile_width"				"70"
+
+			"turret_duration"
+			{
+				"value"			"3 4.5 6 7.5"
+				"special_bonus_unique_tinker_deploy_turrets_turret_duration"	"+1.5"
+			}
+			"missile_spawn_interval"
+			{
+				"value"		"1.5"
+				"special_bonus_scepter"			"-0.3"
+			}
+			"upgraded"
+			{
+				"value"									"0"
+				"special_bonus_unique_tinker_deploy_turrets_upgrade"	"1"
+			}
+			
+			"radius_explosion"
+			{
+				"value"			"200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"splash_pct"					"50"
+
+			"activation_time"
+			{
+				"value"			"0.3"
+				"special_bonus_scepter"			"-0.3"
+			}
+		}
+	}
+	"tinker_defense_matrix"
+	{
+		"BaseClass"						"tinker_defense_matrix"
+		"AbilityTextureName"			"tinker_defense_matrix"
+		"MaxLevel"						"4"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"AbilityCastRange"				"700"
+		"AbilityCastPoint"				"0.2"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+		"AbilityCooldown"				"20"
+		"AbilityManaCost"				"90 105 120 135"
+		"AbilityValues"
+		{
+			"damage_absorb"				"160 320 480 640"
+			"status_resistance"			"25 30 35 40"
+			"barrier_duration"			"25"
+			"cooldown_reduction"			"0"
+			"flicker_range"				"0"
+			"flicker_angle"				"90"
+		}
+	}
+"tinker_defense_matrix_30lvl"
+  	{
+ 		"BaseClass"					"ability_lua"
+ 		"ScriptFile"					"heroes/tinker/tinker_defense_matrix_30lvl.lua"
+ 		"AbilityTextureName"	 		"tinker_defense_matrix_30lvl"
+         "RequiredLevel"         	"1"
+         "LevelsBetweenUpgrades"		"1"
+
+ 		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		
+		"FightRecapLevel"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"700"
+		"AbilityCastPoint"				"0.2"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"20"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"90 105 120 135"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage_absorb"
+			{
+				"value"							"160 320 480 640"
+				"special_bonus_unique_tinker_7"	"+120"
+			}
+			"status_resistance"
+			{
+				"value"															"25 30 35 40"
+				"special_bonus_unique_tinker_defense_matrix_status_resistance"	"+20"
+			}
+			"barrier_duration"
+			{
+				"value"							"25"
+				"special_bonus_unique_tinker_3"	"+10"
+			}
+			"cooldown_reduction"
+			{
+				"value"						"0"
+			}
+
+			"flicker_range"
+			{
+				"value"											"0"
+				"special_bonus_facet_tinker_translocator"	"+350"
+			}
+			"flicker_angle"							"90"
+		}
+	}
+	"tinker_warp_grenade"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_DONT_ALERT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"MaxLevel"						"1"
+		"FightRecapLevel"				"1"
+		"IsGrantedByShard"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"700"
+		"AbilityCastPoint"				"0.2"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_5"
+		
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"15"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"80"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+				"damage"					"150"
+				"max_distance"				"2000"
+				
+				// Warp amount is scaled by proportion of cast range
+				"warp_distance_factor"		"0.6"
+				"warp_distance_pct_tooltip"	"60"
+
+				"range_reduction"		"40"
+				"debuff_duration"		"2"
+		}
+	}
+	"tinker_heat_seeking_missile"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_FOW_VISIBLE | DOTA_UNIT_TARGET_FLAG_NO_INVIS | DOTA_UNIT_TARGET_FLAG_NOT_CREEP_HERO"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Tinker.Heat-Seeking_Missile"
+		"IsOnCastbar"						"0"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0 0 0 0"
+		"AbilityCastRange"				"1500"
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"18"
+
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"105 115 125 135"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{ 
+				"damage"			"120 200 280 360"
+				"radius"			
+				{
+					"value"	"1500"
+					"affected_by_aoe_increase"	"1"
+				}
+				"targets"			
+				{
+					"value"	"2 2 2 2"
+				}
+				"speed"				"700"
+				"radius_explosion"				"0"
+				"splash_pct"		"0"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+"tinker_rearm"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_MOVEMENT"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilitySound"					"Hero_Tinker.Rearm"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+		"HasShardUpgrade"	"1"
+		"AbilityDraftUltShardAbility"		"tinker_warp_grenade"
+		"AbilityDraftExtraAbilities"
+		{
+			"tinker_warp_grenade"	"shard"
+			"tinker_keen_teleport"	""
+		}
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0"		
+		"AbilityChannelTime"				"2.75 2.44 2.13"		
+		"AbilityCastAnimation"		"ACT_DOTA_CHANNEL_ABILITY_4"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"7 6 5"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 150 200"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"magic_resistance"
+			{
+				"value"													"0"
+			}
+			"armor_duration"
+			{
+				"value"													"0"
+			}
+			"affects_items"
+			{
+				"value"									"1"
+			}
+		}
+	}
+"tinker_warp_grenade"
+ 	{
+ 		"BaseClass"						"tinker_warp_grenade"
+ 		"AbilityTextureName"			"tinker_warp_grenade"
+ 		"MaxLevel"						"1"
+ 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_DONT_ALERT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES"
+ 		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+ 		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+ 		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+ 		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+ 		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+ 		"FightRecapLevel"				"1"
+ 		"IsGrantedByShard"				"1"
+		"AbilityCastRange"				"700"
+		"AbilityCastPoint"				"0.2"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_5"
+		"AbilityCooldown"				"15"
+		"AbilityManaCost"				"80"
+		"AbilityValues"
+		{
+			"damage"					"150"
+			"max_distance"				"2000"
+			"warp_distance_factor"		"0.6"
+			"warp_distance_pct_tooltip"	"60"
+			"range_reduction"			"40"
+			"debuff_duration"			"2"
+		}
+	}
+    "tinker_rearm_30lvl"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"tinker_rearm"
+		"AbilityTextureName"	 	"tinker_rearm_30lvl"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_MOVEMENT"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilitySound"					"Hero_Tinker.Rearm"
+
+		"HasShardUpgrade"	"1"
+		"AbilityDraftUltShardAbility"		"tinker_warp_grenade"
+		"AbilityDraftExtraAbilities"
+		{
+			"tinker_warp_grenade"	"shard"
+		}
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0"		
+		"AbilityChannelTime"				"2.75 2.44 2.13"		
+		"AbilityCastAnimation"		"ACT_DOTA_CHANNEL_ABILITY_4"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"3"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 150 200"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"magic_resistance"
+			{
+				"value"													"0"
+				// "special_bonus_unique_tinker_rearm_magic_resistance"	"+50"
+			}
+			"armor_duration"
+			{
+				"value"													"0"
+				"special_bonus_unique_tinker_rearm_magic_resistance"	"+4"
+			}
+			"affects_items"
+			{
+				"value"									"1"
+			}
+		}
+	}
+}

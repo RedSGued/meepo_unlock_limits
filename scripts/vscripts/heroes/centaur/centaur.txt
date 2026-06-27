@@ -1,0 +1,19 @@
+"DOTAAbilities"
+{
+    "centaur_horsepower_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+        "BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/centaur/centaur_horsepower_lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_INNATE_UI "
+		"MaxLevel"						"1"
+		"Innate"						"1"
+		"AbilityValues"
+		{
+			"strength_to_movement_pct"			"30"
+			"move_speed_limit"					"575"
+			"base_move_speed_penalty"			"0"
+		}
+	}
+}

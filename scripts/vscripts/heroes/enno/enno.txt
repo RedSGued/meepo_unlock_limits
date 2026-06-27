@@ -1,0 +1,194 @@
+"DOTAAbilities"
+{   
+    "enno_rotate_of_death"
+	{
+		"BaseClass"						"ability_lua"
+        "ScriptFile"					"heroes/enno/enno_rotate_of_death"
+        "AbilityTextureName"			"enno_rotate_of_death"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityCastAnimation" 			"ACT_DOTA_CAST_ABILITY_1"
+        "AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+        "AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+    
+		"AbilityCastRange"				"400 420 440 460 480"
+		"AbilityCastPoint"				"0"
+		"AbilityManaCost"				"100 110 120 130 140"
+		"AbilityCooldown"				"20 19 18 17"
+
+		"AbilityValues"
+		{
+            "base_damage"
+            {
+                "value"                "45 55 65 75"
+                "special_bonus_unique_enno_3"   "+75"
+            }
+            "damage_per_second"         "11 46 81 116"
+            "duration_debuff"           "4 5 6 7"
+            "slow_movespeed"            "-35"
+            "slow_attackspeed"          "0"
+            "radius"                    "500"
+		}
+	}
+
+    "enno_escape_jump"
+	{
+		"BaseClass"						"ability_lua"
+        "ScriptFile"					"heroes/enno/enno_escape_jump"
+        "AbilityTextureName"			"enno_escape_jump"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityCastAnimation" 			"ACT_DOTA_CAST_ABILITY_2"
+        "AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+        "AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityCastRange"				"900 1150 1400 1650"
+		"AbilityCastPoint"				"0.3"
+		"AbilityManaCost"				"50 60 70 80"
+		"AbilityCooldown"				"22 18 14 10"
+
+		"AbilityValues"
+		{
+            "range"                    "900 1150 1400 1650"
+            "damage"
+            {
+                "value"                 "60 120 180 240"
+                "special_bonus_unique_enno_1"   "+50"
+            }
+            "radius"                   "200 205 210 215"
+            "stun_duration"            "1.5"
+            "channel_time"             "0.3"
+		}
+	}
+
+    "enno_escape_jump_cancel"
+	{
+		"BaseClass"						"ability_lua"
+        "ScriptFile"					"heroes/enno/enno_escape_jump"
+        "AbilityTextureName"			"enno_escape_jump"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+	}
+
+    "enno_attack_passive"
+	{
+		"BaseClass"						"ability_lua"
+        "ScriptFile"					"heroes/enno/enno_attack_passive"
+        "AbilityTextureName"			"enno_attack_passive"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK | DOTA_ABILITY_BEHAVIOR_BREAK_DISABLES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityCastAnimation" 			"ACT_DOTA_ATTACK"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityManaCost"				"50"
+
+		"AbilityValues"
+		{
+            "stun_duration"
+            {
+                "value"                  "1.1 1.4 1.7 2"
+                "special_bonus_unique_enno_6"              "+2"
+            }
+            "bonus_damage"              "10 14 18 22"
+            "AbilityCooldown"
+            {
+                "value"                         "13 12 11 10"
+                "special_bonus_unique_enno_4"   "-5"
+            }
+		}
+	}
+
+    "enno_steal_item"
+	{
+		"BaseClass"						"ability_lua"
+        "ScriptFile"					"heroes/enno/enno_steal_item"
+        "AbilityTextureName"			"enno_steal_item"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityCastAnimation" 			"ACT_DOTA_CAST_ABILITY_6"
+        "AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+    
+		"AbilityCastPoint"				"0.2"
+		"AbilityManaCost"				"25"
+		"AbilityCooldown"				"28 16 4"
+
+		"AbilityValues"
+		{
+            "duration"                  "30 60 90"
+            "item_count"                "1"
+            "AbilityCastRange"
+            {
+                "value"                 "600"
+                "special_bonus_unique_enno_2"   "+300"
+            }
+            "cooldown_bonus"
+            {
+                "value"                 "0"
+                "special_bonus_unique_enno_5"   "+50"
+            }
+		}
+	}
+
+    "enno_steal_item_cancel"
+	{
+		"BaseClass"						"ability_lua"
+        "ScriptFile"					"heroes/enno/enno_steal_item"
+        "AbilityTextureName"			"enno_steal_item"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "MaxLevel"                      "1"
+	}
+
+    "special_bonus_movement_speed_150"
+	{
+		"BaseClass"						"special_bonus_movement_speed_100"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilitySpecial"
+		{
+			"01"
+			{
+				"var_type"					"FIELD_INTEGER"
+				"value"				"150"
+			}
+		}
+	}
+
+    "special_bonus_unique_enno_1"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_enno_2"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_enno_3"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_enno_4"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_enno_5"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_enno_6"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+}

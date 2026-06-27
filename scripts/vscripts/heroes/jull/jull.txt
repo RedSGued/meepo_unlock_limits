@@ -1,0 +1,178 @@
+"DOTAAbilities"
+{
+"jull_punchtron"
+	{
+		"BaseClass"						"ability_lua"
+        "ScriptFile"					"heroes/jull/jull_punchtron"
+        "AbilityTextureName"			"jull_punchtron"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityCastAnimation" 			"ACT_DOTA_CAST_ABILITY_1"
+        "AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+        "AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityCastRange"				"335"
+		"AbilityCastPoint"				"0"
+		"AbilityManaCost"				"50"
+
+		"AbilityValues"
+		{
+            "knockback_distance"    "500"
+            "stun_duration"         "1.5 2 2.5 3"
+            "critical_damage"       "150 175 200 225"
+            "bonus_damage"
+            {
+                "value"             "45 90 135 180"
+                "special_bonus_unique_jull_1"   "+45"
+            }
+            "range"                 "335"
+            "magic_immune"
+            {
+                "value"             "0"
+                "special_bonus_unique_jull_6"   "+1"
+            }
+            "AbilityCharges"		
+ 			{
+ 				"value"								"1"
+ 				"special_bonus_unique_jull_3"	    "+1"
+ 			}
+ 			"AbilityChargeRestoreTime"		
+ 			{
+ 				"value" 						"9 8 7 6"
+ 			}
+
+            "range_pull"                        "475"
+            "speed_pull"                        "175"
+
+            "delay_cast"                        "1.2"
+		}
+	}
+
+    "jull_beer_heal"
+	{
+		"BaseClass"						"ability_lua"
+        "ScriptFile"					"heroes/jull/jull_beer_heal"
+        "AbilityTextureName"			"jull_beer_heal"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityManaCost"				"80 95 110 125"
+
+		"AbilityValues"
+		{
+            "heal"                      "90 160 230 300"
+            "bonus_movespeed"           "9 12 15 18"
+            "duration"                  "3 4 5 6"
+            "AbilityCooldown"
+            {
+                "value"                 "18 16 14 12"
+                "special_bonus_unique_jull_2"   "-4"
+            }
+            "slow"                      "-60"
+            "radius_slow"               "300"
+		}
+	}
+
+    "jull_barrel_crash"
+	{
+		"BaseClass"						"ability_lua"
+        "ScriptFile"					"heroes/jull/jull_barrel_crash"
+        "AbilityTextureName"			"jull_barrel_crash"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_CHANNELLED"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityCastAnimation" 			"ACT_DOTA_CAST_ABILITY_3"
+        "AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+        "AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityChannelTime"			"5"
+
+		"AbilityCastRange"				"650"
+		"AbilityCastPoint"				"0.1"
+		"AbilityManaCost"				"70 80 90 100"
+
+		"AbilityValues"
+		{
+            "range"                     "600"
+            "min_range"                 "450"
+            "count"                     "5 7 9 11"
+            "slow"                      "50"
+            "slow_duration"             "1"
+            "damage"
+            {
+                "value"                 "120 150 180 210"
+                "special_bonus_unique_jull_5"   "+200"
+            }
+            "heal"
+            {
+                "value"                 "100 130 160 190"
+                "special_bonus_unique_jull_5"   "+200"
+            }
+            "radius"                    "100"
+            "AbilityCooldown"
+            {
+                "value"                 "16 14 12 10"
+                "special_bonus_unique_jull_7"   "-8"
+            }
+		}
+	}
+
+"jull_ultimate_one_vs_one"
+	{
+ 		"BaseClass"						"ability_lua"
+        "ScriptFile"					"heroes/jull/jull_ultimate_one_vs_one"
+        "AbilityTextureName"			"jull_ultimate_one_vs_one"
+ 		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"					"ABILITY_TYPE_ULTIMATE"
+         
+ 		"AbilityValues"
+ 		{
+            "duration"                  "10"
+            "bonus_armor"               "15 20 25"
+            "bonus_health_regen"
+            {
+                "value"             "10 15 20"
+            }
+ 		}
+ 	}
+
+    "special_bonus_unique_jull_1"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_jull_2"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_jull_3"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_jull_4"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_jull_5"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_jull_6"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+    "special_bonus_unique_jull_7"
+	{
+        "BaseClass"						"special_bonus_base"														
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+}

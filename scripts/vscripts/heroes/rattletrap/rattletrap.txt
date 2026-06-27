@@ -1,0 +1,489 @@
+"DOTAAbilities"
+{
+    "rattletrap_battery_assault"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Rattletrap.Battery_Assault_Impact"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"24 22 20 18"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"90"
+		
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		//"AbilityDamage"					"20 45 70 95"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportValue"	"0.2"	// applies many mini-stuns
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"			
+			{
+				"value"		"275 275 275 275"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"					"10.5 10.5 10.5 10.5"
+			"interval"
+			{	
+				"value"								"0.7 0.7 0.7 0.7"
+				"special_bonus_unique_clockwerk"		"-0.25"
+			}
+			"damage"
+			{	
+				"value"									"20 45 70 95"
+				"special_bonus_unique_clockwerk_3"		"+24"
+			}
+			"creep_damage_multiplier"					"1.0"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+    "rattletrap_battery_assault_30lvl"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					    "rattletrap_battery_assault"
+		"AbilityTextureName"	 	    "rattletrap_battery_assault_30lvl"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Rattletrap.Battery_Assault_Impact"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		// "AbilityCooldown"				"24 22 20 18"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		// "AbilityManaCost"				"90"
+		
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		//"AbilityDamage"					"20 45 70 95"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportValue"	"0.2"	// applies many mini-stuns
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"			
+			{
+				"value"		"275 275 275 275"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"					"10.5 10.5 10.5 10.5"
+			"interval"
+			{	
+				"value"								"0.7 0.7 0.7 0.7"
+				"special_bonus_unique_clockwerk"		"-0.25"
+			}
+			"damage"
+			{	
+				"value"									"20 45 70 95"
+				"special_bonus_unique_clockwerk_3"		"+24"
+			}
+			"creep_damage_multiplier"					"1.0"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+    "rattletrap_power_cogs"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilitySound"					"Hero_Rattletrap.Power_Cogs"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		"AbilityCastPoint"				"0.2"
+		"AbilityManaCost"				"70"
+		"AbilityValues"
+		{
+			"duration"			"5.0 6.0 7.0 8.0"
+			"damage"
+			{
+				"value"			"50 125 200 275"
+				"CalculateSpellDamageTooltip" "1"
+			}
+			"mana_burn"		
+			{
+				"value"								"35 70 105 140"
+				"special_bonus_unique_clockwerk_2"	"+70"
+			}
+			"mana_burn_as_damage_pct"				"50"
+			"magic_barrier"
+			{
+				"value"				"0"
+			}
+			"attacks_to_destroy"	
+			{
+				"value"					"2"
+				"special_bonus_unique_clockwerk_5"		"+2"
+			}
+			"push_length"		
+			{
+				"value"			"300"
+			}
+			"push_duration"		
+			{
+				"value"						"0.8"
+				"special_bonus_facet_rattletrap_expanded_armature"	"=0.6"
+			}
+			
+
+			"cogs_radius"
+			{
+				"value"						"215"
+				"special_bonus_facet_rattletrap_expanded_armature"	"+115"
+			}
+			"cogs_pullin"
+			{
+				"value"			"0"
+				"special_bonus_facet_rattletrap_expanded_armature"	"+1"
+			}
+			"trigger_distance"			
+			{
+				"value"		"185"
+				"special_bonus_facet_rattletrap_expanded_armature"	"-70"
+				
+			}
+			"extra_pull_buffer"			"-10"
+			"bonus_armor"		"0"
+			"leash"			
+			{
+				"value"			"0"	// NOTE: deprecated, uncomment in .cpp if updating this
+			}
+			"AbilityCooldown"				
+			{
+				"value"			"21 19 17 15"
+				"special_bonus_unique_clockwerk_9"		"-2"
+			}
+	
+			"projectile_distance"						"1000"
+			"projectile_speed"							"1000"
+
+			"debuff_immune_inside_cogs"
+			{
+				"special_bonus_unique_clockwerk_6"		"1"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+    "rattletrap_power_cogs_30lvl"
+	{
+        "BaseClass"					    "rattletrap_power_cogs"
+		"AbilityTextureName"	 	    "rattletrap_power_cogs_30lvl"
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilitySound"					"Hero_Rattletrap.Power_Cogs"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		"AbilityCastPoint"				"0.2"
+		"AbilityManaCost"				"70"
+		"AbilityValues"
+		{
+            "duration"			"5.0 6.0 7.0 8.0"
+            "damage"
+            {
+                "value"			"50 125 200 275"
+                "CalculateSpellDamageTooltip" "1"
+            }
+            "mana_burn"		
+            {
+                "value"								"35 70 105 140"
+                "special_bonus_unique_clockwerk_2"	"+70"
+            }
+            "mana_burn_as_damage_pct"				"50"
+            "magic_barrier"
+            {
+                "value"				"0"
+            }
+            "attacks_to_destroy"	
+            {
+                "value"					"2"
+                "special_bonus_unique_clockwerk_5"		"+2"
+            }
+            "push_length"		
+            {
+                "value"			"300"
+            }
+            "push_duration"		
+            {
+                "value"						"0.8"
+                "special_bonus_facet_rattletrap_expanded_armature"	"=0.6"
+            }
+            "cogs_radius"
+            {
+                "value"						"215"
+                "special_bonus_facet_rattletrap_expanded_armature"	"+115"
+            }
+            "cogs_pullin"
+            {
+                "value"			"0"
+                "special_bonus_facet_rattletrap_expanded_armature"	"+1"
+            }
+            "trigger_distance"			
+            {
+                "value"		"185"
+                "special_bonus_facet_rattletrap_expanded_armature"	"-70"
+            }
+            "extra_pull_buffer"			"-10"
+            "bonus_armor"		"0"
+            "leash"			
+            {
+                "value"			"0"	// NOTE: deprecated, uncomment in .cpp if updating this
+            }
+            "AbilityCooldown"				
+            {
+                "value"			"21 19 17 15"
+                "special_bonus_unique_clockwerk_9"		"-2"
+            }
+            "projectile_distance"						"1000"
+            "projectile_speed"							"1000"
+            "debuff_immune_inside_cogs"
+            {
+                "special_bonus_unique_clockwerk_6"		"1"
+            }
+        }
+	}
+    "rattletrap_rocket_flare_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						        "ability_lua"
+        "ScriptFile"					        "heroes/rattletrap/rattletrap_rocket_flare_lua"
+		"AbilityTextureName"			        "rattletrap_rocket_flare"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Rattletrap.Rocket_Flare.Fire"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+		"AbilityCastRange"				"0"
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+		"AbilityCastGestureSlot"		"ABSOLUTE"
+		
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"35 40 45 50"
+		
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		//"AbilityDamage"					"80 120 160 200"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"			
+			{
+				"value"		"600"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"			"6.0"
+			"speed"				"2250"
+			"damage"
+			{
+				"value"			"80 120 160 200"
+				"special_bonus_unique_clockwerk_flare_damage"	"+75"
+				"CalculateSpellDamageTooltip" "1"
+			}
+			"AbilityCooldown"				
+			{
+				"value"				"20.0 18.0 16.0 14.0"
+			}
+			"true_sight"
+			{
+                "value"                                 "0"
+				"special_bonus_unique_clockwerk_4"		"1"
+			}
+			"slow_pct"		"100"
+			"slow_duration"	
+			{
+				"value"											"0.4"
+				"special_bonus_unique_clockwerk_7" 				"+0.4"
+
+			}
+			"projectile_vision_radius"		"250"
+			"projectile_vision_duration"	"1.0"
+			"projectile_vision_tick_rate"	"0.15"
+		}	
+	}
+    "rattletrap_hookshot"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"FightRecapLevel"				"2"
+		"AbilitySound"					"Hero_Rattletrap.Hookshot.Fire"
+
+		"AbilityDraftUltScepterAbility"		"rattletrap_overclocking"
+		"AbilityDraftUltShardAbility"		"rattletrap_jetpack"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+		"AbilityCastRange"				"2000 2500 3000"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"60.0 45.0 30.0"
+		
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 125 150"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"latch_radius"		"125 125 125"
+			"stun_radius"		
+			{
+				"value"		"175"
+				"affected_by_aoe_increase"	"1"
+			}
+			"radius_ally"
+			{
+				"value"	"175"
+				"affected_by_aoe_increase"	"1"
+				"special_bonus_facet_rattletrap_hookup"	"=350"
+			}
+			"cooldown_refund_ally"
+			{
+				"value"		"0"
+				"special_bonus_facet_rattletrap_hookup"	"75"
+			}
+			"ally_shield_duration"
+			{
+				"special_bonus_facet_rattletrap_hookup"	"4"
+			}
+			"allied_armor_bonus"
+			{
+				"special_bonus_facet_rattletrap_hookup"	"15 20 25"
+			}
+			"duration"			"1.2 1.4 1.6"
+			"speed"				"4000 5000 6000"
+			"damage"			
+			{
+				"value"		"75 175 275"
+				"special_bonus_unique_clockwerk_hookshot_damage"		"+75"
+				"CalculateSpellDamageTooltip" "1"
+			}
+		}
+	}
+    "rattletrap_hookshot_30lvl"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					    "rattletrap_hookshot"
+		"AbilityTextureName"	 	    "rattletrap_hookshot_30lvl"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"FightRecapLevel"				"2"
+		"AbilitySound"					"Hero_Rattletrap.Hookshot.Fire"
+
+		"AbilityDraftUltScepterAbility"		"rattletrap_overclocking"
+		"AbilityDraftUltShardAbility"		"rattletrap_jetpack"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+		"AbilityCastRange"				"50000"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"60.0 45.0 30.0"
+		
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 125 150"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"latch_radius"		"125 125 125"
+			"stun_radius"		
+			{
+				"value"		"175"
+				"affected_by_aoe_increase"	"1"
+			}
+			"radius_ally"
+			{
+				"value"	"175"
+				"affected_by_aoe_increase"	"1"
+				"special_bonus_facet_rattletrap_hookup"	"=350"
+			}
+			"cooldown_refund_ally"
+			{
+				"value"		"0"
+				"special_bonus_facet_rattletrap_hookup"	"75"
+			}
+			"ally_shield_duration"
+			{
+				"special_bonus_facet_rattletrap_hookup"	"4"
+			}
+			"allied_armor_bonus"
+			{
+				"special_bonus_facet_rattletrap_hookup"	"15 20 25"
+			}
+			"duration"			"1.2 1.4 1.6"
+			"speed"				"4000 5000 6000"
+			"damage"			
+			{
+				"value"		"75 175 275"
+				"special_bonus_unique_clockwerk_hookshot_damage"		"+75"
+				"CalculateSpellDamageTooltip" "1"
+			}
+		}
+	}
+}

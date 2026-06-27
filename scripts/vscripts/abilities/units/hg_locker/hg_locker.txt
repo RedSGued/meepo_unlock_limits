@@ -1,0 +1,44 @@
+"DOTAAbilities"
+{
+    "ability_npc_hg_locker_laser"
+	{
+        "BaseClass"					"ability_lua"
+		"ScriptFile"				"abilities/units/hg_locker/ability_npc_hg_locker_laser"
+        "AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "AbilityTextureName"	 	""
+        "MaxLevel"                  "1"
+        "AbilityValues"
+		{
+            "min_range"             "500"
+            "max_range"             "1200"
+            "min_damage"             "1"
+            "max_damage"             "2.5"
+		}
+    }
+    "ability_npc_hg_locker_pulse"
+	{
+        "BaseClass"					"ability_lua"
+		"ScriptFile"				"abilities/units/hg_locker/ability_npc_hg_locker_pulse"
+        "AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "AbilityTextureName"	 	""
+        "MaxLevel"                  "1"
+        "AbilityValues"
+		{
+            "charge_duration"       "4"
+            "radius"                "1200"
+		}
+    }
+    "ability_npc_hg_locker_pulse_triple"
+	{
+        "BaseClass"					"ability_lua"
+		"ScriptFile"				"abilities/units/hg_locker/ability_npc_hg_locker_pulse_triple"
+        "AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "AbilityTextureName"	 	""
+        "MaxLevel"                  "1"
+        "AbilityValues"
+		{
+            "charge_duration"       "4"
+            "radius"                "2400"
+		}
+    }
+}

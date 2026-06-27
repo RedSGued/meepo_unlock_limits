@@ -1,0 +1,285 @@
+"DOTAAbilities"
+{
+	"undying_decay_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"AbilitySound"					"Hero_Undying.Decay.Cast"
+		"AbilityTextureName"			"undying_decay"
+		"FightRecapLevel"				"1"
+		"HasScepterUpgrade"				"1"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		"ScriptFile"				"heroes/undying/undying_decay_lua/undying_decay_lua"
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastAnimation"			"ACT_DOTA_UNDYING_DECAY"
+		"AbilityCastGestureSlot"		"DEFAULT"
+		"AbilityCastRange"				"650"
+		"AbilityCastPoint"				"0.3"
+		"AbilityDuration"				"21.0 24.0 27.0 30.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"	"13 10 7 4"
+				"special_bonus_unique_undying_2"	"-2"
+			}
+			"decay_damage"
+			{
+				"value"		"20 60 100 140"
+				"special_bonus_unique_undying_8" "+40"
+			}
+
+			"str_steal"
+			{
+				"value"		"4"
+				"special_bonus_scepter" "+4"
+			}
+
+			"decay_duration"
+			{
+				"value"		"30 31 32 33"
+			}
+
+			"radius"
+			{
+				"value"		"325"
+				"affected_by_aoe_increase"	"1"
+			}
+			"str_scale_up"	"2"
+			"creep_damage_multiplier"	"2.0"
+			"shard_buff_duration"		"40"
+		}
+	}
+
+	//=================================================================================================================
+	// Undying: Flesh Golem
+	//=================================================================================================================
+	"undying_flesh_golem_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_TOGGLE"
+		"AbilityTextureName"			"undying_flesh_golem_30lvl"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"AbilitySound"					"Hero_Undying.FleshGolem"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+		"ScriptFile"				"heroes/undying/undying_flesh_golem_lua/undying_flesh_golem_lua"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"		
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{
+				"value"					"0"
+			}
+
+			"slow"						"30 35 40"
+			"damage_amp"				
+			{
+				"value"					"25 30 35"
+				"DamageTypeTooltip"			"DAMAGE_TYPE_NONE"
+			}
+			"slow_duration"					"3"
+			"str_percentage"			
+			{
+				"value"					"40 50 60"
+				"special_bonus_unique_undying_4" "+50"
+			}
+			"duration"					"40"
+			"movement_bonus"			"20 30 40"
+			"spawn_zombie_on_attack"
+			{
+				"value"						"0"
+				"special_bonus_facet_undying_rotting_mitts"	"+1"
+			}
+			"zombie_duration"
+			{
+				"value"						"0"
+				"special_bonus_facet_undying_rotting_mitts"	"+15"
+			}
+			"zombie_spawn_padding"			"36"	
+			"ManaPercentPerSecond"			"1"	
+		}
+	}
+
+	"undying_arms"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/undying/undying_arms/undying_arms"
+		"AbilityTextureName"	 	"undying_soul_rip_30lvl"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_BOTH | DOTA_UNIT_TARGET_TEAM_CUSTOM"
+		"AbilityUnitTargetType"  	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC | DOTA_UNIT_TARGET_CUSTOM | DOTA_UNIT_TARGET_OTHER"
+		"AbilityUnitTargetFlags"	"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		
+		"SpellImmunityType"			"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityCooldown"			"15"
+		"AbilityManaCost"			"0"
+
+		"AbilityCastAnimation"			"ACT_DOTA_UNDYING_SOUL_RIP"
+		"AbilityCastGestureSlot"		"DEFAULT"
+		"AbilityCastPoint"				"0.3"
+		"AbilityCastRange"				"750"
+
+		"AbilityValues"
+		{
+			"time"		"5"
+            "speed"		"550"
+			"radius"		"175"
+			"damage"		"300"
+			"control_duration"		"4"
+			"attack_interval"	"1"
+			"str_steal"		"1"
+			"perc_damage"	"10"
+			"damage_per_unit"			
+			{
+				"value"			"15 25 35 45"
+			"special_bonus_unique_undying_6" "+10"
+			}			
+			"max_units"					"10"
+			"radius"					
+			{
+				"value"			"1300"
+				"affected_by_aoe_increase"	"1"
+			}
+			"tombstone_heal"			"4 8 12 16"
+			"strength_share_percent"
+			{
+				"value"						"0"
+				"special_bonus_facet_undying_ripped"	"+10"
+			}
+			"strength_share_duration"
+			{
+				"value"						"0"
+				"special_bonus_facet_undying_ripped"	"+10"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Undying: Tombstone
+	//=================================================================================================================
+	"undying_tombstone_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_lua"
+		"ScriptFile"				"heroes/undying/undying_tombstone_passive/undying_tombstone_lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"FightRecapLevel"				"1"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilitySound"					"Hero_Undying.Tombstone"
+		"AbilityTextureName"			"undying_tombstone_30lvl"
+		"HasShardUpgrade"				"1"
+        "RequiredLevel"         "1"
+        "LevelsBetweenUpgrades"		"1"
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastAnimation"			"ACT_DOTA_UNDYING_TOMBSTONE"
+		"AbilityCastGestureSlot"		"DEFAULT"
+		"AbilityCastRange"				"500"
+		"AbilityCastPoint"				"0.6"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+
+		
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"125 150 175 200"
+		
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{
+				"value"					"80"
+				"special_bonus_unique_undying_7"	"-15" 
+			}
+			"tombstone_health"
+			{
+				"value"					"20 24 28 32"
+				"special_bonus_unique_undying_5"	"+16" 
+			}
+
+			"hits_to_destroy_tooltip"
+			{
+				"value"					"5 6 7 8"
+				"special_bonus_unique_undying_5"	"+4"
+			}
+
+			"duration"					"30.0"
+			"radius"					
+			{
+				"value"		"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"health_threshold_pct_tooltip"	"40"
+			"zombie_bonus_damage" 
+			{
+				"special_bonus_unique_undying"	"+20"
+			}
+			"zombie_interval"
+			{
+				"value"		"4.0 3.6 3.2 2.8"
+			}
+
+			"zombie_damage_tooltip"
+			{
+				"value"					"34"
+				"special_bonus_unique_undying" "+20"
+				"CalculateSpellDamageTooltip"	"0"
+			}
+			"zombie_health"				"2"
+
+			"bunker_units"				"1"
+			"bunker_heal_pct"			"0"
+			"tombstone_grab_radius"		
+			{
+				"value"	"350"
+				"affected_by_aoe_increase"	"1"
+			}
+			"tombstone_bunker_cd"		"2"
+			"tombstone_stun_penalty"	"2"
+			"zombie_damage_interval"
+			{
+				"value"					"0"
+			}
+			"passive_radius"			"1000"
+		}
+	}
+
+}

@@ -1,0 +1,72 @@
+"DOTAAbilities"
+{
+    "dragon_knight_elder_dragon_form"
+    {
+        "AbilityValues"
+        {
+            "model_scale"
+            {
+                "value" "10 10 15 20"
+            }
+            "ranged_splash_damage_pct"
+            {
+                "value" "0 75 75 76"
+            }
+            "ranged_splash_radius"
+            {
+                "value" "0 275 275 285"
+            }
+            "frost_bonus_movement_speed"
+            {
+                "value" "0 0 30 31"
+            }
+            "frost_bonus_attack_speed"
+            {
+                "value" "0 0 50 51"
+            }
+        }
+    }
+
+    "undying_flesh_golem"
+    {
+        "AbilityValues"
+		{
+			"damage_amp"
+			{
+				"value"					    "15"
+				"DamageTypeTooltip"			"DAMAGE_TYPE_NONE"
+			}
+        }
+    }
+
+    "furion_wrath_of_nature"
+    {
+        "AbilityManaCost"				"120 220 320"
+        "AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"						"130"
+				"special_bonus_scepter"		"-25"
+			}
+            "damage_percent_add"
+			{
+				"value"						"4"
+				"CalculateSpellDamageTooltip"	"0"
+				"DamageTypeTooltip"		"DAMAGE_TYPE_NONE"
+			}
+        }
+    }
+    "slark_shadow_dance"
+    {
+        "AbilityManaCost"				"100 180 260"
+    }
+    "pudge_meat_hook"
+    {
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+    }
+    "lone_druid_spirit_bear"
+    {
+        "MaxLevel"              "100"
+    }
+}

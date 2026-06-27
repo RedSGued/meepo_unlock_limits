@@ -1,0 +1,5 @@
+modifier_item_greater_crimson_cooldown = modifier_item_greater_crimson_cooldown or class({})
+function modifier_item_greater_crimson_cooldown:IsPurgable() return false end
+function modifier_item_greater_crimson_cooldown:IsPurgeException() return false end
+function modifier_item_greater_crimson_cooldown:RemoveOnDeath() return false end
+function modifier_item_greater_crimson_cooldown:IsHidden() return false end

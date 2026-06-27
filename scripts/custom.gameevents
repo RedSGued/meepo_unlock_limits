@@ -1,0 +1,24 @@
+"CustomEvents"
+{
+    "event_toggle_alt_cast"
+    {
+        "ent_index"     "short"
+        "is_alted"      "bool"
+    }
+    "event_update_aoe_increase"
+    {
+        "ent_index"     "short"
+        "aoe_increase_constant"      "short"
+        "aoe_increase_percentage"      "short"
+    }
+    "custom_ability_key_event"
+    {
+        "event_name"                "string"
+        "phase"                     "short"
+        "slot"                      "short"
+    }
+    "nolimit_execute_close" 
+    {
+
+    }
+}

@@ -1,0 +1,377 @@
+"DOTAAbilities"
+{
+    "item_kaya"								"REMOVED"
+    "item_kaya_and_sange"					"REMOVED"
+    "item_yasha_and_kaya"					"REMOVED"
+    "item_meteor_hammer"					"REMOVED"
+    "item_pipe"								"REMOVED"
+    "item_octarine_core"					"REMOVED"
+    "item_aether_lens"						"REMOVED"
+    "item_ethereal_blade"					"REMOVED"
+    "item_yasha"							"REMOVED"
+    "item_sange"							"REMOVED"
+    "item_sange_and_yasha"					"REMOVED"
+    "item_desolator"						"REMOVED"
+    "item_mekansm"							"REMOVED"
+    "item_arcane_boots"						"REMOVED"
+    "item_lesser_crit"						"REMOVED"
+    "item_greater_crit"						"REMOVED"
+    "item_butterfly"						"REMOVED"
+    "item_heart"							"REMOVED"
+    "item_assault"							"REMOVED"
+    "item_ancient_janggo"					"REMOVED"
+    "item_boots_of_bearing"					"REMOVED"
+    "item_guardian_greaves"					"REMOVED"
+    "item_radiance"							"REMOVED"
+    "item_skadi"							"REMOVED"
+    "item_quelling_blade"					"REMOVED"
+    "item_basher"							"REMOVED"
+    "item_abyssal_blade"					"REMOVED"
+    "item_refresher"						"REMOVED"
+    "item_moon_shard"						"REMOVED"
+    "item_eternal_shroud"					"REMOVED"
+    "item_hand_of_midas"					"REMOVED"
+    "item_blight_stone"						"REMOVED"
+    "item_bloodstone"						"REMOVED"
+    "item_gungir"							"REMOVED"
+    "item_recipe_kaya"						"REMOVED"
+    "item_recipe_kaya_and_sange"			"REMOVED"
+    "item_recipe_yasha_and_kaya"			"REMOVED"
+    "item_recipe_meteor_hammer"				"REMOVED"
+    "item_recipe_timeless_relic"			"REMOVED"
+    "item_recipe_pipe"						"REMOVED"
+    "item_recipe_item_octarine_core"		"REMOVED"
+    "item_recipe_aether_lens"				"REMOVED"
+    "item_recipe_ethereal_blade"			"REMOVED"
+    "item_recipe_yasha"						"REMOVED"
+    "item_recipe_sange"						"REMOVED"
+    "item_recipe_sange_and_yasha"			"REMOVED"
+    "item_recipe_desolator"					"REMOVED"
+    "item_recipe_mekansm"					"REMOVED"
+    "item_recipe_arcane_boots"				"REMOVED"
+    "item_recipe_lesser_crit"				"REMOVED"
+    "item_recipe_greater_crit"				"REMOVED"
+    "item_recipe_butterfly"					"REMOVED"
+    "item_recipe_heart"						"REMOVED"
+    "item_recipe_assault"					"REMOVED"
+    "item_recipe_ancient_janggo"			"REMOVED"
+    "item_recipe_boots_of_bearing"			"REMOVED"
+    "item_recipe_guardian_greaves"			"REMOVED"
+    "item_recipe_radiance"					"REMOVED"
+    "item_recipe_skadi"						"REMOVED"
+    "item_recipe_basher"					"REMOVED"
+    "item_recipe_abyssal_blade"				"REMOVED"
+    "item_recipe_refresher"					"REMOVED"
+    "item_recipe_moon_shard"				"REMOVED"
+    "item_recipe_eternal_shroud"			"REMOVED"
+    "item_recipe_hand_of_midas"				"REMOVED"
+    "item_recipe_bloodstone"				"REMOVED"
+    "item_recipe_gungir"					"REMOVED"
+
+
+	//=================================================================================================================
+	// Courier
+	//=================================================================================================================
+	"item_courier"
+	{
+		"ItemStockMax"					""
+		"ItemStockInitial"				""
+		"ItemStockTime"					""
+		"ItemInitialStockTime"			""
+	}
+	
+	//=================================================================================================================
+	// Flying Courier
+	//=================================================================================================================
+	"item_flying_courier"
+	{
+		"ItemStockMax"					""
+		"ItemStockInitial"				""
+		"ItemStockTime"					""
+		"ItemInitialStockTime"			""
+	}
+
+	//=================================================================================================================
+	// Smoke of Deceit
+	//=================================================================================================================
+	"item_smoke_of_deceit"
+	{
+		"ItemStockMax"					""
+		"ItemStockInitial"				""
+		"ItemStockTime"					""
+		"ItemInitialStockTime"			""
+	}
+
+	//=================================================================================================================
+	// Infused Raindrop
+	//=================================================================================================================
+	"item_infused_raindrop"
+	{
+		"ItemStockMax"					""
+		"ItemStockInitial"				""
+		"ItemStockTime"					""
+		"ItemInitialStockTime"			""
+	}
+
+	//=================================================================================================================
+	// Tome of Knowledge
+	//=================================================================================================================
+	"item_tome_of_knowledge"
+	{
+		"ItemStockMax"					""
+		"ItemStockInitial"				""
+		"ItemStockTime"					""
+		"ItemInitialStockTime"			""
+	}
+
+	//=================================================================================================================
+	// Aghanim's Shard
+	//=================================================================================================================
+	"item_aghanims_shard"
+	{
+		"ItemStockMax"					""
+		"ItemStockTime"					""			  
+		"ItemStockInitial"				""
+		"ItemInitialStockTime"			""
+	}
+
+	"item_blood_grenade"
+	{
+		"ItemStockMax"					""
+		"ItemStockTime"					""			  
+		"ItemStockInitial"				""
+		"ItemInitialStockTime"			""
+		"ItemStackableMax"				"10"
+		"AbilityValues"
+		{
+			"speed"					"1100"
+			"radius"				
+			{	
+				"value"		"300"
+				"affected_by_aoe_increase"	"1"
+			}
+			"movespeed_slow"		"-15"
+			"bonus_health"			"10"//
+			"damage_over_time"		"15"
+			"impact_damage"			"50"
+			"tick_rate"				"1"
+			"debuff_duration"		"5"
+		}
+	}
+
+	"item_tango"
+	{
+		"ItemStockMax"					""
+		"ItemStockTime"					""			  
+		"ItemStockInitial"				""
+		"ItemInitialStockTime"			""
+	}
+
+	"item_flask"
+	{
+		"ItemStockMax"					""
+		"ItemStockTime"					""			  
+		"ItemStockInitial"				""
+		"ItemInitialStockTime"			""
+	}
+
+	"item_enchanted_mango"
+	{
+		"ItemStockMax"					""
+		"ItemStockTime"					""			  
+		"ItemStockInitial"				""
+		"ItemInitialStockTime"			""
+		"ItemStackableMax"				"10"
+	}
+
+	"item_clarity"
+	{
+		"ItemStockMax"					""
+		"ItemStockTime"					""			  
+		"ItemStockInitial"				""
+		"ItemInitialStockTime"			""
+	}
+
+	"item_gem"
+	{
+		"ItemStockMax"					""
+		"ItemStockTime"					""			  
+		"ItemStockInitial"				""
+		"ItemInitialStockTime"			""
+	}
+
+	"item_hand_of_midas"
+	{
+        "IsObsolete"                    "1"
+        "ItemPurchasable"               "0"
+	}
+
+    "item_recipe_hand_of_midas"
+	{
+        "IsObsolete"                    "1"
+        "ItemPurchasable"               "0"
+	}
+    
+	"item_ward_observer"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_OPTIONAL_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_SUPPRESS_ASSOCIATED_CONSUMABLE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_NOT_CREEP_HERO"
+		"Model"							"models/props_gameplay/observer_ward_bundle.vmdl"
+		"AbilityCastRange"				"500"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCooldown"				"1.0"
+		"ItemCost"						"0"
+		"ItemShopTags"					"consumable"
+		"ItemQuality"					"consumable"
+		"ItemAliases"					"observer ward"
+		"ItemStackable"					"1"
+		"ItemShareability"				"ITEM_FULLY_SHAREABLE"
+		"ItemPermanent"					"0"
+		"ItemInitialCharges"			"1"
+		"ItemStockMax"					"12"
+		"ItemStockInitial"				"2"
+		"ItemStockTime"					"15"
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES"
+		"ItemSupport"					"1"
+		"IsTempestDoubleClonable"		"0"
+		"SuggestPregame"				"1"
+		"SpeciallyBannedFromNeutralSlot"		"1"
+		"AbilityValues"
+		{
+			"lifetime"				"360"
+			"vision_range_tooltip"	"1600"
+			"health"				"200"
+			"duration_minutes_tooltip"				"6"
+		}
+	}
+	
+	"item_ward_sentry"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_OPTIONAL_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_SUPPRESS_ASSOCIATED_CONSUMABLE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_NOT_CREEP_HERO"
+		"Model"							"models/props_gameplay/sentry_ward_bundle.vmdl"
+		"AbilityCastRange"				"500"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCooldown"				"1.0"
+		"ItemCost"						"50"
+		"ItemShopTags"					"consumable"
+		"ItemQuality"					"consumable"
+		"ItemAliases"					"sentry ward"
+		"ItemStackable"					"1"
+		"ItemPurchasable"				"1"
+		"ItemShareability"				"ITEM_FULLY_SHAREABLE"
+		"ItemPermanent"					"0"
+		"ItemInitialCharges"			"1"
+		"ItemStockMax"					""
+		"ItemStockInitial"				""
+		"ItemStockTime"					""
+		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES"
+		"ItemSupport"					"1"
+		"IsTempestDoubleClonable"		"0"
+		"SuggestPregame"				"1"
+		"SpeciallyBannedFromNeutralSlot"		"1"
+		"AbilityValues"
+		{
+			"lifetime"								"420"
+			"vision_range"							"0"
+			"true_sight_range"						"1000"
+			"health"								"200"
+			"duration_minutes_tooltip"				"7"
+		}
+	}
+	"item_magic_stick"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"Model"							"models/props_gameplay/magic_wand.vmdl"
+		"AbilityCooldown"				"17.0"
+		"AbilitySharedCooldown"			"magicwand"
+		"AbilityCastRange"				"1200"
+		"ItemCost"						"200"
+		"ItemShopTags"					"regen_health;regen_mana;boost_health;boost_mana"
+		"ItemQuality"					"component"
+		"ItemAliases"					"magic stick"
+		"ItemRequiresCharges"			"1"
+		"ItemDisplayCharges"			"1"
+		"SuggestPregame"				"1"
+		"AbilityValues"
+		{
+            "max_charges"			"9999"
+            "charge_radius"			
+            {
+                "value"		"99999"
+                "affected_by_aoe_increase"	"1"
+            }
+            "restore_per_charge"	"15"
+		}
+	}
+	"item_magic_wand"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"Model"							"models/props_gameplay/magic_wand.vmdl"
+		"AbilityCooldown"				"15.0"
+		"AbilitySharedCooldown"			"magicwand"
+		"AbilityCastRange"				"1200"
+		"ItemCost"						"450"
+		"ItemShopTags"					"regen_health;regen_mana;boost_health;boost_mana;int;agi;str"
+		"ItemQuality"					"common"
+		"ItemAliases"					"magic wand"
+		"ItemRequiresCharges"			"1"
+		"ItemDisplayCharges"			"1"
+		"SuggestEarlygame"				"1"
+		"AbilityValues"
+		{
+            "max_charges"			"9999"
+            "charge_radius"			
+            {
+                "value"			"99999"
+                "affected_by_aoe_increase"	"1"
+            }
+            "bonus_all_stats"		"3"
+            "restore_per_charge"	"15"
+		}
+	}
+	"item_holy_locket"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"AbilityCastRange"				"500"
+		"AbilityCastPoint"				"0.0"	
+		"ItemCost"						"2250"
+		"ItemQuality"					"rare"
+		"ItemAliases"					"hl;holy locket"
+		"SuggestLategame"				"1"
+		"AbilityCooldown"				"0.0"
+		"AbilitySharedCooldown"			"magicwand"
+		"AbilityCharges"				"9999"
+		"AbilityChargeRestoreTime"		"8"
+		"ItemInitialCharges"			"1"
+		"ItemRequiresCharges"			"1"
+		"ItemDisplayCharges"			"1"
+		"ItemStackable"					"0"
+		"ItemPermanent"					"1"	
+		"UIPickupSound"					"Item.PickUpRingShop"
+		"UIDropSound"					"Item.DropRingShop"
+		"WorldDropSound"				"Item.DropRingWorld"
+		"AbilityValues"
+        {
+            "bonus_health"			"0"
+            "bonus_mana"			"0"
+            "heal_increase"		"25"
+            "max_charges"			"9999"
+            "charge_radius"			
+            {	
+                "value"		"99999"
+                "affected_by_aoe_increase"	"1"
+            }
+            "bonus_all_stats"		"9"
+            "restore_per_charge"	"17"
+            "charge_gain_timer"		"10"
+            "use_cooldown"			"13"
+		}
+	}
+}

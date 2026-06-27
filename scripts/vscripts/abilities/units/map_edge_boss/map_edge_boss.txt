@@ -1,0 +1,99 @@
+"DOTAAbilities"
+{
+    "ability_map_edge_boss_hit"
+	{
+        "BaseClass"					"ability_lua"
+		"ScriptFile"				"abilities/units/map_edge_boss/ability_map_edge_boss_hit"
+        "AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE"
+        "AbilityTextureName"	 	"treant_throne_hit"
+        "MaxLevel"                  "1"
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_1"
+        "AbilityCastPoint"          "1.1"
+        "AbilityCooldown"           "10"
+        "AbilityValues"
+		{
+            "main_damage"           "700"
+            "second_damage"         "400"
+		}
+    }
+
+    "ability_map_edge_boss_roar"
+	{
+        "BaseClass"					"ability_lua"
+		"ScriptFile"				"abilities/units/map_edge_boss/ability_map_edge_boss_roar"
+        "AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE"
+        "AbilityTextureName"	 	"treant_throne_roar"
+        "MaxLevel"                  "1"
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_2"
+        "AbilityCastPoint"          "0.85"
+        "AbilityCooldown"           "5"
+    }
+
+    "map_edge_boss_trees_volley"
+	{
+        "BaseClass"					"ability_lua"
+		"ScriptFile"				"abilities/units/map_edge_boss/map_edge_boss_trees_volley"
+        "AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"	 	"map_edge_boss_trees_volley"
+        "MaxLevel"                  "1"
+        "AbilityCooldown"               "15"
+		"IsOnCastbar"						"0"
+        "AbilityValues"
+		{
+            "damage"                "300"
+		}
+    }
+
+    "ability_map_edge_boss_change_stage"
+	{
+        "BaseClass"					"ability_lua"
+		"ScriptFile"				"abilities/units/map_edge_boss/ability_map_edge_boss_change_stage"
+        "AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE"
+        "AbilityTextureName"	 	"treant_throne_wood_healing"
+        "MaxLevel"                  "1"
+        "AbilityValues"
+		{
+
+		}
+    }
+    "ability_map_edge_boss_hand_smash"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"abilities/units/map_edge_boss/ability_map_edge_boss_hand_smash"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE"
+		"AbilityUnitTargetTeam"	 	"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"  	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityTextureName"	 	"treant_hand_punch"
+        "AbilityCastPoint"          "1"
+        "MaxLevel"                  "1"
+        "AbilityCastRange"          "400"
+        "AbilityUnitTargetFlags"	"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"SpellImmunityType"			"SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityCooldown"           "10"
+		"IsOnCastbar"						"0"
+        "AbilityValues"
+		{
+			"damage"                "500"
+            "radius"                "300"
+            "stun_duration"         "2"
+            "range"                 "400"
+		}
+	}
+    "ability_map_edge_boss_hand_grab_enemy"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"abilities/units/map_edge_boss/ability_map_edge_boss_hand_grab_enemy"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE"
+		"AbilityUnitTargetTeam"	 	"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"  	"DOTA_UNIT_TARGET_HERO"
+		"AbilityTextureName"	 	"treant_hand_grab_enemy"
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_1"
+        "AbilityCastPoint"          "0.9"
+        "MaxLevel"                  "1"
+        "AbilityCastRange"          "600"
+        "AbilityUnitTargetFlags"	"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"SpellImmunityType"			"SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityCooldown"           "30"
+		"IsOnCastbar"						"0"
+	}
+}
