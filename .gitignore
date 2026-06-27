@@ -1,0 +1,22 @@
+# Resources folders
+/amir4an
+/maps
+/materials_
+/itembuilds
+/kisilev_ind
+/models_
+/panorama
+/particles
+/resource
+/soundevents
+/sounds
+
+# Resources files
+*.png
+*.vmat
+*.vtex
+*.vmdl
+*.sqlite3
+*.bin
+panorama_debugger.cfg
+addoninfo.txt
