@@ -2170,7 +2170,6 @@
 		"AbilityCastPoint"				"0.0"
 		"AbilityCooldown"				"35.0"
 		"AbilityManaCost"				"0"
-		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
 
 		// Item Info
 		//-------------------------------------------------------------------------------------------------------------
