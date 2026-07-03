@@ -45,12 +45,21 @@ end
 function modifier_item_heart_lua:DeclareFunctions()
 	return {
 		MODIFIER_PROPERTY_STATS_STRENGTH_BONUS,
+		MODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT,
 		MODIFIER_PROPERTY_HEALTH_REGEN_PERCENTAGE
 	}
 end
 
 function modifier_item_heart_lua:GetModifierBonusStats_Strength()
 	return self:GetAbility():GetSpecialValueFor("bonus_strength")
+end
+
+function modifier_item_heart_lua:GetModifierConstantHealthRegen()
+	local hp_regen = self:GetAbility():GetSpecialValueFor("hp_regen")
+	local missing_regen_pct = self:GetAbility():GetSpecialValueFor("missing_health_regen")
+	local parent = self:GetParent()
+	local missing_hp = parent:GetMaxHealth() - parent:GetHealth()
+	return hp_regen + missing_hp * missing_regen_pct / 100
 end
 
 function modifier_item_heart_lua:GetModifierHealthRegenPercentage()

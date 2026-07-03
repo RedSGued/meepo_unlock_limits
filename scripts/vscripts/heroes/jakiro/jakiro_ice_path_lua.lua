@@ -21,21 +21,43 @@ function jakiro_ice_path_lua:OnAbilityUpgrade(hUpgradeAbility)
 		abi:StartCooldown(hUpgradeAbility:GetCooldownTimeRemaining())
 		self:GetCaster():SwapAbilities("jakiro_dual_breath", "jakiro_dual_breath_30lvl", false, true)
 	end
-	if not self.jakiro_liquid_fire_30lvl and hUpgradeAbility:GetAbilityName() == "jakiro_liquid_fire" and hUpgradeAbility:bIsUpgraded() then
-		self.jakiro_liquid_fire_30lvl = true
-		local abi = self:GetCaster():AddAbility("jakiro_liquid_fire_30lvl")
-		abi:SetLevel(hUpgradeAbility:GetLevel())
-		abi:StartCooldown(hUpgradeAbility:GetCooldownTimeRemaining())
-		self:GetCaster():SwapAbilities("jakiro_liquid_fire", "jakiro_liquid_fire_30lvl", false, true)
-		self:GetCaster():AddNewModifier_safe(self:GetCaster(), abi, "modifier_jakiro_liquid_fire_30lvl", {})
-	end
-	if not self.jakiro_liquid_ice_30lvl and hUpgradeAbility:GetAbilityName() == "jakiro_liquid_ice" and hUpgradeAbility:bIsUpgraded() then
-		self.jakiro_liquid_ice_30lvl = true
-		local abi = self:GetCaster():AddAbility("jakiro_liquid_ice_30lvl")
-		abi:SetLevel(hUpgradeAbility:GetLevel())
-		abi:StartCooldown(hUpgradeAbility:GetCooldownTimeRemaining())
-		self:GetCaster():SwapAbilities("jakiro_liquid_ice", "jakiro_liquid_ice_30lvl", false, true)
-		self:GetCaster():AddNewModifier_safe(self:GetCaster(), abi, "modifier_jakiro_liquid_fire_30lvl", {})
+	local abiName = hUpgradeAbility:GetAbilityName()
+	if abiName == "jakiro_liquid_fire" or abiName == "jakiro_liquid_fire_30lvl" or abiName == "jakiro_liquid_ice" or abiName == "jakiro_liquid_ice_30lvl" then
+		local caster = self:GetCaster()
+		local isFire = abiName == "jakiro_liquid_fire" or abiName == "jakiro_liquid_fire_30lvl"
+		local otherBase = isFire and "jakiro_liquid_ice" or "jakiro_liquid_fire"
+		local other30 = isFire and "jakiro_liquid_ice_30lvl" or "jakiro_liquid_fire_30lvl"
+		local thisFlag = isFire and "jakiro_liquid_fire_30lvl" or "jakiro_liquid_ice_30lvl"
+		local otherFlag = isFire and "jakiro_liquid_ice_30lvl" or "jakiro_liquid_fire_30lvl"
+		local lvl = hUpgradeAbility:GetLevel()
+		local otherAbi = caster:FindAbilityByName(other30) or caster:FindAbilityByName(otherBase)
+		if otherAbi and otherAbi:GetLevel() < lvl then
+			otherAbi:SetLevel(lvl)
+		end
+		if hUpgradeAbility:bIsUpgraded() then
+			if not self[thisFlag] then
+				self[thisFlag] = true
+				local baseName = isFire and "jakiro_liquid_fire" or "jakiro_liquid_ice"
+				local this30 = isFire and "jakiro_liquid_fire_30lvl" or "jakiro_liquid_ice_30lvl"
+				local abi = caster:AddAbility(this30)
+				abi:SetLevel(lvl)
+				abi:StartCooldown(hUpgradeAbility:GetCooldownTimeRemaining())
+				caster:SwapAbilities(baseName, this30, false, true)
+				caster:AddNewModifier_safe(caster, abi, "modifier_jakiro_liquid_fire_30lvl", {})
+			end
+			if not self[otherFlag] then
+				local otherBaseAbi = caster:FindAbilityByName(otherBase)
+				if otherBaseAbi then
+					self[otherFlag] = true
+					local otherAbi = caster:AddAbility(other30)
+					otherAbi:SetLevel(otherBaseAbi:GetLevel())
+					otherAbi:StartCooldown(otherBaseAbi:GetCooldownTimeRemaining())
+					caster:SwapAbilities(otherBase, other30, false, true)
+					caster:AddNewModifier_safe(caster, otherAbi, "modifier_jakiro_liquid_fire_30lvl", {})
+				end
+			end
+		end
+		return
 	end
 	if not self.jakiro_macropyre_30lvl and hUpgradeAbility:GetAbilityName() == "jakiro_macropyre" and hUpgradeAbility:bIsUpgraded() then
 		self.jakiro_macropyre_30lvl = true

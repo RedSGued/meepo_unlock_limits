@@ -37,14 +37,14 @@
         "BaseClass"                     "ability_lua"
         "ScriptFile"                    "heroes/anessix/anessix_phantom_pain"  
         "AbilityTextureName"            "anessix_phantom_pain_psd" 
-        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_TOGGLE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
         
         "AbilityValues"
         {
             "damage_reduction"			    
             {
                 "value" "-5 -10 -15 -20"
-                "special_bonus_unique_anessix4" "+10"
+                "special_bonus_unique_anessix4" "-10"
             }
             "radius" "450 800 1150 1500"
             "move_speed"                "450"

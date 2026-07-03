@@ -1066,7 +1066,7 @@
 		{
 			"bonus_strength"		"40"
 			"hp_regen"				"1"
-
+			"health_regen_pct"		"1"
 			"missing_health_regen"	"1.5"
 		}
 	}
@@ -2170,12 +2170,11 @@
 		"AbilityCastPoint"				"0.0"
 		"AbilityCooldown"				"35.0"
 		"AbilityManaCost"				"0"
-		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
 
 		// Item Info
 		//-------------------------------------------------------------------------------------------------------------
-		"ItemCost"						"4400"
-		"ItemShopTags"					"regen_health;regen_mana;mana_pool;health_pool"
+		"ItemCost"						"4700"
+		"ItemShopTags"					"int;regen_health;mana_pool;health_pool;tank"
 		"ItemQuality"					"epic"
 		"ItemAliases"					"bs;bloodstone"
 		"ItemDeclarations"				"DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
@@ -2186,14 +2185,21 @@
 		//-------------------------------------------------------------------------------------------------------------
 		"AbilityValues"
 		{
-			"bonus_aoe"				"0"
-			"bonus_health"			"450"
-			"bonus_mana"			"450"
-			"bonus_mp_regen"		"3"
-			"spell_lifesteal"		"20"
-			"buff_duration"			"5"
-			"lifesteal_multiplier"	"4"
-			"hp_cost"				"0"
+			"bonus_health"					"625"
+			"bonus_mana"					"450"
+			"bonus_mp_regen"				"0"
+			"bonus_hp_regen"				"0"
+			"bonus_intellect"				"15"
+			"spell_lifesteal"				"20"
+			"buff_duration"					"5"
+			"spell_lifesteal_while_active"	"60"
+			"hp_cost"						"0"
+			"aura_spell_vulnerability"		"12"
+			"aura_radius"
+			{
+				"value"	"1200"
+				"affected_by_aoe_increase"	"1"
+			}
 		}
 	}
 	"item_recipe_revenants_brooch"

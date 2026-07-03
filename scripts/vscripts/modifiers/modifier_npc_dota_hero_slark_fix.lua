@@ -16,7 +16,7 @@ end
 function modifier_npc_dota_hero_slark_fix:CustomOnAbilityFullyCast(data)
     if data.ability and data.ability:GetAbilityName() == "slark_shadow_dance" then
         local ability = data.ability
-        local caster = data.caster
+        local caster = data.unit
         ability:EndCooldown()
         ability:SetActivated(false)
         self.timer = Timers:CreateTimer(function()
@@ -37,7 +37,7 @@ end
 function modifier_npc_dota_hero_slark_fix:OnRefresh(data)
     if data.ability and data.ability:GetAbilityName() == "slark_shadow_dance" then
         local ability = data.ability
-        local caster = data.caster
+        local caster = data.unit
         if self.timer then
             Timers:RemoveTimer(self.timer)
         end
@@ -56,4 +56,5 @@ function modifier_npc_dota_hero_slark_fix:OnRefresh(data)
             return nil
         end)
     end
+end
 end

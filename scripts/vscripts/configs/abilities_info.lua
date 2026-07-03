@@ -2,8 +2,8 @@ ABILITIES_LIST_LEVELS_INFO =
 {
     ["ember_spirit_fire_remnant_30lvl"] = 10,
     ["ember_spirit_searing_chains_30lvl"] = 15,
-    ["puck_illusory_orb_30lvl"] = 20,
-    ["puck_illusory_orb"] = 20,
+    ["puck_illusory_orb_30lvl"] = 15,
+    ["puck_illusory_orb"] = 15,
     ["tiny_avalanche"] = 10,
     ["tiny_avalanche_30lvl"] = 10,
     ["lina_fiery_soul"] = 10,

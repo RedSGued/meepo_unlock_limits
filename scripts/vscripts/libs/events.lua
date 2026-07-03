@@ -110,7 +110,12 @@ end
 function MeepoBossMode:OnEntityKilled( data )
     if not data.entindex_killed or not data.entindex_attacker then return end
 	local killedUnit = EntIndexToHScript( data.entindex_killed )
-	local killerEntity = EntIndexToHScript( data.entindex_attacker )	
+	local killerEntity = EntIndexToHScript( data.entindex_attacker )
+    if (killedUnit:GetUnitName() == "npc_dota_observer_wards" or killedUnit:GetUnitName() == "npc_dota_sentry_wards")
+        and killedUnit:HasModifier("modifier_arc_warden_ward_protection") then
+        _G.last_protected_ward_killed_gold = true
+        _G.last_protected_ward_killed_xp = true
+    end
     if killedUnit:IsClone() then
         killedUnit = killedUnit:GetCloneSource()
     end

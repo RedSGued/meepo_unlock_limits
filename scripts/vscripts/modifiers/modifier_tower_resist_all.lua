@@ -131,6 +131,12 @@ function modifier_tower_resist_all:GetModifierIncomingDamage_Percentage(data)
     else
         resist = 0
     end
+    if self:IsDamageLocked() then
+        return -100
+    end
+    if data.attacker and data.attacker:GetUnitName() == "npc_dota_hero_shopkeeper" and self:IsDamageLocked() then
+        return -100
+    end
     if data.attacker and data.attacker:GetUnitName() == "npc_dota_hero_meepo" then
         return math.max(((100 - resist) * 0.85 + resist) * -1, -98)
     end

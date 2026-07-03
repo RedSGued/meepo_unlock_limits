@@ -8,15 +8,9 @@ function anessix_phantom_pain:Precache(context)
     PrecacheResource( "particle", 'particles/underlords/anessix/anessix_summon_golem.vpcf', context )
 end
 
-function anessix_phantom_pain:GetCastRange(vLocation, hTarget)
-    return self:GetSpecialValueFor("radius")
-end
-
-function anessix_phantom_pain:OnToggle()
+function anessix_phantom_pain:OnUpgrade()
     if not self:GetCaster():HasModifier("modifier_anessix_phantom_pain") then
         self:GetCaster():AddNewModifier(self:GetCaster(), self, "modifier_anessix_phantom_pain", {})
-    else
-        self:GetCaster():RemoveModifierByName("modifier_anessix_phantom_pain")
     end
 end
 
@@ -68,13 +62,16 @@ function modifier_anessix_phantom_pain:DeclareFunctions()
 end
 
 function modifier_anessix_phantom_pain:GetModifierIncomingDamage_Percentage()
+    if self:GetParent():IsHero() then
+        return 0
+    end
     return self.damage_reduction
 end
 
 --------------------------------------------------------------------------------
 -- Aura Effects
 function modifier_anessix_phantom_pain:IsAura()
-    return self:GetParent():IsRealHero() and self:GetAbility():GetToggleState()
+    return self:GetParent():IsRealHero()
 end
 
 function modifier_anessix_phantom_pain:GetModifierAura()
@@ -238,6 +235,9 @@ end
 
 function modifier_anessix_phantom_pain_bush:OnAttackLanded(data)
     if data.attacker == self:GetParent() then
+        data.target:AddNewModifier(self:GetCaster(), self:GetAbility(), "modifier_stunned", {duration = 1 * (1- data.target:GetStatusResistance())})
+    end
+endetParent() then
         data.target:AddNewModifier(self:GetCaster(), self:GetAbility(), "modifier_stunned", {duration = 1 * (1- data.target:GetStatusResistance())})
     end
 end

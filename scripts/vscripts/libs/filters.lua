@@ -215,8 +215,11 @@ function MeepoBossMode:ModifyGoldFilter(data)
             data.gold = math.floor(data.gold * 0.2)
         end
     end
-    if name == "npc_dota_hero_arc_warden" and data.reason_const == DOTA_ModifyGold_WardKill then 
-        return false
+    if data.reason_const == DOTA_ModifyGold_WardKill then
+        if _G.last_protected_ward_killed_gold then
+            _G.last_protected_ward_killed_gold = nil
+            return false
+        end
     end
     if hero and hero:GetUnitName() == "npc_dota_hero_shopkeeper" and data.reason_const == DOTA_ModifyGold_GameTick then
         return false
@@ -243,6 +246,10 @@ function MeepoBossMode:ModifyGoldFilter(data)
 end
 
 function MeepoBossMode:ModifyExperienceFilter(data)
+    if _G.last_protected_ward_killed_xp then
+        _G.last_protected_ward_killed_xp = nil
+        return false
+    end
 	local hHero
     if data.player_id_const then
         hHero = PlayerResource:GetSelectedHeroEntity( data.player_id_const )

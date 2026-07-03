@@ -26,13 +26,18 @@ _G.ability_value_limits =
     },
     ["tiny_grow_lua"] = {
         ["move_speed"] = {200, math.min},
+        ["attack_speed_reduction"] = {-60, math.min},
+    },
+     ["ancient_apparition_ice_blast"] = {
+        ["frostbite_duration"] = {15, math.min},
+        ["kill_pct"] = {50, math.min},
     },
     ["hoodwink_sharpshooter"] = {
         ["arrow_range"] = {2000, math.min},
         ["arrow_width"] = {2000, math.min},
     },
     ["tiny_grow_lua"] = {
-        ["attack_speed_reduction"] = {-75, math.max},
+        ["attack_speed_reduction"] = {-60, math.max},
     },
     ["meepo_divided_we_stand"] = {
         ["magic_resist"] = {50, math.min},
@@ -218,7 +223,9 @@ _G.ability_value_limits =
         ["total_ticks"] = {7, math.min},
     },
     ["anessix_phantom_pain"] = {
-        ["radius"] = {900, math.min},
+        ["radius"] = {1500, math.min},
+        ["damage_reduction"] = {-95, math.max},
+
     },
     ["spectre_haunt"] = {
         ["illusion_damage_incoming"] = {
@@ -286,6 +293,12 @@ _G.ability_value_limits =
             "value_limit_after_max"
         },
     },
+    ["phantom_lancer_doppelwalk"] = {
+        ["illusion_extended_duration"] = {
+            1,
+            math.min,
+        },
+    },
     ["dragon_knight_elder_dragon_form"] = {
         ["ranged_splash_damage_pct"] = {
             1,
@@ -302,13 +315,34 @@ _G.ability_value_limits =
             "limit_after_max", 
             "value_limit_after_max"
         },
+        ["frost_bonus_movement_speed"] = {
+            3,
+            "limit_after_max", 
+            "value_limit_after_max"
+        },
+        ["frost_bonus_attack_speed"] = {
+            10,
+            "limit_after_max", 
+            "value_limit_after_max"
+        },
+        ["frost_duration"] = {
+            0.5,
+            "limit_after_max", 
+            "value_limit_after_max"
+        },
+        ["bonus_movement_speed"] = {
+            2.5,
+            "limit_after_max",
+            "value_limit_after_max"
+        },
     },
     ["rubick_spell_steal"] = {
         ["stolen_spell_cooldown_percent"] = {
-            60,
+            50,
             math.min,
         },
     },
+
     --------------------------------------------------------------------------------------------------------------------------------
     ["spirit_breaker_greater_bash"] = {
         ["damage"] = {

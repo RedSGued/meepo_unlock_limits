@@ -101,7 +101,7 @@
 		{
 				"AbilityCastRange"				
 				{
-					"value"		"600"
+					"value"		"99999"
 					"special_bonus_unique_tiny_4" "+200"
 				}
 				"radius"

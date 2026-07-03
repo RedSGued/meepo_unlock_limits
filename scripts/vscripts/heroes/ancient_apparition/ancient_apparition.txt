@@ -1,0 +1,10 @@
+"ancient_apparition_ice_blast"
+    {
+        "AbilityValues"
+        {
+            "frostbite_duration"
+            {
+                "value" "5 6 7"
+            }
+        }
+    }
