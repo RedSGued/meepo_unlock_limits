@@ -82,9 +82,31 @@ end
 
 function backpack_lib:SendItemBackpack(data)
     local player_id = data.PlayerID
+	
+	-- Защита от подмены PlayerID
+    -- if not player_id or not PlayerResource:IsValidPlayerID(player_id) then return end
+	
     local hero = PlayerResource:GetSelectedHeroEntity(player_id)
+    if hero == nil then return end
+	
+    -- Проверяем, что рюкзак инициализирован и герой имеет к нему доступ
+    if not backpack_lib:HasBackpackAccess(hero, player_id) then
+        return
+    end
+    
+    -- Проверяем, инициализирован ли рюкзак у этого игрока
+    if not backpack_lib.PLAYERS_BACKPACK[player_id] then
+        return
+    end
+    
     local item_index = data.item_index
     local backpack_slot = data.backpack_slot
+	
+    -- Проверяем, существует ли слот
+    if not backpack_lib.PLAYERS_BACKPACK[player_id][backpack_slot] then
+        return
+    end
+    
     local item_obj = EntIndexToHScript(item_index)
     if item_obj == nil then return end
     local item_dota_slot = item_obj:GetItemSlot()
@@ -105,7 +127,24 @@ end
 
 function backpack_lib:TakeItemBackpack(data)
     local player_id = data.PlayerID
+	
+	-- Защита от подмены PlayerID
+    -- if not player_id or not PlayerResource:IsValidPlayerID(player_id) then return end
+	
     local hero = PlayerResource:GetSelectedHeroEntity(player_id)
+    if hero == nil then return end
+	
+    -- Проверяем, что рюкзак инициализирован и герой имеет к нему доступ
+    if not backpack_lib:HasBackpackAccess(hero, player_id) then
+        return
+    end
+    
+	
+    -- Проверяем, инициализирован ли рюкзак у этого игрока
+    if not backpack_lib.PLAYERS_BACKPACK[player_id] then
+        return
+    end
+   
     local dota_slot = data.dota_slot
     local backpack_slot = data.backpack_slot
     local player_item_in_slot = hero:GetItemInSlot(dota_slot)
@@ -122,6 +161,19 @@ function backpack_lib:TakeItemBackpack(data)
         backpack_lib:ForcePlayerAddItemBackpack(hero, player_id, backpack_slot, player_item_in_slot)
     end
     backpack_lib:ForcePlayerTakeItemFromBackpack(hero, player_id, backpack_slot, dota_slot, save_data)
+end
+
+function backpack_lib:HasBackpackAccess(hero, player_id)
+    if not backpack_lib.PLAYERS_BACKPACK[player_id] then
+        return false
+    end
+    
+    -- Проверяем, что у героя есть способность, дающая доступ к рюкзаку
+    if not hero:HasAbility("alchemist_corrosive_weaponry") then
+        return false
+    end
+    
+    return true
 end
 
 function backpack_lib:ForcePlayerAddItemBackpack(hero, player_id, current_slot, original_item)
